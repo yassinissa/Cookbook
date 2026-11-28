@@ -668,6 +668,10 @@ function MeasuresForm({
       payload.order_unit = stockUnit
       payload.pack_qty = pq
       payload.base_unit = unitsByCode[packUnit].id
+    } else if (anchoredToStock && initial?.pack_qty && !pq) {
+      // the field was emptied: one stock unit is one piece, not a pack.
+      // Leaving pack_qty out of a PATCH would keep the old size.
+      payload.pack_qty = null
     }
     onSave(payload)
   }

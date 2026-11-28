@@ -71,6 +71,22 @@ describe('ItemMeasuresSection', () => {
     expect(await screen.findByText('Conversions saved and sent to inventory.')).toBeInTheDocument()
   })
 
+  it('clears the pack size when the field is emptied', async () => {
+    vi.mocked(api.fetchItemConversion).mockResolvedValue({
+      item_sku: 'DUNE', order_unit: 'PCS', pack_qty: '24.000', base_unit: 'u-Pc',
+      base_unit_detail: UNITS[4], pieces_per_pack: '24.000', lines: [],
+    } as never)
+    const user = userEvent.setup()
+    renderSection('PCS')
+    await user.click(await screen.findByRole('button', { name: /Edit/ }))
+    await user.clear(screen.getByLabelText('Amount in one PCS'))
+    await user.clear(screen.getByLabelText("Pieces in 1 Pkt"))
+    await user.click(screen.getByRole('button', { name: 'Save' }))
+    await waitFor(() => expect(api.saveItemConversion).toHaveBeenCalled())
+    const payload = vi.mocked(api.saveItemConversion).mock.calls[0][1]
+    expect(payload).toMatchObject({ pack_qty: null, pieces_per_pack: null })
+  })
+
   it('asks nothing extra for a measure stock unit (KG)', async () => {
     vi.mocked(api.fetchItemConversion).mockResolvedValue(null)
     const user = userEvent.setup()

@@ -212,6 +212,30 @@ class PublishChecksTests(TestCase):
         self.assertEqual((line['quantity'], line['unit']), ('60.000', 'u-g'))
         self.assertTrue(any('published as 60.000 g' in w for w in result['warnings']))
 
+    def test_clearing_a_wrong_pack_size_lets_one_piece_publish(self):
+        """Sticker Sauce Rnd (B1253): inventory's PCS is one sticker (0.013
+        KWD), but the imported sheet said "1 PCS = 24 Pc". With that, a
+        recipe's "1 Pc" has no measure to fall back to and is refused; once
+        the pack size is cleared (pack_qty null), PCS is one piece."""
+        self.items.append({'id': 'i-stk', 'sku': 'STK', 'unit_code': 'PCS'})
+        supplement(self.u, 'STK', order_unit='PCS', pack_qty='24', base='Pc')
+        self._line('STK', '1', 'Pc')
+        with self.assertRaises(RecipePublishError):
+            publish_dish_recipe(self.dish, client=FakeClient(self.items, INV_UNITS))
+
+        admin = User.objects.create_superuser('boss', password='x')
+        api = APIClient(HTTP_ACCEPT='application/json')
+        api.force_authenticate(admin)
+        with mock.patch('apps.cookbook.publishing.InventoryClient',
+                        return_value=FakeClient(self.items, INV_UNITS)):
+            res = api.patch('/api/cookbook/item-conversions/STK/', {'pack_qty': None}, format='json')
+        self.assertEqual(res.status_code, 200, res.content)
+
+        fake = FakeClient(self.items, INV_UNITS)
+        publish_dish_recipe(self.dish, client=fake)
+        line = fake.calls[0][1]['ingredients'][0]
+        self.assertEqual((line['quantity'], line['unit']), ('1.000', 'u-pcs'))
+
     def test_sync_failure_stops_the_publish(self):
         from apps.integrations.inventory_client import InventoryAPIError
         self._line('SUMAC', '2', 'Tbs')
