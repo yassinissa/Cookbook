@@ -74,8 +74,10 @@ class Command(AuditedCommand):
         return client, user
 
     def _call(self, method, url, data=None):
-        res = getattr(self.client, method)(url, data, format='json')
-        if res.status_code >= 400:
+        # secure=True: production redirects plain-http requests to https
+        # (SECURE_SSL_REDIRECT), which would come back as a 301, not the view
+        res = getattr(self.client, method)(url, data, format='json', secure=True)
+        if res.status_code >= 300 or not hasattr(res, 'data'):
             body = getattr(res, 'data', None) or res.content[:400]
             return None, f'{res.status_code} {body}'
         return res.data, None

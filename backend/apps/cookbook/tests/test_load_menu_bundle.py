@@ -115,6 +115,14 @@ class LoadMenuBundleTests(TestCase):
         self.assertTrue(self.luma.sections.filter(name='Grill Y').exists())
         self.assertTrue(Section.objects.get(name='Grill Y').branches.filter(slug='other-t').exists())
 
+    def test_works_behind_the_production_https_redirect(self):
+        """Production sets SECURE_SSL_REDIRECT; plain-http calls would come
+        back as 301s instead of reaching the views."""
+        with self.settings(SECURE_SSL_REDIRECT=True):
+            out = self._run('--commit')
+        self.assertNotIn('error', out.lower())
+        self.assertEqual(DishRecipe.objects.filter(branch_ref=self.luma, is_current=True).count(), 3)
+
     def test_rerunning_the_same_bundle_makes_no_new_versions(self):
         self._run('--commit')
         versions = DishRecipe.objects.filter(branch_ref=self.luma).count()
