@@ -10,6 +10,9 @@ One-off (2026-11-29): finish the Luma cook-book load and unblock Sando's sauces.
      (the cook book wrote `B2163`; Cookbook matches SKUs exactly).
   4. Clear Sticker Sauce Rnd (B1253)'s pack size: inventory's PCS is one sticker
      (0.013 KWD), not a pack of 24 — that blocked the five Sando sauces.
+  5. Delete the trial "LT ..." Luma dishes from October (owner's call).
+  6. B2077 Onion Red Dice: 1 Tbs = 12 g (sheet) — for Sando My Burrito.
+  7. Sando My Burrito "Crispy Chicken": B839 Chicken Breast 2 Pcs -> 60 g.
 
 Steps 2-4 go through Cookbook's own API (audited, validated). Dry-run by
 default: it only reports what it would do; --commit writes. Safe to run twice.
@@ -21,7 +24,7 @@ from django.conf import settings
 from django.contrib.auth import get_user_model
 
 from apps.cookbook.audit import AuditedCommand
-from apps.cookbook.models import DishRecipe, ItemConversion, UnitScale
+from apps.cookbook.models import DishRecipe, ItemConversion, ModifierGroup, UnitScale
 from apps.integrations.inventory_client import InventoryAPIError, InventoryClient
 
 # sku, name, category, stock unit, unit cost (KWD per stock unit), shelf life
@@ -49,7 +52,8 @@ CONVERSIONS = {
 
 
 class Command(AuditedCommand):
-    help = 'One-off: create the 8 missing Luma items, their conversions, fix b2163 + Sando sticker.'
+    help = ('One-off: the 8 missing Luma items + conversions, b2163, Sando sticker, '
+            'trial LT dishes, B2077 Tbs, My Burrito chicken.')
 
     def add_arguments(self, parser):
         parser.add_argument('--commit', action='store_true')
@@ -62,6 +66,78 @@ class Command(AuditedCommand):
         self._conversions(api, commit)
         self._grill_chicken(api, commit)
         self._sticker(api, commit)
+        self._trial_dishes(api, commit)
+        self._red_onion(api, commit)
+        self._my_burrito_chicken(api, commit)
+
+    def _trial_dishes(self, api, commit):
+        """5. The trial "LT ..." dishes from October (owner, 2026-11-29: delete).
+        Their inventory-platform copies are left alone — no Lavu item has
+        those names, so no sale ever matches them."""
+        self.stdout.write('== 5. delete the trial "LT" Luma dishes')
+        rows = list(DishRecipe.objects.filter(branch_ref__slug='luma', name_en__startswith='LT '))
+        if not rows:
+            self.stdout.write('  none left')
+            return
+        for d in rows:
+            if not commit:
+                self.stdout.write(f'  would delete {d.name_en} (v{d.version})')
+                continue
+            res = api.delete(f'/api/cookbook/dish-recipes/{d.id}/', secure=True)
+            self.stdout.write(f'  {d.name_en} (v{d.version}) -> {res.status_code}')
+
+    def _red_onion(self, api, commit):
+        """6. B2077 Onion Red Dice: 1 Tbs = 12 g (cook book Store Items) — My
+        Burrito's "Diced Onion" is 2 Tbs of it."""
+        self.stdout.write('== 6. B2077 Onion Red Dice: 1 Tbs = 12 g')
+        conv = ItemConversion.objects.filter(item_sku='B2077').first()
+        if conv and conv.lines.filter(label__iexact='1 Tbs').exists():
+            self.stdout.write('  already has a 1 Tbs line')
+            return
+        if not commit:
+            self.stdout.write('  would add 1 Tbs = 12 g')
+            return
+        g = str(UnitScale.objects.get(code='g').id)
+        lines = [{'label': l.label, 'quantity': l.quantity, 'unit': str(l.unit_id), 'gram_equivalent': l.gram_equivalent}
+                 for l in conv.lines.all()] if conv else []
+        lines.append({'label': '1 Tbs', 'quantity': 12, 'unit': g, 'gram_equivalent': None})
+        if conv:
+            res = api.patch('/api/cookbook/item-conversions/B2077/', {'lines': lines}, format='json', secure=True)
+        else:
+            res = api.post('/api/cookbook/item-conversions/', {'item_sku': 'B2077', 'lines': lines}, format='json', secure=True)
+        self.stdout.write(f'  -> {res.status_code} {getattr(res, "data", {}).get("inventory_sync")}')
+
+    def _my_burrito_chicken(self, api, commit):
+        """7. Sando My Burrito "Crispy Chicken": owner (2026-11-29) keeps B839
+        Chicken Breast. "2 Pcs" can't be deducted (inventory stocks it by the
+        kg and 1 breast = 140 g would be 280 g), so it becomes 60 g — what the
+        other Sando burritos use."""
+        self.stdout.write('== 7. Sando My Burrito "Crispy Chicken" -> 60 g B839')
+        group = ModifierGroup.objects.filter(name_en='Sando-My Burrito-Protein Options').first()
+        opt = group and group.options.filter(name_en='Crispy Chicken').first()
+        delta = opt and opt.deltas.filter(item_sku='B839').first()
+        if delta is None:
+            self.stdout.write('  option or B839 line not found, nothing changed')
+            return
+        if delta.unit and delta.unit.code == 'g' and delta.quantity == 60:
+            self.stdout.write('  already 60 g')
+            return
+        if not commit:
+            self.stdout.write(f'  would change {delta.quantity} {delta.unit.code if delta.unit else ""} -> 60 g')
+            return
+        g = str(UnitScale.objects.get(code='g').id)
+        data = api.get(f'/api/cookbook/modifier-groups/{group.id}/', secure=True).data
+        options = []
+        for o in data['options']:
+            deltas = [{'item_sku': d['item_sku'], 'item_name_snapshot': d['item_name_snapshot'],
+                       'quantity': '60' if (str(o['id']) == str(opt.id) and d['item_sku'] == 'B839') else d['quantity'],
+                       'unit': g if (str(o['id']) == str(opt.id) and d['item_sku'] == 'B839') else (str(d['unit']) if d['unit'] else None),
+                       'direction': d['direction']} for d in o['deltas']]
+            options.append({k: o[k] for k in ('id', 'name_en', 'name_ar', 'price_delta', 'kind', 'pos_mods_string',
+                                              'variant_recipe', 'no_consumption_impact', 'is_available', 'sort_order')}
+                           | {'deltas': deltas})
+        res = api.patch(f'/api/cookbook/modifier-groups/{group.id}/', {'options': options}, format='json', secure=True)
+        self.stdout.write(f'  -> {res.status_code}' + ('' if res.status_code < 300 else f' {getattr(res, "data", "")}'))
 
     def _api(self):
         from rest_framework.test import APIClient
