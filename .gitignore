@@ -32,3 +32,7 @@ Thumbs.db
 # Scratch: full skill-repo clones used while installing skills — the skills
 # themselves live in .claude/skills/. Safe to delete.
 _to_delete/
+
+# brand menu bundles + their build scripts (business data, never committed)
+/*bundle*.json
+/.luma-import/

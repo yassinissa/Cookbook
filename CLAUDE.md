@@ -390,6 +390,20 @@ before calling anything done — not just "the happy path returns 200."
     (`apps/pos_integration/`: `POSImport` upload → classify BASE/TYPE/ADDON/
     INSTRUCTION → `POSItemMapping` / `POSAddonIngredient` → deduct stock).
     Source workbooks are gitignored (`/*.xlsm`).
+    **Loading a whole brand menu** (2026-11-29, built for Luma):
+    `manage.py load_menu_bundle <bundle.json> [--commit] [--user X]` loads
+    dishes (ingredients in the chef's units, steps, waste %, prep time, POS
+    name), the brand's own category/section lists, modifier groups (`type`
+    options → `variant_recipe`, `addon` options → deltas from the cook book's
+    portion recipes, notes → `instruction` + no stock impact) and the
+    dish↔group links — all through the API as a superuser, so validation,
+    costing, versioning and audit logs are the screens'. Dry run = the whole
+    load in a rolled-back transaction. Idempotent (no phantom versions —
+    step numbers must be 1…N). A *shared* category is copied as
+    "<name> (<Brand>)" instead of being taken from the brands without a list.
+    The bundle is built off-repo from the cook book + "Menu POS Applications"
+    workbooks (`/.luma-import/` scripts, `/*bundle*.json`, both gitignored —
+    business data). `test_load_menu_bundle.py`.
   - **Inventory
     Items** (`src/features/inventory` — server-searched, paged table +
     detail drawer showing the full item definition: photo,
