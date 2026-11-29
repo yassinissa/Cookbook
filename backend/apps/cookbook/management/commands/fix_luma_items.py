@@ -69,6 +69,85 @@ class Command(AuditedCommand):
         self._trial_dishes(api, commit)
         self._red_onion(api, commit)
         self._my_burrito_chicken(api, commit)
+        self._publish_blockers(api, commit)
+        self._side_options(api, commit)
+
+    # 8. what stopped 15 Luma dishes publishing on 2026-11-29 (cook book notes):
+    #    B1369 BBQ Sauce "1 piece (1 L) = 1000 g"; B271 "1 Ts lemon skin = 2 g"
+    #    (both uses are zest); B1464 "10 g jalapeno diced (1 Tbs)" (Buenos Aires
+    #    Seabass line); B1489 shallot has no weight — 1 Tbs = 10 g like diced
+    #    onion (it's used at 1/8 Ts, ~0.4 g).
+    BLOCKER_LINES = {
+        'B1369': ('1 Tbs', 15, 'ml', 15),
+        'B271': ('1 Ts', 2, 'g', None),
+        'B1464': ('1 Tbs', 10, 'g', None),
+        'B1489': ('1 Tbs', 10, 'g', None),
+    }
+
+    def _publish_blockers(self, api, commit):
+        self.stdout.write('== 8. conversions that blocked Luma publishing')
+        units = {u.code: str(u.id) for u in UnitScale.objects.filter(code__in=('g', 'ml'))}
+        for sku, (label, qty, unit, ge) in self.BLOCKER_LINES.items():
+            conv = ItemConversion.objects.filter(item_sku=sku).first()
+            if conv and conv.lines.filter(label__iexact=label).exists():
+                self.stdout.write(f'  {sku}: already has a {label} line')
+                continue
+            what = f'{label} = {qty} {unit}' + (f' (= {ge} g)' if ge else '')
+            if not commit:
+                self.stdout.write(f'  {sku}: would add {what}')
+                continue
+            lines = [{'label': l.label, 'quantity': l.quantity, 'unit': str(l.unit_id),
+                      'gram_equivalent': l.gram_equivalent} for l in conv.lines.all()] if conv else []
+            lines.append({'label': label, 'quantity': qty, 'unit': units[unit], 'gram_equivalent': ge})
+            if conv:
+                res = api.patch(f'/api/cookbook/item-conversions/{sku}/', {'lines': lines}, format='json', secure=True)
+            else:
+                res = api.post('/api/cookbook/item-conversions/', {'item_sku': sku, 'lines': lines},
+                               format='json', secure=True)
+            self.stdout.write(f'  {sku}: {what} -> {res.status_code} {getattr(res, "data", {}).get("inventory_sync")}')
+
+    def _side_options(self, api, commit):
+        """9. The steak groups' "Mix Veggie" / "Cassava" side choices deduct the
+        Luma side dish of the same name (was: a choice with no stock)."""
+        self.stdout.write('== 9. Luma side choices -> the side dish recipe')
+        sides = {}
+        for name in ('Mix Veggie', 'Cassava'):
+            dish = DishRecipe.objects.filter(branch_ref__slug='luma', name_en=name, is_current=True).first()
+            if dish is None:
+                continue
+            merged = {}
+            for i in dish.ingredients.select_related('unit'):
+                key = i.item_sku
+                if key in merged and merged[key]['unit'] == str(i.unit_id):
+                    merged[key]['quantity'] += i.quantity
+                elif key not in merged:
+                    merged[key] = {'item_sku': i.item_sku, 'item_name_snapshot': i.item_name_snapshot,
+                                   'quantity': i.quantity, 'unit': str(i.unit_id), 'direction': 'add'}
+            sides[name] = list(merged.values())
+        for group in ModifierGroup.objects.filter(name_en__startswith='Luma-'):
+            targets = [o for o in group.options.all() if o.name_en in sides and not o.deltas.exists()]
+            if not targets:
+                continue
+            names = ', '.join(o.name_en for o in targets)
+            if not commit:
+                self.stdout.write(f'  {group.name_en}: would give {names} their side recipe')
+                continue
+            data = api.get(f'/api/cookbook/modifier-groups/{group.id}/', secure=True).data
+            options = []
+            for o in data['options']:
+                deltas = [{'item_sku': d['item_sku'], 'item_name_snapshot': d['item_name_snapshot'],
+                           'quantity': d['quantity'], 'unit': str(d['unit']) if d['unit'] else None,
+                           'direction': d['direction']} for d in o['deltas']]
+                kind = o['kind']
+                if o['name_en'] in sides and not deltas:
+                    deltas, kind = [dict(x, quantity=str(x['quantity'])) for x in sides[o['name_en']]], 'addon'
+                options.append({k: o[k] for k in ('id', 'name_en', 'name_ar', 'price_delta', 'pos_mods_string',
+                                                  'variant_recipe', 'no_consumption_impact', 'is_available',
+                                                  'sort_order')} | {'kind': kind, 'deltas': deltas})
+            res = api.patch(f'/api/cookbook/modifier-groups/{group.id}/', {'options': options},
+                            format='json', secure=True)
+            self.stdout.write(f'  {group.name_en}: {names} -> {res.status_code}'
+                              + ('' if res.status_code < 300 else f' {getattr(res, "data", "")}'))
 
     def _trial_dishes(self, api, commit):
         """5. The trial "LT ..." dishes from October (owner, 2026-11-29: delete).
