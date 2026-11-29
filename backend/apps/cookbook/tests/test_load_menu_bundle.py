@@ -123,6 +123,14 @@ class LoadMenuBundleTests(TestCase):
         self.assertNotIn('error', out.lower())
         self.assertEqual(DishRecipe.objects.filter(branch_ref=self.luma, is_current=True).count(), 3)
 
+    def test_fetches_the_inventory_catalogue_once_for_the_whole_load(self):
+        from unittest import mock
+        with mock.patch('apps.integrations.inventory_client.InventoryClient.get_items',
+                        return_value=[]) as get_items, \
+                mock.patch('apps.integrations.inventory_client.InventoryClient._login', return_value=None):
+            call_command('load_menu_bundle', self.path, '--commit', stdout=io.StringIO())
+        self.assertEqual(get_items.call_count, 1)     # not once per dish save
+
     def test_rerunning_the_same_bundle_makes_no_new_versions(self):
         self._run('--commit')
         versions = DishRecipe.objects.filter(branch_ref=self.luma).count()

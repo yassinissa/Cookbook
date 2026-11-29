@@ -95,8 +95,10 @@ class Command(AuditedCommand):
                           groups_updated=0, attached=0, categories_created=0)
         self.stdout.write(f"{'COMMIT' if opts['commit'] else 'DRY RUN'} as {user.username}: "
                           f"{len(b['dishes'])} dishes, {len(b['groups'])} groups")
+        from apps.cookbook.services import inventory_items_snapshot
         try:
-            with transaction.atomic():
+            with inventory_items_snapshot() as items, transaction.atomic():
+                self.stdout.write(f'inventory items fetched once for the whole load: {len(items)}')
                 self._load(b)
                 if not opts['commit']:
                     raise _DryRun()

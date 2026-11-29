@@ -10,6 +10,8 @@ the store-items sheet), with inventory-platform's unit_cost as a fallback.
 Unit conversion IS applied (a recipe line in Tbs against an item priced per Kg
 converts correctly); a line that cannot be converted is reported, not guessed.
 """
+import threading
+from contextlib import contextmanager
 from decimal import Decimal
 
 from apps.integrations.inventory_client import InventoryClient, InventoryAPIError
@@ -20,11 +22,32 @@ from .costing import (
 from .nutrition import roll_up_nutrition
 
 
+_snapshot = threading.local()
+
+
+@contextmanager
+def inventory_items_snapshot():
+    """Fetch inventory-platform's catalogue once and reuse it for every recipe
+    save inside the block. For bulk loads (load_menu_bundle): without it each
+    save logs in and walks every page of the catalogue, which is slow and runs
+    into inventory-platform's login rate limit."""
+    _snapshot.items = None
+    _snapshot.items = get_inventory_items_by_sku()
+    try:
+        yield _snapshot.items
+    finally:
+        _snapshot.items = None
+
+
 def get_inventory_items_by_sku():
     """SKU -> item dict, for one recipe save/recalculate. Not cached across
-    requests — authoring-time action, not high-frequency. Returns {} if the
-    inventory API is unreachable (costing then falls back to Cookbook data
-    only, and lines with no Cookbook price are flagged)."""
+    requests — authoring-time action, not high-frequency — except inside
+    `inventory_items_snapshot()`. Returns {} if the inventory API is
+    unreachable (costing then falls back to Cookbook data only, and lines
+    with no Cookbook price are flagged)."""
+    cached = getattr(_snapshot, 'items', None)
+    if cached is not None:
+        return cached
     try:
         items = InventoryClient().get_items()
     except InventoryAPIError:
