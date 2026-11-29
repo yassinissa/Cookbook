@@ -32,7 +32,9 @@ anything you can't cleanly reverse.
 manual snapshot alongside the nightly ones), or *Download* for a file you keep.
 
 **Option B — `pg_dump` to a local file** (needs the Postgres client tools and
-the external connection string from the dashboard → *Connect* → *External*):
+the external connection string from the dashboard → *Connect* → *External*).
+The database refuses outside connections, so first add your own IP (`x.x.x.x/32`)
+under *Info* → *Networking*, and remove it when you're done:
 
 ```bash
 # custom-format dump — compressed, restores selectively, ~seconds at this size
@@ -42,9 +44,9 @@ pg_dump "$COOKBOOK_DB_EXTERNAL_URL" -Fc -f cookbook-$(date +%Y%m%d-%H%M).dump
 pg_dump "$COOKBOOK_DB_EXTERNAL_URL" --no-owner --no-privileges -f cookbook-$(date +%Y%m%d-%H%M).sql
 ```
 
-Keep the dump off the Render disk (local machine / cloud drive). The DB's
-`ipAllowList` is currently `0.0.0.0/0`, so `pg_dump` works from any network —
-see the note in §5.
+Keep the dump off the Render disk (local machine / cloud drive). Outside
+access is closed (`ipAllowList: []` in `render.yaml`), so a Blueprint sync also
+drops an IP you forgot to remove — see §5.
 
 ## 3. Restore from a Render automated backup
 
@@ -87,9 +89,8 @@ Then the same cut-over + verify as §3 steps 3–5. After a full restore run
 
 - **No PITR** — accepted for now. Revisit (plan upgrade) if the data becomes
   business-critical enough that a lost day hurts.
-- **`ipAllowList` is `0.0.0.0/0`** — the DB accepts connections from any IP.
-  Fine for solo dev + occasional `pg_dump`; tighten to Render's egress range
-  + known office IPs before this has real customer data. Tracked in
-  `HARDENING.md`.
+- **Outside access is closed** (2026-11-29, `ipAllowList: []`). Render services
+  in the same region still connect through the internal host. A PC needs its IP
+  added first, which also applies to a `pg_restore` from your machine (§4).
 - **Restore has never been rehearsed.** Do a throwaway §3 restore once so the
   cut-over steps are known-good, then delete the practice instance.

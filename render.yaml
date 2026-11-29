@@ -22,6 +22,9 @@ databases:
     user: cookbook
     plan: basic-256mb          # bump as data grows; `free` also works to start
     region: oregon             # matches inventory-platform — same-region API calls
+    # Internal connections only. Keep this line: it stops a sync reopening the
+    # database to the internet (it was 0.0.0.0/0 until 2026-11-29).
+    ipAllowList: []
 
 services:
   # ── Django REST API ───────────────────────────────────────────────────────
