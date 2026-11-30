@@ -63,3 +63,16 @@ class BranchApiTests(APITestCase):
         Branch.objects.create(name_en='Existing')
         r = self.admin_client.post('/api/cookbook/reference/branches/', {'name_en': 'Existing'})
         self.assertEqual(r.status_code, 400)
+
+    def test_admin_can_switch_labour_off(self):
+        b = Branch.objects.create(name_en='Labour Spot')
+        url = f'/api/cookbook/reference/branches/{b.id}/'
+        self.assertTrue(self.admin_client.get(url).data['labor_cost_enabled'])
+        r = self.admin_client.patch(url, {'labor_cost_enabled': False}, format='json')
+        self.assertEqual(r.status_code, 200, r.data)
+        b.refresh_from_db()
+        self.assertFalse(b.labor_cost_enabled)
+        # a save that doesn't mention it (an older open tab) leaves it alone
+        self.admin_client.patch(url, {'name_en': 'Labour Spot 2'}, format='json')
+        b.refresh_from_db()
+        self.assertFalse(b.labor_cost_enabled)

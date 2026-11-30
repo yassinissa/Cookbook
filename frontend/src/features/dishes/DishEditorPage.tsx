@@ -170,7 +170,8 @@ export function DishEditorPage() {
         section: ref ? keep(ref.sections, f.section) : f.section,
       }
     })
-  const brandName = ref?.branches.find((b) => b.id === form.branch_ref)?.name_en
+  const brand = ref?.branches.find((b) => b.id === form.branch_ref)
+  const brandName = brand?.name_en
   const brandHint = (items: { id: string; branch_ids?: string[] }[]) =>
     brandName && hasBrandList(items, form.branch_ref) ? t('editor.help.brandList', { brand: brandName }) : undefined
   const setStd = (k: string, v: string) => setStandard((s) => ({ ...s, [k]: v }))
@@ -449,6 +450,11 @@ export function DishEditorPage() {
                   />
                   {t('editor.field.includeLabour')}
                 </label>
+                {brand?.labor_cost_enabled === false && (
+                  <p className="col-span-full text-xs text-ink-subtle">
+                    {t('editor.help.brandLabourOff', { brand: brand.name_en })}
+                  </p>
+                )}
               </CardBody>
             </Card>
 

@@ -14,8 +14,8 @@ from django.core.management import CommandError, call_command
 from django.test import TestCase
 
 from apps.cookbook.models import (
-    ActivityActionType, DishPriceHistory, DishRecipe, DishRecipeActivityLog,
-    DishRecipeIngredient, ItemConversion,
+    ActivityActionType, Branch, DishPriceHistory, DishRecipe, DishRecipeActivityLog,
+    DishRecipeIngredient, ItemConversion, Section,
 )
 from apps.integrations.inventory_client import InventoryAPIError
 from .support import fake_inventory_items, item, make_units
@@ -118,3 +118,28 @@ class HourlyCronAuditTests(TestCase):
             with self.assertRaises(CommandError):
                 call_command('recalculate_costs', '--commit', '--quiet-if-unchanged', stdout=StringIO())
         self.assertEqual(self._command_rows().count(), 1)
+
+    def test_brand_with_labour_off(self):
+        section = Section.objects.create(name='Test station', avg_monthly_salary=Decimal('300'))
+        branch = Branch.objects.create(name_en='Labour Test')
+        DishRecipe.objects.filter(pk=self.dish.pk).update(
+            section=section, prep_time_minutes=30, branch_ref=branch, include_labor_cost=True)
+        self.run_cmd('--commit')
+        self.dish.refresh_from_db()
+        self.assertGreater(self.dish.labor_cost, 0)
+        with_labour, stamped = self.dish.cost, self.dish.updated_at
+
+        branch.labor_cost_enabled = False
+        branch.save()
+        self.run_cmd('--commit')
+        self.dish.refresh_from_db()
+        self.assertEqual((self.dish.cost, self.dish.labor_cost), (Decimal('0.500'), 0))
+        self.assertTrue(self.dish.include_labor_cost)          # its own setting is kept
+        # a re-cost isn't an edit: a published dish must not turn stale
+        self.assertEqual(self.dish.updated_at, stamped)
+
+        branch.labor_cost_enabled = True
+        branch.save()
+        self.run_cmd('--commit')
+        self.dish.refresh_from_db()
+        self.assertEqual(self.dish.cost, with_labour)

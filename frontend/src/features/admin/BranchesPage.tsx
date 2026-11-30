@@ -90,6 +90,7 @@ function BranchDrawer({ branch, onClose }: { branch: Branch | null; onClose: () 
   const [nameEn, setNameEn] = useState(branch?.name_en ?? '')
   const [nameAr, setNameAr] = useState(branch?.name_ar ?? '')
   const [sortOrder, setSortOrder] = useState(branch?.sort_order ?? 0)
+  const [labour, setLabour] = useState(branch?.labor_cost_enabled ?? true)
   const [categoryIds, setCategoryIds] = useState<string[]>(branch?.category_ids ?? [])
   const [sectionIds, setSectionIds] = useState<string[]>(branch?.section_ids ?? [])
   const { data: ref } = useReference()
@@ -124,6 +125,7 @@ function BranchDrawer({ branch, onClose }: { branch: Branch | null; onClose: () 
         name_en: nameEn,
         name_ar: nameAr,
         sort_order: sortOrder,
+        labor_cost_enabled: labour,
         category_ids: categoryIds,
         section_ids: sectionIds,
       }
@@ -168,6 +170,22 @@ function BranchDrawer({ branch, onClose }: { branch: Branch | null; onClose: () 
             onChange={(e) => setSortOrder(Number(e.target.value) || 0)}
           />
         </Field>
+
+        <div>
+          <label className="flex items-center gap-2 text-sm text-ink">
+            <input
+              type="checkbox"
+              className="h-4 w-4 rounded border-hairline-strong text-accent focus-visible:outline-2 focus-visible:outline-[var(--focus)]"
+              checked={labour}
+              onChange={(e) => setLabour(e.target.checked)}
+              aria-describedby="brand-labour-hint"
+            />
+            {t('branches.labour')}
+          </label>
+          <p id="brand-labour-hint" className="mt-1 text-xs text-ink-subtle">
+            {t('branches.labourHint')}
+          </p>
+        </div>
 
         <div className="rounded-lg border border-hairline p-3">
           <p className="mb-1 text-2xs font-semibold uppercase tracking-wide text-ink-subtle">

@@ -17,7 +17,7 @@ class MenuCategorySerializer(serializers.ModelSerializer):
 class BranchSerializer(serializers.ModelSerializer):
     class Meta:
         model = Branch
-        fields = ['id', 'name_en', 'name_ar', 'slug', 'sort_order', 'category_ids', 'section_ids']
+        fields = ['id', 'name_en', 'name_ar', 'slug', 'sort_order', 'labor_cost_enabled', 'category_ids', 'section_ids']
         # slug is auto-derived from name_en on first save (Branch.save()) — it's
         # the brand key sent to inventory-platform on every publish, so it must
         # never change under a recipe that's already been published there.

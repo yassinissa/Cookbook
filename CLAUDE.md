@@ -185,6 +185,11 @@ before calling anything done — not just "the happy path returns 200."
     idempotent for that: `serialize_cost_result` writes one spelling per line
     quantity (`_canon`; migration `0035` rewrote stored ones), else every
     editor save would look "changed" to the next cron run.
+  - **Labour per brand** (2026-11-30): `Branch.labor_cost_enabled` (Brands screen,
+    migration `0038`) off = no labour in any recipe cost of that brand; each recipe's
+    `include_labor_cost` is kept. Off for Luma and Sando for now. Re-costing
+    (cron + button) never touches `updated_at`, so it can't make a published
+    recipe read "edited since last publish".
   - **Unit-guide import** (2026-10-16): the "cookbook guide unit .xlsx"
     workbook (gitignored) is one `Sheet1` with conversions + nutrition —
     `import_store_items --sheet Sheet1 --skip-cost` and `import_item_nutrition

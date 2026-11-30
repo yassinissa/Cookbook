@@ -79,7 +79,7 @@ class Command(AuditedCommand):
         for kind in kinds:
             model, write_history = KINDS[kind]
             recipes = (model.objects.filter(is_current=True)
-                       .select_related('section').prefetch_related('ingredients__unit')
+                       .select_related('section', 'branch_ref').prefetch_related('ingredients__unit')
                        .order_by('name_en'))
             seen = changed = 0
             issues_before = issues_after = 0
@@ -98,7 +98,9 @@ class Command(AuditedCommand):
                                   f'   issues {old_issues} -> {_issue_count(r)}')
                 if commit:
                     with transaction.atomic():
-                        r.save(update_fields=['cost', 'labor_cost', 'cost_breakdown', 'nutrition', 'updated_at'])
+                        # not updated_at: a cost isn't published, so re-costing must not
+                        # make every published recipe read "edited since last publish"
+                        r.save(update_fields=['cost', 'labor_cost', 'cost_breakdown', 'nutrition'])
                         log = write_history(r)
                         # an adjustment, never a version — same shape as the button's entry
                         changes = {'fields': [

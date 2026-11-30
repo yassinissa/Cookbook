@@ -60,6 +60,9 @@ class Branch(BaseModel):
     # Public-menu URL segment — /m/<slug>. Auto-filled from name_en on first
     # save if left blank; a published MenuEdition is served from this.
     slug       = models.SlugField(max_length=60, unique=True, blank=True)
+    labor_cost_enabled = models.BooleanField(default=True,
+                           help_text='Off = labour is left out of every recipe cost of this brand, whatever '
+                                     'the recipe says. The recipe\'s own setting is kept for when it is back on.')
 
     class Meta:
         ordering = ['sort_order', 'name_en']

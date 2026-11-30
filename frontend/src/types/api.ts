@@ -25,6 +25,8 @@ export interface Branch {
   name_ar: string
   slug: string
   sort_order: number
+  /** false = labour left out of every recipe cost of this brand */
+  labor_cost_enabled?: boolean
   /** the brand's own lists; empty = it uses the shared (unassigned) items */
   category_ids?: ID[]
   section_ids?: ID[]

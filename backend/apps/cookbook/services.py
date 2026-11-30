@@ -120,6 +120,11 @@ def cost_recipe(*, lines, section=None, prep_minutes=None, expected_waste_pct=0,
     return out
 
 
+def _brand_costs_labor(recipe):
+    branch = recipe.branch_ref
+    return branch is None or branch.labor_cost_enabled
+
+
 def apply_cost(recipe, ingredient_lines=None, items_by_sku=None):
     """
     Recompute cost / labor_cost / cost_breakdown onto a recipe instance
@@ -136,7 +141,7 @@ def apply_cost(recipe, ingredient_lines=None, items_by_sku=None):
         section=recipe.section,
         prep_minutes=recipe.prep_time_minutes,
         expected_waste_pct=recipe.expected_waste_pct or 0,
-        include_labor=recipe.include_labor_cost,
+        include_labor=recipe.include_labor_cost and _brand_costs_labor(recipe),
         selling_price=getattr(recipe, 'selling_price', None),
         output_qty=getattr(recipe, 'output_qty', None),
         items_by_sku=items_by_sku,
