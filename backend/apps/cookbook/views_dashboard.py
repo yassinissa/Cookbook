@@ -16,8 +16,8 @@ from apps.accounts.access import ALL, access_for
 from apps.accounts.permissions import capability_required
 
 from .models import (
-    Branch, DishRecipe, DishRecipeActivityLog, DishStandard, Menu, MenuSnapshot,
-    ProductionRecipe, ProductionRecipeActivityLog,
+    Branch, DishModifierGroup, DishRecipe, DishRecipeActivityLog, DishStandard, Menu, MenuSnapshot,
+    ModifierOptionKind, ModifierRole, ProductionRecipe, ProductionRecipeActivityLog,
 )
 from .reporting import TARGET_PCT, dish_food_cost_pct as _dish_food_cost_pct
 
@@ -204,6 +204,54 @@ class DashboardView(APIView):
         return Response(payload)
 
 
+def _choice_links(dish_qs):
+    """{base dish id: (forced, {variant dish ids})} for dishes sold with a choice
+    of variant recipe."""
+    links = {}
+    rows = (DishModifierGroup.objects
+            .filter(dish__in=dish_qs, group__options__kind=ModifierOptionKind.TYPE,
+                    group__options__variant_recipe__isnull=False)
+            .values_list('dish_id', 'default_role', 'group__options__variant_recipe_id'))
+    for dish_id, role, variant_id in rows:
+        forced, variants = links.get(dish_id, (False, set()))
+        variants.add(variant_id)
+        links[dish_id] = (forced or role == ModifierRole.FORCED, variants)
+    return links
+
+
+def _sellable_groups(dishes, links):
+    """Split a branch's dishes into what a customer can order: each group is one
+    dish, or the choices of one dish. A variant with a POS name of its own is
+    sold on its own, and one shared by several bases belongs to none of them —
+    both stay single. The base of a forced choice is dropped from its group (it
+    can't be ordered without a choice) unless it is itself one of the choices."""
+    by_id = {d.id: d for d in dishes}
+    bases_of = {}
+    for base_id, (_forced, variants) in links.items():
+        if base_id in by_id:
+            for v in variants - {base_id}:
+                bases_of.setdefault(v, set()).add(base_id)
+
+    def belongs(v, base_id):
+        d, base = by_id.get(v), by_id[base_id]
+        return (d is not None and bases_of[v] == {base_id} and v not in links
+                and (not d.pos_item_name or d.pos_item_name == base.pos_item_name))
+
+    groups, grouped = [], set()
+    for base_id, (forced, variants) in links.items():
+        if base_id not in by_id:
+            continue
+        members = [by_id[v] for v in variants - {base_id} if belongs(v, base_id)]
+        if not members:
+            continue
+        grouped.update(d.id for d in members)
+        grouped.add(base_id)
+        if not forced or base_id in variants:
+            members.append(by_id[base_id])
+        groups.append(members)
+    return groups + [[d] for d in dishes if d.id not in grouped]
+
+
 class BranchFoodCostView(APIView):
     """
     Per-branch total food cost for the Dish Recipes list.
@@ -213,6 +261,13 @@ class BranchFoodCostView(APIView):
     of everything on this branch's list, what share of the takings is food".
     A dish with no price or a zero cost is left out of the sums and counted in
     `unpriced` / `uncosted`, so a gap never silently drags the % down.
+
+    Two things on the list are not dishes of their own:
+      - recipes in a modifier category (`MenuCategory.is_modifier`) are portions
+        the dish already carries — left out, counted in `modifiers`;
+      - the choices of one dish (`type` options → `variant_recipe`, e.g. Lomo
+        Saltado with Angus / Brisket / Short Ribs) count as ONE dish, at the
+        average cost and price of its choices — counted in `choices`.
     """
     permission_classes = [capability_required(default='costing.view')]
 
@@ -227,32 +282,38 @@ class BranchFoodCostView(APIView):
             branch_qs = branch_qs.filter(id__in=ids) if ids else branch_qs.none()
 
         by_branch = {}
-        for d in dish_qs.only('branch_ref_id', 'cost', 'selling_price'):
+        for d in (dish_qs.select_related('category')
+                  .only('branch_ref_id', 'cost', 'selling_price', 'pos_item_name', 'category__is_modifier')):
             by_branch.setdefault(d.branch_ref_id, []).append(d)
+        links = _choice_links(dish_qs)
 
         rows = []
         for b in branch_qs:
             dishes = by_branch.get(b.id, [])
             if not dishes:
                 continue
+            menu_dishes = [d for d in dishes if not (d.category_id and d.category.is_modifier)]
+            groups = _sellable_groups(menu_dishes, links)
             total_cost = total_price = Decimal('0')
             priced = unpriced = uncosted = 0
-            for d in dishes:
-                price = _dec(d.selling_price)
-                cost = _dec(d.cost) or Decimal('0')
-                if not price or price <= 0:
+            for group in groups:
+                with_price = [d for d in group if (_dec(d.selling_price) or 0) > 0]
+                usable = [d for d in with_price if (_dec(d.cost) or 0) > 0]
+                if not with_price:
                     unpriced += 1
-                elif cost <= 0:
+                elif not usable:
                     uncosted += 1
                 else:
                     priced += 1
-                    total_cost += cost
-                    total_price += price
+                    total_cost += sum(d.cost for d in usable) / len(usable)
+                    total_price += sum(d.selling_price for d in usable) / len(usable)
             rows.append({
                 'branch_id': str(b.id),
                 'name_en': b.name_en,
                 'name_ar': b.name_ar,
-                'dishes': len(dishes),
+                'dishes': len(groups),
+                'modifiers': len(dishes) - len(menu_dishes),
+                'choices': sum(len(g) for g in groups if len(g) > 1),
                 'priced': priced,
                 'unpriced': unpriced,
                 'uncosted': uncosted,

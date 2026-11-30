@@ -207,6 +207,10 @@ before calling anything done — not just "the happy path returns 200."
     (`views_dashboard.BranchFoodCostView`, `costing.view`, branch-scoped) — per
     branch, sum(cost) / sum(selling price) over current dishes with both (weighted,
     not a mean of per-dish %); unpriced / zero-cost dishes are counted, not summed.
+    Since 2026-11-30 (`_sellable_groups`): recipes in a `MenuCategory.is_modifier`
+    category (Django admin flag, migration `0037`) are left out, and the `type`
+    choices of one dish count as one dish at their average. Menu averages, the
+    dashboard KPI and the digest still look at every recipe.
     Rendered as `BranchFoodCostStrip` above the Dish Recipes list (a tile doubles as
     the branch filter). `test_branch_food_cost_api.py`.
   - **Gotcha**: point `INVENTORY_API_BASE_URL` at `127.0.0.1`, never

@@ -5,7 +5,9 @@ from django.contrib.auth import get_user_model
 from rest_framework.test import APIClient, APITestCase
 
 from apps.accounts.models import Role
-from apps.cookbook.models import Branch, DishRecipe
+from apps.cookbook.models import (
+    Branch, DishModifierGroup, DishRecipe, MenuCategory, ModifierGroup, ModifierOption,
+)
 
 User = get_user_model()
 URL = '/api/cookbook/branch-food-cost/'
@@ -75,3 +77,70 @@ class BranchFoodCostApiTests(APITestCase):
     def test_requires_costing_view(self):
         u = scoped_user('staff', 'Branch Staff', [self.dine])   # dish.view, no costing.view
         self.assertEqual(api(u).get(URL).status_code, 403)
+
+
+class BranchFoodCostChoicesTests(APITestCase):
+    """Modifier recipes are left out; the choices of one dish count once."""
+
+    def setUp(self):
+        self.luma = Branch.objects.create(name_en='Luma Test')
+        self.admin = User.objects.create_superuser('boss', password='x')
+        make_dish('Salad', 'S', cost='1.000', price='5.000', branch=self.luma)
+
+    def row(self):
+        resp = api(self.admin).get(URL)
+        return next(r for r in resp.data['branches'] if r['name_en'] == 'Luma Test')
+
+    def choice(self, base, variants, role='forced'):
+        g = ModifierGroup.objects.create(name_en=f'{base.name_en} choice')
+        for v in variants:
+            ModifierOption.objects.create(group=g, name_en=v.name_en, kind='type', variant_recipe=v)
+        DishModifierGroup.objects.create(dish=base, group=g, default_role=role)
+
+    def lomo(self, base_price=None):
+        base = make_dish('Lomo', 'LB', cost='0.500', price=base_price, branch=self.luma)
+        angus = make_dish('Lomo - Angus', 'LA', cost='4.000', price='9.000', branch=self.luma)
+        ribs = make_dish('Lomo - Ribs', 'LR', cost='6.000', price='8.000', branch=self.luma)
+        return base, angus, ribs
+
+    def test_modifier_category_is_left_out(self):
+        cat = MenuCategory.objects.create(name='Mods test', is_modifier=True)
+        make_dish('Angus Beef', 'M', cost='4.000', price='9.000', branch=self.luma)
+        DishRecipe.objects.filter(recipe_code='M').update(category=cat)
+        r = self.row()
+        self.assertEqual((r['dishes'], r['modifiers'], r['food_cost_pct']), (1, 1, '20.00'))
+
+    def test_choices_count_once_at_their_average(self):
+        base, angus, ribs = self.lomo()
+        self.choice(base, [angus, ribs])
+        r = self.row()
+        # salad 1/5 + lomo 5/8.5 — the base itself is never sold alone
+        self.assertEqual((r['total_cost'], r['total_price']), ('6.000', '13.500'))
+        self.assertEqual((r['dishes'], r['choices'], r['priced'], r['unpriced']), (2, 2, 2, 0))
+
+    def test_forced_base_price_is_ignored_but_an_optional_base_is_a_choice(self):
+        base, angus, ribs = self.lomo(base_price='3.000')
+        self.choice(base, [angus, ribs])
+        self.assertEqual(self.row()['total_cost'], '6.000')
+        DishModifierGroup.objects.update(default_role='optional')
+        self.assertEqual(self.row()['total_cost'], '4.500')   # 1 + (0.5 + 4 + 6) / 3
+
+    def test_unpriced_choice_is_not_averaged_in(self):
+        base, angus, ribs = self.lomo()
+        self.choice(base, [angus, ribs])
+        DishRecipe.objects.filter(id=ribs.id).update(selling_price=None)
+        self.assertEqual(self.row()['total_cost'], '5.000')
+        DishRecipe.objects.filter(id=angus.id).update(selling_price=None)
+        r = self.row()
+        self.assertEqual((r['dishes'], r['priced'], r['unpriced']), (2, 1, 1))
+
+    def test_dish_sold_on_its_own_or_shared_by_two_bases_stays_single(self):
+        base, angus, ribs = self.lomo()
+        DishRecipe.objects.filter(id=ribs.id).update(pos_item_name='RIBS')
+        self.choice(base, [angus, ribs])
+        r = self.row()
+        self.assertEqual((r['dishes'], r['total_cost']), (3, '11.000'))   # salad, lomo (angus), ribs
+        other = make_dish('Combo', 'CB', cost='0.500', price=None, branch=self.luma)
+        self.choice(other, [angus])
+        r = self.row()
+        self.assertEqual((r['total_cost'], r['choices']), ('11.000', 0))

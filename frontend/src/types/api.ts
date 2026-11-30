@@ -1096,7 +1096,12 @@ export interface BranchFoodCost {
   branch_id: ID
   name_en: string
   name_ar: string
+  /** dishes a customer can order — a dish sold with a choice of meat is one */
   dishes: number
+  /** modifier / add-on recipes left out of the % */
+  modifiers: number
+  /** recipes averaged into their dish because they are its choices */
+  choices: number
   priced: number
   unpriced: number
   uncosted: number

@@ -84,6 +84,16 @@ export function BranchFoodCostStrip({
                     ? t('dishes.branchCost.partial', { n: b.priced, total: b.dishes })
                     : t('dishes.branchCost.count', { n: b.dishes })}
                 </span>
+                {b.choices > 0 && (
+                  <span className="mt-0.5 block text-2xs text-ink-subtle">
+                    {t('dishes.branchCost.choices', { n: b.choices })}
+                  </span>
+                )}
+                {b.modifiers > 0 && (
+                  <span className="mt-0.5 block text-2xs text-ink-subtle">
+                    {t('dishes.branchCost.modifiers', { n: b.modifiers })}
+                  </span>
+                )}
               </button>
             </li>
           )

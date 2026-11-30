@@ -387,7 +387,7 @@ export async function fetchBranchFoodCost(): Promise<BranchFoodCostPayload> {
         }
         return [{
           branch_id: b.id, name_en: b.name_en, name_ar: b.name_ar,
-          dishes: mine.length, priced, unpriced, uncosted,
+          dishes: mine.length, modifiers: 0, choices: 0, priced, unpriced, uncosted,
           total_cost: cost.toFixed(3), total_price: price.toFixed(3),
           food_cost_pct: price > 0 ? ((cost / price) * 100).toFixed(2) : null,
         }]

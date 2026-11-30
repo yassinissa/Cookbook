@@ -12,9 +12,9 @@ from .models import (
 
 @admin.register(MenuCategory)
 class MenuCategoryAdmin(admin.ModelAdmin):
-    list_display  = ['name', 'name_ar', 'sort_order']
+    list_display  = ['name', 'name_ar', 'sort_order', 'is_modifier']
     search_fields = ['name']
-    list_filter   = ['branches']
+    list_filter   = ['branches', 'is_modifier']
     filter_horizontal = ['branches']
 
 

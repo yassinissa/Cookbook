@@ -32,6 +32,9 @@ class MenuCategory(BaseModel):
                       help_text="Arabic heading printed on the menu — the sheet keeps this "
                                 "separate from name_ar (it can differ).")
     sort_order    = models.PositiveIntegerField(default=0)
+    is_modifier   = models.BooleanField(default=False,
+                      help_text='Holds POS modifier / add-on portions, not dishes — left out of the '
+                                'branch food cost % (the dish already carries the cost).')
     branches      = models.ManyToManyField('Branch', blank=True, related_name='menu_categories',
                                     help_text='Brands that use this. A brand with any assigned uses only its own list; '
                                     'empty = offered to brands that have no list of their own.')
