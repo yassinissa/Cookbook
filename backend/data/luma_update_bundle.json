@@ -1,0 +1,4340 @@
+{
+ "branch": "luma",
+ "categories": [
+  {
+   "name": "The Sweet Elements",
+   "name_ar": "الحلويات"
+  },
+  {
+   "name": "Nikkei Zushi",
+   "name_ar": "سوشي"
+  },
+  {
+   "name": "Tiraditos",
+   "name_ar": "تيراديتوس"
+  },
+  {
+   "name": "Ceviche",
+   "name_ar": "سيفيتشي"
+  },
+  {
+   "name": "The Element Of Water",
+   "name_ar": "المشروبات"
+  },
+  {
+   "name": "Churrasco",
+   "name_ar": "شراسكو"
+  }
+ ],
+ "sections": [
+  "Dessert",
+  "Japanese",
+  "Saltado"
+ ],
+ "dishes": [
+  {
+   "key": "Churros",
+   "name_en": "Churros",
+   "name_ar": "شيـــروس",
+   "pos_item_name": "Churros/شيـــروس",
+   "selling_price": 3.7,
+   "category": "The Sweet Elements",
+   "category_ar": "الحلويات",
+   "section": "Dessert",
+   "prep_time_minutes": 5,
+   "expected_waste_pct": 5.0,
+   "include_labor_cost": true,
+   "taste_profile": "",
+   "notes": "Imported from the Luma cook book (sheet of 2026-11-28). Sheet recipe code 537.961; sheet items cost 0.475 KWD.",
+   "ingredients": [
+    {
+     "order": 1,
+     "item_sku": "B1380",
+     "item_name_snapshot": "Churros",
+     "prep_note": "Straight (20g Each)",
+     "quantity": 60.0,
+     "unit": "g"
+    },
+    {
+     "order": 2,
+     "item_sku": "B1380",
+     "item_name_snapshot": "Churros",
+     "prep_note": "Curved (25g Each)",
+     "quantity": 75.0,
+     "unit": "g"
+    },
+    {
+     "order": 3,
+     "item_sku": "B466",
+     "item_name_snapshot": "Cinnamon Powder",
+     "prep_note": "",
+     "quantity": 0.125,
+     "unit": "Ts"
+    },
+    {
+     "order": 4,
+     "item_sku": "B429",
+     "item_name_snapshot": "Sugar Bag",
+     "prep_note": "",
+     "quantity": 0.5,
+     "unit": "Ts"
+    },
+    {
+     "order": 5,
+     "item_sku": "B1095",
+     "item_name_snapshot": "Sugar Icing",
+     "prep_note": "",
+     "quantity": 0.125,
+     "unit": "Ts"
+    },
+    {
+     "order": 6,
+     "item_sku": "B1736",
+     "item_name_snapshot": "Raspberry Ganche",
+     "prep_note": "3 Dots",
+     "quantity": 20.5,
+     "unit": "g"
+    },
+    {
+     "order": 7,
+     "item_sku": "B1737",
+     "item_name_snapshot": "Milk Chocolate Sauce",
+     "prep_note": "1/4 Cup 60 ml",
+     "quantity": 70.0,
+     "unit": "ml"
+    },
+    {
+     "order": 8,
+     "item_sku": "B1735",
+     "item_name_snapshot": "Almond Streusel",
+     "prep_note": "",
+     "quantity": 1.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 9,
+     "item_sku": "B674",
+     "item_name_snapshot": "Mint Leaves",
+     "prep_note": "",
+     "quantity": 3.0,
+     "unit": "Pcs"
+    }
+   ],
+   "steps": [],
+   "sheet_items_cost": 0.47481850999999997,
+   "pos_price": 3.5
+  },
+  {
+   "key": "Kinowa Zushi",
+   "name_en": "Kinowa Zushi",
+   "name_ar": "كينوا زوشي",
+   "pos_item_name": "Kinowa Zushi/كينوا زوشي",
+   "selling_price": 3.3,
+   "category": "Nikkei Zushi",
+   "category_ar": "نايكي سوشي",
+   "section": "Japanese",
+   "prep_time_minutes": 5,
+   "expected_waste_pct": 5.0,
+   "include_labor_cost": true,
+   "taste_profile": "Zushi Rice | Quinoa | Shrimp Tempura | Avocado | Spicy Honey Sauce",
+   "notes": "Imported from the Luma cook book (updated sheet of 2026-11-30). Sheet recipe code 1122.05; sheet items cost 0.354 KWD. Arabic description: أرز الزوشي | كينوا | تيمبورا الروبيان | أفوكادو | صلصة العسل الحارة",
+   "ingredients": [
+    {
+     "order": 1,
+     "item_sku": "B1098",
+     "item_name_snapshot": "Rice Sushi Cooked",
+     "prep_note": "",
+     "quantity": 80.0,
+     "unit": "g"
+    },
+    {
+     "order": 2,
+     "item_sku": "B1990",
+     "item_name_snapshot": "Quinoa red Boiled",
+     "prep_note": "",
+     "quantity": 1.5,
+     "unit": "Ts"
+    },
+    {
+     "order": 3,
+     "item_sku": "B1991",
+     "item_name_snapshot": "Quinoa White Boiled",
+     "prep_note": "",
+     "quantity": 1.5,
+     "unit": "Ts"
+    },
+    {
+     "order": 4,
+     "item_sku": "B1887",
+     "item_name_snapshot": "Boiled Shrimp",
+     "prep_note": "(10mm Diced)",
+     "quantity": 1.0,
+     "unit": "Pcs"
+    },
+    {
+     "order": 5,
+     "item_sku": "B1099",
+     "item_name_snapshot": "Crispy Tempura",
+     "prep_note": "",
+     "quantity": 1.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 6,
+     "item_sku": "B927",
+     "item_name_snapshot": "Soy Sauce Light",
+     "prep_note": "",
+     "quantity": 0.5,
+     "unit": "Ts"
+    },
+    {
+     "order": 7,
+     "item_sku": "B1997",
+     "item_name_snapshot": "Avocado Cleaned",
+     "prep_note": "(Cubes 10mm)",
+     "quantity": 0.25,
+     "unit": "Pc"
+    },
+    {
+     "order": 8,
+     "item_sku": "B1956",
+     "item_name_snapshot": "Tempura Crispy",
+     "prep_note": "Sprinkle On Top",
+     "quantity": 1.0,
+     "unit": "Ts"
+    },
+    {
+     "order": 9,
+     "item_sku": "B1990",
+     "item_name_snapshot": "Quinoa red Boiled",
+     "prep_note": "Mixed (Fried)",
+     "quantity": 1.0,
+     "unit": "Ts"
+    },
+    {
+     "order": 10,
+     "item_sku": "B883",
+     "item_name_snapshot": "Caramel Sauce",
+     "prep_note": "Drizzle",
+     "quantity": 1.0,
+     "unit": "Ts"
+    },
+    {
+     "order": 11,
+     "item_sku": "B112",
+     "item_name_snapshot": "Bamboo Leave SasaNoHa Fz",
+     "prep_note": "",
+     "quantity": 1.0,
+     "unit": "Pc"
+    },
+    {
+     "order": 12,
+     "item_sku": "B1467",
+     "item_name_snapshot": "Affila Cress",
+     "prep_note": "",
+     "quantity": 1.0,
+     "unit": "Pc"
+    },
+    {
+     "order": 13,
+     "item_sku": "B302",
+     "item_name_snapshot": "Lettuce Mix",
+     "prep_note": "",
+     "quantity": 5.0,
+     "unit": "g"
+    }
+   ],
+   "steps": [
+    {
+     "step_number": 1,
+     "instruction": "In A Mixing Bowl, Add Rice."
+    },
+    {
+     "step_number": 2,
+     "instruction": "Add Shrimp And Fried Quinoa."
+    },
+    {
+     "step_number": 3,
+     "instruction": "Add Avocado And Crispy Breading."
+    },
+    {
+     "step_number": 4,
+     "instruction": "Add 2 Tbs. Jazzy Sauce."
+    },
+    {
+     "step_number": 5,
+     "instruction": "Add Light Soya And Mix"
+    },
+    {
+     "step_number": 6,
+     "instruction": "Mold Into 8 Cube Pieces."
+    },
+    {
+     "step_number": 7,
+     "instruction": "Arrange On A Plate With Banana Leaves And Mixed Lettuce."
+    },
+    {
+     "step_number": 8,
+     "instruction": "Sprinkle With 1 Tbsp Crispy Breading."
+    },
+    {
+     "step_number": 9,
+     "instruction": "Drizzle With Jazzy And Caramel Sauce,"
+    },
+    {
+     "step_number": 10,
+     "instruction": "Garnish With affila Cress."
+    },
+    {
+     "step_number": 11,
+     "instruction": "Serve With Jazzy Sauce On The Side. #VALUE!"
+    }
+   ],
+   "sheet_items_cost": 0.3538681666666667,
+   "pos_price": 3.1
+  },
+  {
+   "key": "Atom Zushi",
+   "name_en": "Atom Zushi",
+   "name_ar": "اتوم زوشي",
+   "pos_item_name": "Atom Zushi/اتوم زوشي",
+   "selling_price": 3.95,
+   "category": "Nikkei Zushi",
+   "category_ar": "نايكي سوشي",
+   "section": "Japanese",
+   "prep_time_minutes": 5,
+   "expected_waste_pct": 1.0,
+   "include_labor_cost": true,
+   "taste_profile": "A creamy blend of assorted spices and lentil seeds",
+   "notes": "Imported from the Luma cook book (updated sheet of 2026-11-30). Sheet recipe code 1082.75; sheet items cost 0.623 KWD. Arabic description: مزيج كريمي من التوابل المختلفة وبذور العدس",
+   "ingredients": [
+    {
+     "order": 1,
+     "item_sku": "B1098",
+     "item_name_snapshot": "Rice Sushi Cooked",
+     "prep_note": "",
+     "quantity": 60.0,
+     "unit": "g"
+    },
+    {
+     "order": 2,
+     "item_sku": "B222",
+     "item_name_snapshot": "Fish Hamachi Yellw.T",
+     "prep_note": "Small Diced",
+     "quantity": 25.0,
+     "unit": "g"
+    },
+    {
+     "order": 3,
+     "item_sku": "B214",
+     "item_name_snapshot": "Fish Salmon Fresh Fz",
+     "prep_note": "Small Diced",
+     "quantity": 25.0,
+     "unit": "g"
+    },
+    {
+     "order": 4,
+     "item_sku": "B420",
+     "item_name_snapshot": "Spring Onion",
+     "prep_note": "",
+     "quantity": 0.5,
+     "unit": "Ts"
+    },
+    {
+     "order": 5,
+     "item_sku": "B2188",
+     "item_name_snapshot": "Sesami Seeds Mix",
+     "prep_note": "",
+     "quantity": 0.125,
+     "unit": "Ts"
+    },
+    {
+     "order": 6,
+     "item_sku": "B61",
+     "item_name_snapshot": "Togarashi Powder",
+     "prep_note": "",
+     "quantity": 0.125,
+     "unit": "Ts"
+    },
+    {
+     "order": 7,
+     "item_sku": "B927",
+     "item_name_snapshot": "Soy Sauce Light",
+     "prep_note": "",
+     "quantity": 0.5,
+     "unit": "Ts"
+    },
+    {
+     "order": 8,
+     "item_sku": "B1956",
+     "item_name_snapshot": "Tempura Crispy",
+     "prep_note": "",
+     "quantity": 2.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 9,
+     "item_sku": "B112",
+     "item_name_snapshot": "Bamboo Leave SasaNoHa Fz",
+     "prep_note": "",
+     "quantity": 1.0,
+     "unit": "EA"
+    },
+    {
+     "order": 10,
+     "item_sku": "B367",
+     "item_name_snapshot": "Spicy Mayo Sauce",
+     "prep_note": "Drizzle On The Plate",
+     "quantity": 1.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 11,
+     "item_sku": "B1101",
+     "item_name_snapshot": "Miso Powder",
+     "prep_note": "Sprinkle",
+     "quantity": 0.25,
+     "unit": "Ts"
+    },
+    {
+     "order": 12,
+     "item_sku": "B553",
+     "item_name_snapshot": "Olive Oil",
+     "prep_note": "Drizzle On Top",
+     "quantity": 0.25,
+     "unit": "Ts"
+    },
+    {
+     "order": 13,
+     "item_sku": "B634",
+     "item_name_snapshot": "Chilli Shredded Pepper",
+     "prep_note": "Sprinkle On Top (Pinch)",
+     "quantity": 0.05,
+     "unit": "g"
+    },
+    {
+     "order": 14,
+     "item_sku": "B1467",
+     "item_name_snapshot": "Affila Cress",
+     "prep_note": "",
+     "quantity": 1.0,
+     "unit": "Pc"
+    },
+    {
+     "order": 15,
+     "item_sku": "B927",
+     "item_name_snapshot": "Soy Sauce Light",
+     "prep_note": "On The Side",
+     "quantity": 1.0,
+     "unit": "Ts"
+    }
+   ],
+   "steps": [
+    {
+     "step_number": 1,
+     "instruction": "In A Mixing Bowl Add Rice."
+    },
+    {
+     "step_number": 2,
+     "instruction": "Add Hamachi And Salmon."
+    },
+    {
+     "step_number": 3,
+     "instruction": "Add Spring Onion And Mixed sesame seeds."
+    },
+    {
+     "step_number": 4,
+     "instruction": "Add Togarashi, Spicy Mayo And Soya."
+    },
+    {
+     "step_number": 5,
+     "instruction": "Add Crispy Tempura And Mix."
+    },
+    {
+     "step_number": 6,
+     "instruction": "Mold Into 8 Pcs."
+    },
+    {
+     "step_number": 7,
+     "instruction": "Arrange On A Plate With Banana Leaves And Lettuce."
+    },
+    {
+     "step_number": 8,
+     "instruction": "Drizzle With Soya And olive Oil On The Top."
+    },
+    {
+     "step_number": 9,
+     "instruction": "Springkle With shredded Chilli."
+    },
+    {
+     "step_number": 10,
+     "instruction": "Soy Sauce On The Side. #VALUE!"
+    }
+   ],
+   "sheet_items_cost": 0.6231051404761905,
+   "pos_price": 3.75
+  },
+  {
+   "key": "Mikata Zushi",
+   "name_en": "Mikata Zushi",
+   "name_ar": "ميكاتا زوشي",
+   "pos_item_name": "Mikata Zushi/ميكاتا زوشي",
+   "selling_price": 3.95,
+   "category": "Nikkei Zushi",
+   "category_ar": "نايكي سوشي",
+   "section": "Japanese",
+   "prep_time_minutes": 5,
+   "expected_waste_pct": 1.0,
+   "include_labor_cost": true,
+   "taste_profile": "Zushi Rice | Seared Salmon | Shrimp Tempura | Inari | Avocado | Sesame seeds | Teriyaki Sauce | Special Sauce",
+   "notes": "Imported from the Luma cook book (updated sheet of 2026-11-30). Sheet recipe code 841.7; sheet items cost 0.902 KWD. Arabic description: أرز الزوشي | سلمون مُحمَّر | تيمبورا الروبيان | إيناري | أفوكادو | بذور السمسم | صلصة ترياكي | صلصة خاصة",
+   "ingredients": [
+    {
+     "order": 1,
+     "item_sku": "B1098",
+     "item_name_snapshot": "Rice Sushi Cooked",
+     "prep_note": "",
+     "quantity": 80.0,
+     "unit": "g"
+    },
+    {
+     "order": 2,
+     "item_sku": "B214",
+     "item_name_snapshot": "Fish Salmon Fresh Fz",
+     "prep_note": "Small (Diced Seared)",
+     "quantity": 30.0,
+     "unit": "g"
+    },
+    {
+     "order": 3,
+     "item_sku": "B1963",
+     "item_name_snapshot": "Shrimp Tempura",
+     "prep_note": "Small Diced",
+     "quantity": 1.0,
+     "unit": "Pc"
+    },
+    {
+     "order": 4,
+     "item_sku": "B1099",
+     "item_name_snapshot": "Crispy Tempura",
+     "prep_note": "",
+     "quantity": 2.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 5,
+     "item_sku": "B7",
+     "item_name_snapshot": "Tofu",
+     "prep_note": "1 Pc Small Diced",
+     "quantity": 15.0,
+     "unit": "g"
+    },
+    {
+     "order": 6,
+     "item_sku": "B1997",
+     "item_name_snapshot": "Avocado Cleaned",
+     "prep_note": "Small Diced",
+     "quantity": 0.5,
+     "unit": "Pc"
+    },
+    {
+     "order": 7,
+     "item_sku": "B112",
+     "item_name_snapshot": "Bamboo Leave SasaNoHa Fz",
+     "prep_note": "",
+     "quantity": 1.0,
+     "unit": "EA"
+    },
+    {
+     "order": 8,
+     "item_sku": "B362",
+     "item_name_snapshot": "Dune Sauce",
+     "prep_note": "Drizzle On Plate",
+     "quantity": 1.0,
+     "unit": "Ts"
+    },
+    {
+     "order": 9,
+     "item_sku": "B295",
+     "item_name_snapshot": "Mayonneise",
+     "prep_note": "Drizzle On Top",
+     "quantity": 1.0,
+     "unit": "Ts"
+    },
+    {
+     "order": 10,
+     "item_sku": "B1099",
+     "item_name_snapshot": "Crispy Tempura",
+     "prep_note": "Sprinkle",
+     "quantity": 1.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 11,
+     "item_sku": "B369",
+     "item_name_snapshot": "Teriyaki Sauce",
+     "prep_note": "Drizzle",
+     "quantity": 1.0,
+     "unit": "Ts"
+    },
+    {
+     "order": 12,
+     "item_sku": "B2188",
+     "item_name_snapshot": "Sesami Seeds Mix",
+     "prep_note": "Sprinkle",
+     "quantity": 0.25,
+     "unit": "Ts"
+    },
+    {
+     "order": 13,
+     "item_sku": "B1467",
+     "item_name_snapshot": "Affila Cress",
+     "prep_note": "",
+     "quantity": 1.0,
+     "unit": "Pc"
+    },
+    {
+     "order": 14,
+     "item_sku": "B362",
+     "item_name_snapshot": "Dune Sauce",
+     "prep_note": "On The Side",
+     "quantity": 1.0,
+     "unit": "Tbs"
+    }
+   ],
+   "steps": [],
+   "sheet_items_cost": 0.9023364166666666,
+   "pos_price": 3.75
+  },
+  {
+   "key": "Ronda Zushi",
+   "name_en": "Ronda Zushi",
+   "name_ar": "روندا زوشي",
+   "pos_item_name": "Ronda Zushi/روندا زوشي",
+   "selling_price": 3.95,
+   "category": "Nikkei Zushi",
+   "category_ar": "نايكي سوشي",
+   "section": "Japanese",
+   "prep_time_minutes": 5,
+   "expected_waste_pct": 10.0,
+   "include_labor_cost": true,
+   "taste_profile": "",
+   "notes": "Imported from the Luma cook book (updated sheet of 2026-11-30). Sheet recipe code 543.95; sheet items cost 0.879 KWD.",
+   "ingredients": [
+    {
+     "order": 1,
+     "item_sku": "B1098",
+     "item_name_snapshot": "Rice Sushi Cooked",
+     "prep_note": "",
+     "quantity": 80.0,
+     "unit": "g"
+    },
+    {
+     "order": 2,
+     "item_sku": "B176",
+     "item_name_snapshot": "Crab Stick Kani Kama Fz",
+     "prep_note": "",
+     "quantity": 1.0,
+     "unit": "Pc"
+    },
+    {
+     "order": 3,
+     "item_sku": "B1963",
+     "item_name_snapshot": "Shrimp Tempura",
+     "prep_note": "Small Diced",
+     "quantity": 1.0,
+     "unit": "Pc"
+    },
+    {
+     "order": 4,
+     "item_sku": "B761",
+     "item_name_snapshot": "Jazzy Sauce",
+     "prep_note": "",
+     "quantity": 1.0,
+     "unit": "Ts"
+    },
+    {
+     "order": 5,
+     "item_sku": "B1956",
+     "item_name_snapshot": "Tempura Crispy",
+     "prep_note": "",
+     "quantity": 3.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 6,
+     "item_sku": "B352",
+     "item_name_snapshot": "Cheese Cream",
+     "prep_note": "",
+     "quantity": 1.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 7,
+     "item_sku": "B1997",
+     "item_name_snapshot": "Avocado Cleaned",
+     "prep_note": "Small Diced",
+     "quantity": 0.5,
+     "unit": "Pc"
+    },
+    {
+     "order": 8,
+     "item_sku": "B112",
+     "item_name_snapshot": "Bamboo Leave SasaNoHa Fz",
+     "prep_note": "",
+     "quantity": 1.0,
+     "unit": "EA"
+    },
+    {
+     "order": 9,
+     "item_sku": "B362",
+     "item_name_snapshot": "Dune Sauce",
+     "prep_note": "Drizzle On Plate",
+     "quantity": 1.0,
+     "unit": "Ts"
+    },
+    {
+     "order": 11,
+     "item_sku": "B1539",
+     "item_name_snapshot": "Caramel Sauce",
+     "prep_note": "",
+     "quantity": 1.0,
+     "unit": "Ts"
+    },
+    {
+     "order": 12,
+     "item_sku": "B2188",
+     "item_name_snapshot": "Sesami Seeds Mix",
+     "prep_note": "Sprinkle",
+     "quantity": 0.5,
+     "unit": "Ts"
+    },
+    {
+     "order": 13,
+     "item_sku": "B1467",
+     "item_name_snapshot": "Affila Cress",
+     "prep_note": "",
+     "quantity": 1.0,
+     "unit": "Pc"
+    }
+   ],
+   "steps": [],
+   "sheet_items_cost": 0.8785326507092198,
+   "pos_price": 3.75
+  },
+  {
+   "key": "Cali Beach Zushi",
+   "name_en": "Cali Beach Zushi",
+   "name_ar": "كالي بيتش زوشي",
+   "pos_item_name": "Cali Beach Zushi/كالي بيتش زوشي",
+   "selling_price": 3.7,
+   "category": "Nikkei Zushi",
+   "category_ar": "نايكي سوشي",
+   "section": "Japanese",
+   "prep_time_minutes": 5,
+   "expected_waste_pct": 1.0,
+   "include_labor_cost": true,
+   "taste_profile": "",
+   "notes": "Imported from the Luma cook book (updated sheet of 2026-11-30). Sheet recipe code 486.25; sheet items cost 0.905 KWD.",
+   "ingredients": [
+    {
+     "order": 1,
+     "item_sku": "B1098",
+     "item_name_snapshot": "Rice Sushi Cooked",
+     "prep_note": "",
+     "quantity": 80.0,
+     "unit": "g"
+    },
+    {
+     "order": 2,
+     "item_sku": "B176",
+     "item_name_snapshot": "Crab Stick Kani Kama Fz",
+     "prep_note": "",
+     "quantity": 2.0,
+     "unit": "Pcs"
+    },
+    {
+     "order": 3,
+     "item_sku": "B295",
+     "item_name_snapshot": "Mayonneise",
+     "prep_note": "",
+     "quantity": 1.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 4,
+     "item_sku": "B1099",
+     "item_name_snapshot": "Crispy Tempura",
+     "prep_note": "",
+     "quantity": 2.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 5,
+     "item_sku": "B18",
+     "item_name_snapshot": "Cucumber",
+     "prep_note": "Small Diced",
+     "quantity": 1.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 6,
+     "item_sku": "B1997",
+     "item_name_snapshot": "Avocado Cleaned",
+     "prep_note": "Small Diced",
+     "quantity": 0.25,
+     "unit": "Pc"
+    },
+    {
+     "order": 7,
+     "item_sku": "B927",
+     "item_name_snapshot": "Soy Sauce Light",
+     "prep_note": "",
+     "quantity": 0.25,
+     "unit": "Ts"
+    },
+    {
+     "order": 8,
+     "item_sku": "B69",
+     "item_name_snapshot": "Tobikko Orange Fz",
+     "prep_note": "Breading",
+     "quantity": 2.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 9,
+     "item_sku": "B112",
+     "item_name_snapshot": "Bamboo Leave SasaNoHa Fz",
+     "prep_note": "",
+     "quantity": 1.0,
+     "unit": "EA"
+    },
+    {
+     "order": 10,
+     "item_sku": "B295",
+     "item_name_snapshot": "Mayonneise",
+     "prep_note": "Drizzle On Plate",
+     "quantity": 1.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 11,
+     "item_sku": "B418",
+     "item_name_snapshot": "Soy Sauce LightYellow",
+     "prep_note": "On The Side",
+     "quantity": 1.0,
+     "unit": "Tbs"
+    }
+   ],
+   "steps": [],
+   "sheet_items_cost": 0.9048040416666666,
+   "pos_price": 3.5
+  },
+  {
+   "key": "Akami Zushi",
+   "name_en": "Akami Zushi",
+   "name_ar": "اكامي زوشي",
+   "pos_item_name": "Akami Zushi/اكامي زوشي",
+   "selling_price": 4.95,
+   "category": "Nikkei Zushi",
+   "category_ar": "نايكي سوشي",
+   "section": "Japanese",
+   "prep_time_minutes": 5,
+   "expected_waste_pct": 1.0,
+   "include_labor_cost": true,
+   "taste_profile": "",
+   "notes": "Imported from the Luma cook book (updated sheet of 2026-11-30). Sheet recipe code 1020.075; sheet items cost 0.763 KWD.",
+   "ingredients": [
+    {
+     "order": 1,
+     "item_sku": "B1098",
+     "item_name_snapshot": "Rice Sushi Cooked",
+     "prep_note": "",
+     "quantity": 80.0,
+     "unit": "g"
+    },
+    {
+     "order": 2,
+     "item_sku": "B210",
+     "item_name_snapshot": "Fish Tuna Maguro Fz",
+     "prep_note": "10mm Diced",
+     "quantity": 40.0,
+     "unit": "g"
+    },
+    {
+     "order": 3,
+     "item_sku": "B1997",
+     "item_name_snapshot": "Avocado Cleaned",
+     "prep_note": "Diced 10mm",
+     "quantity": 0.5,
+     "unit": "Pc"
+    },
+    {
+     "order": 4,
+     "item_sku": "B2116",
+     "item_name_snapshot": "Playa Sauce",
+     "prep_note": "",
+     "quantity": 0.5,
+     "unit": "Ts"
+    },
+    {
+     "order": 5,
+     "item_sku": "B367",
+     "item_name_snapshot": "Spicy Mayo Sauce",
+     "prep_note": "",
+     "quantity": 0.5,
+     "unit": "Ts"
+    },
+    {
+     "order": 6,
+     "item_sku": "B1543",
+     "item_name_snapshot": "Red Chimchuri",
+     "prep_note": "",
+     "quantity": 1.0,
+     "unit": "Ts"
+    },
+    {
+     "order": 7,
+     "item_sku": "B1099",
+     "item_name_snapshot": "Crispy Tempura",
+     "prep_note": "",
+     "quantity": 2.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 8,
+     "item_sku": "B420",
+     "item_name_snapshot": "Spring Onion",
+     "prep_note": "",
+     "quantity": 0.25,
+     "unit": "Ts"
+    },
+    {
+     "order": 9,
+     "item_sku": "B400",
+     "item_name_snapshot": "Sesame Oil",
+     "prep_note": "",
+     "quantity": 0.125,
+     "unit": "Ts"
+    },
+    {
+     "order": 10,
+     "item_sku": "B1956",
+     "item_name_snapshot": "Tempura Crispy",
+     "prep_note": "Breading (Mix W/ Playa Sauce)",
+     "quantity": 1.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 11,
+     "item_sku": "B420",
+     "item_name_snapshot": "Spring Onion",
+     "prep_note": "Sprinkle",
+     "quantity": 0.25,
+     "unit": "Ts"
+    },
+    {
+     "order": 12,
+     "item_sku": "B112",
+     "item_name_snapshot": "Bamboo Leave SasaNoHa Fz",
+     "prep_note": "",
+     "quantity": 1.0,
+     "unit": "EA"
+    },
+    {
+     "order": 13,
+     "item_sku": "B2116",
+     "item_name_snapshot": "Playa Sauce",
+     "prep_note": "Drizzle On The Plate",
+     "quantity": 1.0,
+     "unit": "Ts"
+    },
+    {
+     "order": 14,
+     "item_sku": "B1467",
+     "item_name_snapshot": "Affila Cress",
+     "prep_note": "",
+     "quantity": 1.0,
+     "unit": "Pc"
+    },
+    {
+     "order": 15,
+     "item_sku": "B927",
+     "item_name_snapshot": "Soy Sauce Light",
+     "prep_note": "",
+     "quantity": 1.0,
+     "unit": "Ts"
+    }
+   ],
+   "steps": [
+    {
+     "step_number": 1,
+     "instruction": "In A Mixing Bowl Add Rice."
+    },
+    {
+     "step_number": 2,
+     "instruction": "Add The Tuna, Avocado, Chili Garlic."
+    },
+    {
+     "step_number": 3,
+     "instruction": "Add Spring Onion, Spicy Mayo And Chimichuri."
+    },
+    {
+     "step_number": 4,
+     "instruction": "Add Soy Sauce, Crispy Tempura And Mix."
+    },
+    {
+     "step_number": 5,
+     "instruction": "Mold Into 8 Pcs."
+    },
+    {
+     "step_number": 6,
+     "instruction": "Arrange On A Plate With Banana Leaves And Lettuce."
+    },
+    {
+     "step_number": 7,
+     "instruction": "Drizzle With Soy Sauce."
+    },
+    {
+     "step_number": 8,
+     "instruction": "Drizzle With Olive And Sesame Oil."
+    },
+    {
+     "step_number": 9,
+     "instruction": "Mix1 Tbs. Crispy Tempura And 1/4 Ts. Chili Garlic."
+    },
+    {
+     "step_number": 10,
+     "instruction": "Sprinkle On The Top."
+    },
+    {
+     "step_number": 11,
+     "instruction": "Served With Soy Sauce On The Side."
+    }
+   ],
+   "sheet_items_cost": 0.7632162256776557,
+   "pos_price": 3.75
+  },
+  {
+   "key": "Lima Zushi",
+   "name_en": "Lima Zushi",
+   "name_ar": "ليما زوشي",
+   "pos_item_name": "Lima Zushi/ليما زوشي",
+   "selling_price": 3.95,
+   "category": "Nikkei Zushi",
+   "category_ar": "نايكي سوشي",
+   "section": "Japanese",
+   "prep_time_minutes": 5,
+   "expected_waste_pct": 1.0,
+   "include_labor_cost": true,
+   "taste_profile": "",
+   "notes": "Imported from the Luma cook book (updated sheet of 2026-11-30). Sheet recipe code 421.95; sheet items cost 0.733 KWD.",
+   "ingredients": [
+    {
+     "order": 1,
+     "item_sku": "B1098",
+     "item_name_snapshot": "Rice Sushi Cooked",
+     "prep_note": "",
+     "quantity": 80.0,
+     "unit": "g"
+    },
+    {
+     "order": 2,
+     "item_sku": "B1963",
+     "item_name_snapshot": "Shrimp Tempura",
+     "prep_note": "Small diced",
+     "quantity": 1.0,
+     "unit": "Pc"
+    },
+    {
+     "order": 3,
+     "item_sku": "B2107",
+     "item_name_snapshot": "Diced Carrot",
+     "prep_note": "",
+     "quantity": 2.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 4,
+     "item_sku": "B176",
+     "item_name_snapshot": "Crab Stick Kani Kama Fz",
+     "prep_note": "",
+     "quantity": 1.0,
+     "unit": "Pc"
+    },
+    {
+     "order": 5,
+     "item_sku": "B362",
+     "item_name_snapshot": "Dune Sauce",
+     "prep_note": "",
+     "quantity": 2.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 6,
+     "item_sku": "B1957",
+     "item_name_snapshot": "Dune Crispy",
+     "prep_note": "",
+     "quantity": 2.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 7,
+     "item_sku": "B112",
+     "item_name_snapshot": "Bamboo Leave SasaNoHa Fz",
+     "prep_note": "",
+     "quantity": 1.0,
+     "unit": "Pc"
+    },
+    {
+     "order": 8,
+     "item_sku": "B1957",
+     "item_name_snapshot": "Dune Crispy",
+     "prep_note": "Breading",
+     "quantity": 4.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 9,
+     "item_sku": "B362",
+     "item_name_snapshot": "Dune Sauce",
+     "prep_note": "Drizzle On Top",
+     "quantity": 1.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 10,
+     "item_sku": "B362",
+     "item_name_snapshot": "Dune Sauce",
+     "prep_note": "Served On The Side",
+     "quantity": 1.0,
+     "unit": "Tbs"
+    }
+   ],
+   "steps": [],
+   "sheet_items_cost": 0.7327294166666667,
+   "pos_price": 3.75
+  },
+  {
+   "key": "Crab Zushi",
+   "name_en": "Crab Zushi",
+   "name_ar": "كراب زوشي",
+   "pos_item_name": "Crab Zushi/كراب زوشي",
+   "selling_price": 3.95,
+   "category": "Nikkei Zushi",
+   "category_ar": "نايكي سوشي",
+   "section": "Japanese",
+   "prep_time_minutes": 5,
+   "expected_waste_pct": 1.0,
+   "include_labor_cost": true,
+   "taste_profile": "",
+   "notes": "Imported from the Luma cook book (updated sheet of 2026-11-30). Sheet recipe code 644.25; sheet items cost 0.9 KWD.",
+   "ingredients": [
+    {
+     "order": 1,
+     "item_sku": "B1098",
+     "item_name_snapshot": "Rice Sushi Cooked",
+     "prep_note": "",
+     "quantity": 80.0,
+     "unit": "g"
+    },
+    {
+     "order": 2,
+     "item_sku": "B176",
+     "item_name_snapshot": "Crab Stick Kani Kama Fz",
+     "prep_note": "",
+     "quantity": 2.0,
+     "unit": "Pcs"
+    },
+    {
+     "order": 3,
+     "item_sku": "B2118",
+     "item_name_snapshot": "Truffle Aoili",
+     "prep_note": "",
+     "quantity": 0.25,
+     "unit": "Ts"
+    },
+    {
+     "order": 4,
+     "item_sku": "B1099",
+     "item_name_snapshot": "Crispy Tempura",
+     "prep_note": "",
+     "quantity": 2.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 5,
+     "item_sku": "B420",
+     "item_name_snapshot": "Spring Onion",
+     "prep_note": "",
+     "quantity": 0.5,
+     "unit": "Ts"
+    },
+    {
+     "order": 6,
+     "item_sku": "B69",
+     "item_name_snapshot": "Tobikko Orange Fz",
+     "prep_note": "",
+     "quantity": 1.0,
+     "unit": "Ts"
+    },
+    {
+     "order": 7,
+     "item_sku": "B362",
+     "item_name_snapshot": "Dune Sauce",
+     "prep_note": "",
+     "quantity": 1.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 8,
+     "item_sku": "B112",
+     "item_name_snapshot": "Bamboo Leave SasaNoHa Fz",
+     "prep_note": "",
+     "quantity": 1.0,
+     "unit": "EA"
+    },
+    {
+     "order": 9,
+     "item_sku": "B362",
+     "item_name_snapshot": "Dune Sauce",
+     "prep_note": "Drizzle On The Plate",
+     "quantity": 1.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 10,
+     "item_sku": "B295",
+     "item_name_snapshot": "Mayonneise",
+     "prep_note": "Drizzle",
+     "quantity": 1.0,
+     "unit": "Ts"
+    },
+    {
+     "order": 11,
+     "item_sku": "B1099",
+     "item_name_snapshot": "Crispy Tempura",
+     "prep_note": "Sprinkle",
+     "quantity": 1.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 12,
+     "item_sku": "B369",
+     "item_name_snapshot": "Teriyaki Sauce",
+     "prep_note": "Drizzle",
+     "quantity": 1.0,
+     "unit": "Ts"
+    },
+    {
+     "order": 13,
+     "item_sku": "B69",
+     "item_name_snapshot": "Tobikko Orange Fz",
+     "prep_note": "Sprinkle",
+     "quantity": 1.0,
+     "unit": "Ts"
+    },
+    {
+     "order": 14,
+     "item_sku": "B420",
+     "item_name_snapshot": "Spring Onion",
+     "prep_note": "Sprinkle",
+     "quantity": 0.5,
+     "unit": "Ts"
+    },
+    {
+     "order": 15,
+     "item_sku": "B2118",
+     "item_name_snapshot": "Truffle Aoili",
+     "prep_note": "Sprinkle",
+     "quantity": 0.5,
+     "unit": "Ts"
+    },
+    {
+     "order": 16,
+     "item_sku": "B1467",
+     "item_name_snapshot": "Affila Cress",
+     "prep_note": "",
+     "quantity": 1.0,
+     "unit": "Pc"
+    },
+    {
+     "order": 17,
+     "item_sku": "B362",
+     "item_name_snapshot": "Dune Sauce",
+     "prep_note": "On The Side",
+     "quantity": 1.0,
+     "unit": "Tbs"
+    }
+   ],
+   "steps": [],
+   "sheet_items_cost": 0.8996446309523811,
+   "pos_price": 3.75
+  },
+  {
+   "key": "Jazzy Zushi",
+   "name_en": "Jazzy Zushi",
+   "name_ar": "جازي زوشي",
+   "pos_item_name": "Jazzy Zushi/جازي زوشي",
+   "selling_price": 3.95,
+   "category": "Nikkei Zushi",
+   "category_ar": "نايكي سوشي",
+   "section": "Japanese",
+   "prep_time_minutes": 5,
+   "expected_waste_pct": 5.0,
+   "include_labor_cost": true,
+   "taste_profile": "",
+   "notes": "Imported from the Luma cook book (updated sheet of 2026-11-30). Sheet recipe code 515.45; sheet items cost 0.797 KWD.",
+   "ingredients": [
+    {
+     "order": 1,
+     "item_sku": "B1098",
+     "item_name_snapshot": "Rice Sushi Cooked",
+     "prep_note": "",
+     "quantity": 80.0,
+     "unit": "g"
+    },
+    {
+     "order": 2,
+     "item_sku": "B176",
+     "item_name_snapshot": "Crab Stick Kani Kama Fz",
+     "prep_note": "",
+     "quantity": 1.0,
+     "unit": "Pc"
+    },
+    {
+     "order": 3,
+     "item_sku": "B1963",
+     "item_name_snapshot": "Shrimp Tempura",
+     "prep_note": "Small Diced",
+     "quantity": 1.0,
+     "unit": "Pc"
+    },
+    {
+     "order": 4,
+     "item_sku": "B1099",
+     "item_name_snapshot": "Crispy Tempura",
+     "prep_note": "",
+     "quantity": 2.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 5,
+     "item_sku": "B367",
+     "item_name_snapshot": "Spicy Mayo Sauce",
+     "prep_note": "",
+     "quantity": 1.0,
+     "unit": "Ts"
+    },
+    {
+     "order": 6,
+     "item_sku": "B1997",
+     "item_name_snapshot": "Avocado Cleaned",
+     "prep_note": "Small Diced",
+     "quantity": 0.5,
+     "unit": "Pc"
+    },
+    {
+     "order": 7,
+     "item_sku": "B18",
+     "item_name_snapshot": "Cucumber",
+     "prep_note": "Small Diced",
+     "quantity": 20.0,
+     "unit": "g"
+    },
+    {
+     "order": 8,
+     "item_sku": "B112",
+     "item_name_snapshot": "Bamboo Leave SasaNoHa Fz",
+     "prep_note": "",
+     "quantity": 1.0,
+     "unit": "EA"
+    },
+    {
+     "order": 9,
+     "item_sku": "B362",
+     "item_name_snapshot": "Dune Sauce",
+     "prep_note": "Drizzle On The Plate",
+     "quantity": 1.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 10,
+     "item_sku": "B369",
+     "item_name_snapshot": "Teriyaki Sauce",
+     "prep_note": "",
+     "quantity": 1.0,
+     "unit": "Ts"
+    },
+    {
+     "order": 11,
+     "item_sku": "B1467",
+     "item_name_snapshot": "Affila Cress",
+     "prep_note": "",
+     "quantity": 1.0,
+     "unit": "Pc"
+    }
+   ],
+   "steps": [],
+   "sheet_items_cost": 0.7965604166666667,
+   "pos_price": 3.75
+  },
+  {
+   "key": "Volcano Zushi",
+   "name_en": "Volcano Zushi",
+   "name_ar": "فولكانو زوشي",
+   "pos_item_name": "Volcano Zushi/فولكانو زوشي",
+   "selling_price": 3.95,
+   "category": "Nikkei Zushi",
+   "category_ar": "نايكي سوشي",
+   "section": "Japanese",
+   "prep_time_minutes": 5,
+   "expected_waste_pct": 1.0,
+   "include_labor_cost": true,
+   "taste_profile": "",
+   "notes": "Imported from the Luma cook book (updated sheet of 2026-11-30). Sheet recipe code 629.375; sheet items cost 0.653 KWD.",
+   "ingredients": [
+    {
+     "order": 1,
+     "item_sku": "B1098",
+     "item_name_snapshot": "Rice Sushi Cooked",
+     "prep_note": "",
+     "quantity": 80.0,
+     "unit": "g"
+    },
+    {
+     "order": 2,
+     "item_sku": "B176",
+     "item_name_snapshot": "Crab Stick Kani Kama Fz",
+     "prep_note": "",
+     "quantity": 2.0,
+     "unit": "Pcs"
+    },
+    {
+     "order": 3,
+     "item_sku": "B1887",
+     "item_name_snapshot": "Boiled Shrimp",
+     "prep_note": "Small Diced",
+     "quantity": 1.0,
+     "unit": "Pc"
+    },
+    {
+     "order": 4,
+     "item_sku": "B1099",
+     "item_name_snapshot": "Crispy Tempura",
+     "prep_note": "",
+     "quantity": 1.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 5,
+     "item_sku": "B1957",
+     "item_name_snapshot": "Dune Crispy",
+     "prep_note": "",
+     "quantity": 1.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 6,
+     "item_sku": "B362",
+     "item_name_snapshot": "Dune Sauce",
+     "prep_note": "",
+     "quantity": 1.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 7,
+     "item_sku": "B364",
+     "item_name_snapshot": "Kindo Sauce",
+     "prep_note": "",
+     "quantity": 1.0,
+     "unit": "Ts"
+    },
+    {
+     "order": 8,
+     "item_sku": "B2188",
+     "item_name_snapshot": "Sesami Seeds Mix",
+     "prep_note": "",
+     "quantity": 0.25,
+     "unit": "Ts"
+    },
+    {
+     "order": 9,
+     "item_sku": "B420",
+     "item_name_snapshot": "Spring Onion",
+     "prep_note": "",
+     "quantity": 0.5,
+     "unit": "Ts"
+    },
+    {
+     "order": 10,
+     "item_sku": "B112",
+     "item_name_snapshot": "Bamboo Leave SasaNoHa Fz",
+     "prep_note": "",
+     "quantity": 1.0,
+     "unit": "EA"
+    },
+    {
+     "order": 11,
+     "item_sku": "B362",
+     "item_name_snapshot": "Dune Sauce",
+     "prep_note": "Drizzle On The Plate",
+     "quantity": 1.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 12,
+     "item_sku": "B362",
+     "item_name_snapshot": "Dune Sauce",
+     "prep_note": "Drizzle",
+     "quantity": 1.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 13,
+     "item_sku": "B1957",
+     "item_name_snapshot": "Dune Crispy",
+     "prep_note": "Sprinkle",
+     "quantity": 1.5,
+     "unit": "Ts"
+    },
+    {
+     "order": 14,
+     "item_sku": "B1956",
+     "item_name_snapshot": "Tempura Crispy",
+     "prep_note": "Sprinkle",
+     "quantity": 1.5,
+     "unit": "Ts"
+    },
+    {
+     "order": 15,
+     "item_sku": "B1467",
+     "item_name_snapshot": "Affila Cress",
+     "prep_note": "",
+     "quantity": 1.0,
+     "unit": "Pc"
+    },
+    {
+     "order": 16,
+     "item_sku": "B362",
+     "item_name_snapshot": "Dune Sauce",
+     "prep_note": "On The Side",
+     "quantity": 1.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 17,
+     "item_sku": "B364",
+     "item_name_snapshot": "Kindo Sauce",
+     "prep_note": "On The Side",
+     "quantity": 0.125,
+     "unit": "Ts"
+    }
+   ],
+   "steps": [],
+   "sheet_items_cost": 0.6526858738095239,
+   "pos_price": 3.75
+  },
+  {
+   "key": "Ola Zushi",
+   "name_en": "Ola Zushi",
+   "name_ar": "اولا زوشي",
+   "pos_item_name": "Ola Zushi/اولا زوشي",
+   "selling_price": 3.95,
+   "category": "Nikkei Zushi",
+   "category_ar": "نايكي سوشي",
+   "section": "Japanese",
+   "prep_time_minutes": 5,
+   "expected_waste_pct": 1.0,
+   "include_labor_cost": true,
+   "taste_profile": "",
+   "notes": "Imported from the Luma cook book (updated sheet of 2026-11-30). Sheet recipe code 548.45; sheet items cost 1.0 KWD.",
+   "ingredients": [
+    {
+     "order": 1,
+     "item_sku": "B1098",
+     "item_name_snapshot": "Rice Sushi Cooked",
+     "prep_note": "",
+     "quantity": 80.0,
+     "unit": "g"
+    },
+    {
+     "order": 2,
+     "item_sku": "B176",
+     "item_name_snapshot": "Crab Stick Kani Kama Fz",
+     "prep_note": "",
+     "quantity": 2.0,
+     "unit": "Pcs"
+    },
+    {
+     "order": 3,
+     "item_sku": "B1997",
+     "item_name_snapshot": "Avocado Cleaned",
+     "prep_note": "Small Diced",
+     "quantity": 0.5,
+     "unit": "Pc"
+    },
+    {
+     "order": 4,
+     "item_sku": "B1099",
+     "item_name_snapshot": "Crispy Tempura",
+     "prep_note": "",
+     "quantity": 2.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 5,
+     "item_sku": "B7",
+     "item_name_snapshot": "Tofu",
+     "prep_note": "1 Pc Small diced",
+     "quantity": 15.0,
+     "unit": "g"
+    },
+    {
+     "order": 6,
+     "item_sku": "B362",
+     "item_name_snapshot": "Dune Sauce",
+     "prep_note": "",
+     "quantity": 1.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 7,
+     "item_sku": "B112",
+     "item_name_snapshot": "Bamboo Leave SasaNoHa Fz",
+     "prep_note": "",
+     "quantity": 1.0,
+     "unit": "EA"
+    },
+    {
+     "order": 8,
+     "item_sku": "B362",
+     "item_name_snapshot": "Dune Sauce",
+     "prep_note": "Drizzle",
+     "quantity": 1.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 9,
+     "item_sku": "B67",
+     "item_name_snapshot": "Tobikko Black Fz",
+     "prep_note": "Breading",
+     "quantity": 2.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 10,
+     "item_sku": "B295",
+     "item_name_snapshot": "Mayonneise",
+     "prep_note": "Drizzle",
+     "quantity": 1.0,
+     "unit": "Ts"
+    },
+    {
+     "order": 11,
+     "item_sku": "B1099",
+     "item_name_snapshot": "Crispy Tempura",
+     "prep_note": "Sprinkle",
+     "quantity": 1.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 12,
+     "item_sku": "B369",
+     "item_name_snapshot": "Teriyaki Sauce",
+     "prep_note": "Drizzle",
+     "quantity": 1.0,
+     "unit": "Ts"
+    },
+    {
+     "order": 13,
+     "item_sku": "B362",
+     "item_name_snapshot": "Dune Sauce",
+     "prep_note": "On The Side",
+     "quantity": 1.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 14,
+     "item_sku": "B1467",
+     "item_name_snapshot": "Affila Cress",
+     "prep_note": "",
+     "quantity": 1.0,
+     "unit": "Pc"
+    }
+   ],
+   "steps": [],
+   "sheet_items_cost": 0.9995964166666669,
+   "pos_price": 3.75
+  },
+  {
+   "key": "Hashi Zushi",
+   "name_en": "Hashi Zushi",
+   "name_ar": "هاشي زوشي",
+   "pos_item_name": "Hashi Zushi/هاشي زوشي",
+   "selling_price": 3.95,
+   "category": "Nikkei Zushi",
+   "category_ar": "نايكي سوشي",
+   "section": "Japanese",
+   "prep_time_minutes": 5,
+   "expected_waste_pct": 1.0,
+   "include_labor_cost": true,
+   "taste_profile": "",
+   "notes": "Imported from the Luma cook book (updated sheet of 2026-11-30). Sheet recipe code 581.95; sheet items cost 0.903 KWD.",
+   "ingredients": [
+    {
+     "order": 1,
+     "item_sku": "B1098",
+     "item_name_snapshot": "Rice Sushi Cooked",
+     "prep_note": "",
+     "quantity": 80.0,
+     "unit": "g"
+    },
+    {
+     "order": 2,
+     "item_sku": "B1963",
+     "item_name_snapshot": "Shrimp Tempura",
+     "prep_note": "",
+     "quantity": 1.0,
+     "unit": "Pc"
+    },
+    {
+     "order": 3,
+     "item_sku": "B176",
+     "item_name_snapshot": "Crab Stick Kani Kama Fz",
+     "prep_note": "",
+     "quantity": 2.0,
+     "unit": "Pcs"
+    },
+    {
+     "order": 4,
+     "item_sku": "B1099",
+     "item_name_snapshot": "Crispy Tempura",
+     "prep_note": "",
+     "quantity": 2.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 5,
+     "item_sku": "B367",
+     "item_name_snapshot": "Spicy Mayo Sauce",
+     "prep_note": "Ice Cubs (5 Pcs)",
+     "quantity": 1.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 6,
+     "item_sku": "B362",
+     "item_name_snapshot": "Dune Sauce",
+     "prep_note": "",
+     "quantity": 2.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 7,
+     "item_sku": "B97",
+     "item_name_snapshot": "Zatar Leaves",
+     "prep_note": "Chopped",
+     "quantity": 2.0,
+     "unit": "Pc"
+    },
+    {
+     "order": 8,
+     "item_sku": "B67",
+     "item_name_snapshot": "Tobikko Black Fz",
+     "prep_note": "",
+     "quantity": 1.0,
+     "unit": "Ts"
+    },
+    {
+     "order": 9,
+     "item_sku": "B420",
+     "item_name_snapshot": "Spring Onion",
+     "prep_note": "",
+     "quantity": 0.5,
+     "unit": "Ts"
+    },
+    {
+     "order": 10,
+     "item_sku": "B112",
+     "item_name_snapshot": "Bamboo Leave SasaNoHa Fz",
+     "prep_note": "",
+     "quantity": 1.0,
+     "unit": "EA"
+    },
+    {
+     "order": 11,
+     "item_sku": "B362",
+     "item_name_snapshot": "Dune Sauce",
+     "prep_note": "Drizzle On The Plate",
+     "quantity": 1.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 12,
+     "item_sku": "B367",
+     "item_name_snapshot": "Spicy Mayo Sauce",
+     "prep_note": "Dots",
+     "quantity": 1.0,
+     "unit": "Ts"
+    },
+    {
+     "order": 14,
+     "item_sku": "B420",
+     "item_name_snapshot": "Spring Onion",
+     "prep_note": "Sprinkle",
+     "quantity": 0.5,
+     "unit": "Ts"
+    },
+    {
+     "order": 15,
+     "item_sku": "B1467",
+     "item_name_snapshot": "Affila Cress",
+     "prep_note": "",
+     "quantity": 1.0,
+     "unit": "Pc"
+    },
+    {
+     "order": 16,
+     "item_sku": "B362",
+     "item_name_snapshot": "Dune Sauce",
+     "prep_note": "On The Side",
+     "quantity": 1.0,
+     "unit": "Tbs"
+    }
+   ],
+   "steps": [],
+   "sheet_items_cost": 0.9028511309523811,
+   "pos_price": 3.75
+  },
+  {
+   "key": "Nikkei Bowl",
+   "name_en": "Nikkei Bowl",
+   "name_ar": "نيكاي بول",
+   "pos_item_name": "Nikkei Bowl/نيكاي بول",
+   "selling_price": 4.85,
+   "category": "Nikkei Zushi",
+   "category_ar": "نايكي سوشي",
+   "section": "Japanese",
+   "prep_time_minutes": 5,
+   "expected_waste_pct": 3.0,
+   "include_labor_cost": true,
+   "taste_profile": "",
+   "notes": "Imported from the Luma cook book (updated sheet of 2026-11-30). Sheet recipe code 690.45; sheet items cost 1.41 KWD.",
+   "ingredients": [
+    {
+     "order": 1,
+     "item_sku": "B1098",
+     "item_name_snapshot": "Rice Sushi Cooked",
+     "prep_note": "",
+     "quantity": 120.0,
+     "unit": "g"
+    },
+    {
+     "order": 2,
+     "item_sku": "B477",
+     "item_name_snapshot": "Quinoa Red",
+     "prep_note": "",
+     "quantity": 1.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 3,
+     "item_sku": "B222",
+     "item_name_snapshot": "Fish Hamachi Yellw.T",
+     "prep_note": "",
+     "quantity": 25.0,
+     "unit": "g"
+    },
+    {
+     "order": 4,
+     "item_sku": "B214",
+     "item_name_snapshot": "Fish Salmon Fresh Fz",
+     "prep_note": "1/2\" Cubes",
+     "quantity": 25.0,
+     "unit": "g"
+    },
+    {
+     "order": 5,
+     "item_sku": "B210",
+     "item_name_snapshot": "Fish Tuna Maguro Fz",
+     "prep_note": "1/2\" Cubes",
+     "quantity": 20.0,
+     "unit": "g"
+    },
+    {
+     "order": 6,
+     "item_sku": "B1997",
+     "item_name_snapshot": "Avocado Cleaned",
+     "prep_note": "1/2\" Cubes",
+     "quantity": 20.0,
+     "unit": "g"
+    },
+    {
+     "order": 7,
+     "item_sku": "B147",
+     "item_name_snapshot": "Cashew Nut",
+     "prep_note": "Roasted",
+     "quantity": 6.0,
+     "unit": "Pcs"
+    },
+    {
+     "order": 8,
+     "item_sku": "B1884",
+     "item_name_snapshot": "Mixed Pickles",
+     "prep_note": "",
+     "quantity": 1.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 9,
+     "item_sku": "B927",
+     "item_name_snapshot": "Soy Sauce Light",
+     "prep_note": "",
+     "quantity": 1.0,
+     "unit": "Ts"
+    },
+    {
+     "order": 10,
+     "item_sku": "B1325",
+     "item_name_snapshot": "Sesame Dressing Kenko",
+     "prep_note": "",
+     "quantity": 1.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 11,
+     "item_sku": "B176",
+     "item_name_snapshot": "Crab Stick Kani Kama Fz",
+     "prep_note": "",
+     "quantity": 1.0,
+     "unit": "Pc"
+    },
+    {
+     "order": 12,
+     "item_sku": "B1126",
+     "item_name_snapshot": "Wasabi Furikake Kameya",
+     "prep_note": "1/4 Ts.",
+     "quantity": 0.6,
+     "unit": "g"
+    },
+    {
+     "order": 13,
+     "item_sku": "B1467",
+     "item_name_snapshot": "Affila Cress",
+     "prep_note": "",
+     "quantity": 3.0,
+     "unit": "Pcs"
+    },
+    {
+     "order": 14,
+     "item_sku": "B649",
+     "item_name_snapshot": "Zushi Sauce",
+     "prep_note": "On The Side",
+     "quantity": 3.0,
+     "unit": "Tbs"
+    }
+   ],
+   "steps": [],
+   "sheet_items_cost": 1.4103641666666669,
+   "pos_price": 4.65
+  },
+  {
+   "key": "Chirashi Bowl",
+   "name_en": "Chirashi Bowl",
+   "name_ar": "تشيراشي بول",
+   "pos_item_name": "Chirashi Bowl/تشيراشي بول",
+   "selling_price": 3.95,
+   "category": "Nikkei Zushi",
+   "category_ar": "نايكي سوشي",
+   "section": "Japanese",
+   "prep_time_minutes": 5,
+   "expected_waste_pct": 3.0,
+   "include_labor_cost": true,
+   "taste_profile": "",
+   "notes": "Imported from the Luma cook book (updated sheet of 2026-11-30). Sheet recipe code 692.175; sheet items cost 1.047 KWD.",
+   "ingredients": [
+    {
+     "order": 1,
+     "item_sku": "B1098",
+     "item_name_snapshot": "Rice Sushi Cooked",
+     "prep_note": "Cubes",
+     "quantity": 120.0,
+     "unit": "g"
+    },
+    {
+     "order": 2,
+     "item_sku": "B1126",
+     "item_name_snapshot": "Wasabi Furikake Kameya",
+     "prep_note": "1/4 Ts.",
+     "quantity": 0.6,
+     "unit": "g"
+    },
+    {
+     "order": 3,
+     "item_sku": "B418",
+     "item_name_snapshot": "Soy Sauce LightYellow",
+     "prep_note": "",
+     "quantity": 0.5,
+     "unit": "Ts"
+    },
+    {
+     "order": 4,
+     "item_sku": "B1325",
+     "item_name_snapshot": "Sesame Dressing Kenko",
+     "prep_note": "",
+     "quantity": 1.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 5,
+     "item_sku": "B1099",
+     "item_name_snapshot": "Crispy Tempura",
+     "prep_note": "",
+     "quantity": 1.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 6,
+     "item_sku": "B112",
+     "item_name_snapshot": "Bamboo Leave SasaNoHa Fz",
+     "prep_note": "",
+     "quantity": 1.0,
+     "unit": "EA"
+    },
+    {
+     "order": 7,
+     "item_sku": "B1963",
+     "item_name_snapshot": "Shrimp Tempura",
+     "prep_note": "(Crispy)",
+     "quantity": 1.0,
+     "unit": "EA"
+    },
+    {
+     "order": 8,
+     "item_sku": "B2007",
+     "item_name_snapshot": "Mango Cleaned",
+     "prep_note": "1/2\" Cubes",
+     "quantity": 35.0,
+     "unit": "g"
+    },
+    {
+     "order": 9,
+     "item_sku": "B1992",
+     "item_name_snapshot": "Cucumber Peeled",
+     "prep_note": "1/2\" Cubes",
+     "quantity": 35.0,
+     "unit": "g"
+    },
+    {
+     "order": 10,
+     "item_sku": "B1997",
+     "item_name_snapshot": "Avocado Cleaned",
+     "prep_note": "1/2 Cubes",
+     "quantity": 35.0,
+     "unit": "g"
+    },
+    {
+     "order": 11,
+     "item_sku": "B1138",
+     "item_name_snapshot": "Nori Seaweed",
+     "prep_note": "Shredded",
+     "quantity": 0.125,
+     "unit": "EA"
+    },
+    {
+     "order": 12,
+     "item_sku": "B1467",
+     "item_name_snapshot": "Affila Cress",
+     "prep_note": "",
+     "quantity": 3.0,
+     "unit": "Pcs"
+    },
+    {
+     "order": 13,
+     "item_sku": "B649",
+     "item_name_snapshot": "Zushi Sauce",
+     "prep_note": "",
+     "quantity": 3.0,
+     "unit": "Tbs"
+    }
+   ],
+   "steps": [],
+   "sheet_items_cost": 1.0471547916666666,
+   "pos_price": 3.75
+  },
+  {
+   "key": "Zushi Bowl",
+   "name_en": "Zushi Bowl",
+   "name_ar": "زوشي بول",
+   "pos_item_name": "Zushi Bowl/زوشي بول",
+   "selling_price": 4.35,
+   "category": "Nikkei Zushi",
+   "category_ar": "نايكي سوشي",
+   "section": "Japanese",
+   "prep_time_minutes": 5,
+   "expected_waste_pct": 1.0,
+   "include_labor_cost": true,
+   "taste_profile": "",
+   "notes": "Imported from the Luma cook book (updated sheet of 2026-11-30). Sheet recipe code 642.45; sheet items cost 1.361 KWD.",
+   "ingredients": [
+    {
+     "order": 1,
+     "item_sku": "B1098",
+     "item_name_snapshot": "Rice Sushi Cooked",
+     "prep_note": "",
+     "quantity": 120.0,
+     "unit": "g"
+    },
+    {
+     "order": 2,
+     "item_sku": "B383",
+     "item_name_snapshot": "Rasberry Fresh",
+     "prep_note": "",
+     "quantity": 2.0,
+     "unit": "Pcs"
+    },
+    {
+     "order": 3,
+     "item_sku": "B396",
+     "item_name_snapshot": "Blackberry Fresh",
+     "prep_note": "",
+     "quantity": 2.0,
+     "unit": "Pcs"
+    },
+    {
+     "order": 4,
+     "item_sku": "B927",
+     "item_name_snapshot": "Soy Sauce Light",
+     "prep_note": "",
+     "quantity": 0.5,
+     "unit": "Ts"
+    },
+    {
+     "order": 5,
+     "item_sku": "B1126",
+     "item_name_snapshot": "Wasabi Furikake Kameya",
+     "prep_note": "1/4 Ts.",
+     "quantity": 0.6,
+     "unit": "g"
+    },
+    {
+     "order": 6,
+     "item_sku": "B1325",
+     "item_name_snapshot": "Sesame Dressing Kenko",
+     "prep_note": "",
+     "quantity": 1.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 7,
+     "item_sku": "B214",
+     "item_name_snapshot": "Fish Salmon Fresh Fz",
+     "prep_note": "",
+     "quantity": 30.0,
+     "unit": "g"
+    },
+    {
+     "order": 8,
+     "item_sku": "B1887",
+     "item_name_snapshot": "Boiled Shrimp",
+     "prep_note": "",
+     "quantity": 1.0,
+     "unit": "Pc"
+    },
+    {
+     "order": 9,
+     "item_sku": "B2142",
+     "item_name_snapshot": "Edamame Seeds Steamed",
+     "prep_note": "",
+     "quantity": 3.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 10,
+     "item_sku": "B879",
+     "item_name_snapshot": "Sweet Corn Whole Kernel",
+     "prep_note": "Grilled",
+     "quantity": 3.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 11,
+     "item_sku": "B2010",
+     "item_name_snapshot": "Asparagus Cleaned",
+     "prep_note": "",
+     "quantity": 2.0,
+     "unit": "Pcs"
+    },
+    {
+     "order": 12,
+     "item_sku": "B86",
+     "item_name_snapshot": "Wakame Cut Seaweed",
+     "prep_note": "(Roasted)",
+     "quantity": 5.0,
+     "unit": "g"
+    },
+    {
+     "order": 13,
+     "item_sku": "B147",
+     "item_name_snapshot": "Cashew Nut",
+     "prep_note": "",
+     "quantity": 10.0,
+     "unit": "Pcs"
+    },
+    {
+     "order": 14,
+     "item_sku": "B1467",
+     "item_name_snapshot": "Affila Cress",
+     "prep_note": "",
+     "quantity": 3.0,
+     "unit": "Pcs"
+    },
+    {
+     "order": 15,
+     "item_sku": "B649",
+     "item_name_snapshot": "Zushi Sauce",
+     "prep_note": "",
+     "quantity": 3.0,
+     "unit": "Tbs"
+    }
+   ],
+   "steps": [],
+   "sheet_items_cost": 1.3614510735294119,
+   "pos_price": 4.15
+  },
+  {
+   "key": "Valparaiso Salmon Tartare",
+   "name_en": "Valparaiso Salmon Tartare",
+   "name_ar": "تارتار سلمون فالبارايسو",
+   "pos_item_name": "Valparaiso Salmon Tartare/تارتار سلمون فالبارايسو",
+   "selling_price": 4.45,
+   "category": "Tiraditos",
+   "category_ar": "تيراديتوس",
+   "section": "Japanese",
+   "prep_time_minutes": 5,
+   "expected_waste_pct": 1.0,
+   "include_labor_cost": true,
+   "taste_profile": "",
+   "notes": "Imported from the Luma cook book (updated sheet of 2026-11-30). Sheet recipe code 511.45; sheet items cost 1.561 KWD.",
+   "ingredients": [
+    {
+     "order": 1,
+     "item_sku": "B214",
+     "item_name_snapshot": "Fish Salmon Fresh Fz",
+     "prep_note": "",
+     "quantity": 100.0,
+     "unit": "g"
+    },
+    {
+     "order": 2,
+     "item_sku": "B2116",
+     "item_name_snapshot": "Playa Sauce",
+     "prep_note": "(2 Tbs Titaditos Sauce)",
+     "quantity": 2.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 3,
+     "item_sku": "B1311",
+     "item_name_snapshot": "Umami Garlic W/chilli Oil",
+     "prep_note": "",
+     "quantity": 2.0,
+     "unit": "Ts"
+    },
+    {
+     "order": 4,
+     "item_sku": "B311",
+     "item_name_snapshot": "Mustard Dijon FortePlain",
+     "prep_note": "",
+     "quantity": 1.5,
+     "unit": "Ts"
+    },
+    {
+     "order": 5,
+     "item_sku": "B418",
+     "item_name_snapshot": "Soy Sauce LightYellow",
+     "prep_note": "",
+     "quantity": 1.0,
+     "unit": "Ts"
+    },
+    {
+     "order": 6,
+     "item_sku": "B827",
+     "item_name_snapshot": "Lemon Juice",
+     "prep_note": "",
+     "quantity": 1.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 7,
+     "item_sku": "B1997",
+     "item_name_snapshot": "Avocado Cleaned",
+     "prep_note": "Small Cubes",
+     "quantity": 0.5,
+     "unit": "Pc"
+    },
+    {
+     "order": 8,
+     "item_sku": "B2005",
+     "item_name_snapshot": "Shredded Red Jalapeno",
+     "prep_note": "Garnish",
+     "quantity": 1.0,
+     "unit": "g"
+    },
+    {
+     "order": 9,
+     "item_sku": "B1467",
+     "item_name_snapshot": "Affila Cress",
+     "prep_note": "",
+     "quantity": 3.0,
+     "unit": "Pcs"
+    },
+    {
+     "order": 10,
+     "item_sku": "B281",
+     "item_name_snapshot": "Mango",
+     "prep_note": "Sphere",
+     "quantity": 20.0,
+     "unit": "g"
+    }
+   ],
+   "steps": [],
+   "sheet_items_cost": 1.5608607670940173,
+   "pos_price": 4.25
+  },
+  {
+   "key": "Salmon Tiradito",
+   "name_en": "Salmon Tiradito",
+   "name_ar": "تيراديتو سالمون",
+   "pos_item_name": "Salmon Tiradito/تيراديتو سالمون",
+   "selling_price": 4.15,
+   "category": "Tiraditos",
+   "category_ar": "تيراديتوس",
+   "section": "Japanese",
+   "prep_time_minutes": 7,
+   "expected_waste_pct": 10.0,
+   "include_labor_cost": true,
+   "taste_profile": "",
+   "notes": "Imported from the Luma cook book (updated sheet of 2026-11-30). Sheet recipe code 405.775; sheet items cost 0.871 KWD.",
+   "ingredients": [
+    {
+     "order": 1,
+     "item_sku": "B214",
+     "item_name_snapshot": "Fish Salmon Fresh Fz",
+     "prep_note": "",
+     "quantity": 100.0,
+     "unit": "g"
+    },
+    {
+     "order": 2,
+     "item_sku": "B1559",
+     "item_name_snapshot": "Huancaina Sauce",
+     "prep_note": "",
+     "quantity": 3.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 3,
+     "item_sku": "B1565",
+     "item_name_snapshot": "Tiger Milk White",
+     "prep_note": "",
+     "quantity": 2.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 4,
+     "item_sku": "B216",
+     "item_name_snapshot": "Fish Sauce",
+     "prep_note": "",
+     "quantity": 0.5,
+     "unit": "Ts"
+    },
+    {
+     "order": 5,
+     "item_sku": "B827",
+     "item_name_snapshot": "Lemon Juice",
+     "prep_note": "",
+     "quantity": 1.0,
+     "unit": "Ts"
+    },
+    {
+     "order": 6,
+     "item_sku": "B477",
+     "item_name_snapshot": "Quinoa Red",
+     "prep_note": "Fried",
+     "quantity": 1.5,
+     "unit": "Ts"
+    },
+    {
+     "order": 7,
+     "item_sku": "B472",
+     "item_name_snapshot": "Quinoa White",
+     "prep_note": "Fried",
+     "quantity": 1.5,
+     "unit": "Ts"
+    },
+    {
+     "order": 8,
+     "item_sku": "B1537",
+     "item_name_snapshot": "Classic Seasoning w/lime",
+     "prep_note": "",
+     "quantity": 0.125,
+     "unit": "Ts"
+    },
+    {
+     "order": 9,
+     "item_sku": "B1467",
+     "item_name_snapshot": "Affila Cress",
+     "prep_note": "",
+     "quantity": 3.0,
+     "unit": "Pcs"
+    }
+   ],
+   "steps": [],
+   "sheet_items_cost": 0.8706769312169312,
+   "pos_price": null
+  },
+  {
+   "key": "Hamachi Tiradito",
+   "name_en": "Hamachi Tiradito",
+   "name_ar": "هاماتشي تيراديتو",
+   "pos_item_name": "Hamachi Tiradito/هاماتشي تيراديتو",
+   "selling_price": 5.15,
+   "category": "Tiraditos",
+   "category_ar": "تيراديتوس",
+   "section": "Japanese",
+   "prep_time_minutes": 5,
+   "expected_waste_pct": 1.0,
+   "include_labor_cost": true,
+   "taste_profile": "",
+   "notes": "Imported from the Luma cook book (updated sheet of 2026-11-30). Sheet recipe code 418.275; sheet items cost 1.601 KWD.",
+   "ingredients": [
+    {
+     "order": 1,
+     "item_sku": "B222",
+     "item_name_snapshot": "Fish Hamachi Yellw.T",
+     "prep_note": "",
+     "quantity": 100.0,
+     "unit": "g"
+    },
+    {
+     "order": 2,
+     "item_sku": "B1559",
+     "item_name_snapshot": "Huancaina Sauce",
+     "prep_note": "",
+     "quantity": 4.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 3,
+     "item_sku": "B2037",
+     "item_name_snapshot": "Passion Fruit Puree Fz",
+     "prep_note": "(2 Tbs)",
+     "quantity": 30.0,
+     "unit": "g"
+    },
+    {
+     "order": 4,
+     "item_sku": "B1537",
+     "item_name_snapshot": "Classic Seasoning w/lime",
+     "prep_note": "",
+     "quantity": 0.125,
+     "unit": "Ts"
+    },
+    {
+     "order": 5,
+     "item_sku": "B1523",
+     "item_name_snapshot": "Sauce Coriander emulsion",
+     "prep_note": "Drops",
+     "quantity": 1.0,
+     "unit": "Ts"
+    },
+    {
+     "order": 6,
+     "item_sku": "B1463",
+     "item_name_snapshot": "Jalapeno Red",
+     "prep_note": "Thin Sliced",
+     "quantity": 5.0,
+     "unit": "g"
+    },
+    {
+     "order": 7,
+     "item_sku": "B1664",
+     "item_name_snapshot": "Shiso Purple Cress",
+     "prep_note": "",
+     "quantity": 1.0,
+     "unit": "g"
+    }
+   ],
+   "steps": [],
+   "sheet_items_cost": 1.6011791702741702,
+   "pos_price": null
+  },
+  {
+   "key": "Tuna Tiradito",
+   "name_en": "Tuna Tiradito",
+   "name_ar": "تونا تيراديتو",
+   "pos_item_name": "Tuna Tiradito/تونا تيراديتو",
+   "selling_price": 6.3,
+   "category": "Tiraditos",
+   "category_ar": "تيراديتوس",
+   "section": "Japanese",
+   "prep_time_minutes": 7,
+   "expected_waste_pct": 5.0,
+   "include_labor_cost": true,
+   "taste_profile": "",
+   "notes": "Imported from the Luma cook book (updated sheet of 2026-11-30). Sheet recipe code 347.55; sheet items cost 1.293 KWD.",
+   "ingredients": [
+    {
+     "order": 1,
+     "item_sku": "B210",
+     "item_name_snapshot": "Fish Tuna Maguro Fz",
+     "prep_note": "",
+     "quantity": 80.0,
+     "unit": "g"
+    },
+    {
+     "order": 2,
+     "item_sku": "B2116",
+     "item_name_snapshot": "Playa Sauce",
+     "prep_note": "(3 Tbs Tiraditos Sauce)",
+     "quantity": 75.0,
+     "unit": "g"
+    },
+    {
+     "order": 3,
+     "item_sku": "B2188",
+     "item_name_snapshot": "Sesami Seeds Mix",
+     "prep_note": "",
+     "quantity": 0.13,
+     "unit": "Ts"
+    },
+    {
+     "order": 4,
+     "item_sku": "B1769",
+     "item_name_snapshot": "Lemon Gel",
+     "prep_note": "",
+     "quantity": 0.13,
+     "unit": "Ts"
+    },
+    {
+     "order": 5,
+     "item_sku": "B1467",
+     "item_name_snapshot": "Affila Cress",
+     "prep_note": "",
+     "quantity": 3.0,
+     "unit": "Pcs"
+    }
+   ],
+   "steps": [],
+   "sheet_items_cost": 1.29250064,
+   "pos_price": null
+  },
+  {
+   "key": "En ConchaTiradito",
+   "name_en": "En ConchaTiradito",
+   "name_ar": "إن كونشا تيراديتو",
+   "pos_item_name": "En ConchaTiradito/إن كونشا تيراديتو",
+   "selling_price": 6.7,
+   "category": "Tiraditos",
+   "category_ar": "تيراديتوس",
+   "section": "Japanese",
+   "prep_time_minutes": 5,
+   "expected_waste_pct": 1.0,
+   "include_labor_cost": true,
+   "taste_profile": "",
+   "notes": "Imported from the Luma cook book (updated sheet of 2026-11-30). Sheet recipe code 564.325; sheet items cost 2.157 KWD.",
+   "ingredients": [
+    {
+     "order": 1,
+     "item_sku": "B210",
+     "item_name_snapshot": "Fish Tuna Maguro Fz",
+     "prep_note": "Cubes",
+     "quantity": 35.0,
+     "unit": "g"
+    },
+    {
+     "order": 2,
+     "item_sku": "B214",
+     "item_name_snapshot": "Fish Salmon Fresh Fz",
+     "prep_note": "Cubes",
+     "quantity": 35.0,
+     "unit": "g"
+    },
+    {
+     "order": 3,
+     "item_sku": "B222",
+     "item_name_snapshot": "Fish Hamachi Yellw.T",
+     "prep_note": "",
+     "quantity": 25.0,
+     "unit": "g"
+    },
+    {
+     "order": 4,
+     "item_sku": "B1887",
+     "item_name_snapshot": "Boiled Shrimp",
+     "prep_note": "",
+     "quantity": 1.0,
+     "unit": "Pc"
+    },
+    {
+     "order": 5,
+     "item_sku": "B1311",
+     "item_name_snapshot": "Umami Garlic W/chilli Oil",
+     "prep_note": "",
+     "quantity": 2.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 6,
+     "item_sku": "B1954",
+     "item_name_snapshot": "Fresh Lime Juice",
+     "prep_note": "",
+     "quantity": 1.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 7,
+     "item_sku": "B418",
+     "item_name_snapshot": "Soy Sauce LightYellow",
+     "prep_note": "",
+     "quantity": 1.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 8,
+     "item_sku": "B1995",
+     "item_name_snapshot": "Lettuce Gem Cleaned",
+     "prep_note": "2 Leaves",
+     "quantity": 15.0,
+     "unit": "g"
+    },
+    {
+     "order": 9,
+     "item_sku": "B2005",
+     "item_name_snapshot": "Shredded Red Jalapeno",
+     "prep_note": "Garnish",
+     "quantity": 1.0,
+     "unit": "g"
+    },
+    {
+     "order": 10,
+     "item_sku": "B420",
+     "item_name_snapshot": "Spring Onion",
+     "prep_note": "Garnish",
+     "quantity": 1.0,
+     "unit": "g"
+    },
+    {
+     "order": 11,
+     "item_sku": "B206",
+     "item_name_snapshot": "Garlic Chives",
+     "prep_note": "Chopped",
+     "quantity": 0.125,
+     "unit": "Ts"
+    },
+    {
+     "order": 12,
+     "item_sku": "B1327",
+     "item_name_snapshot": "Leaf Sakura Green",
+     "prep_note": "",
+     "quantity": 2.0,
+     "unit": "EA"
+    },
+    {
+     "order": 13,
+     "item_sku": "B1664",
+     "item_name_snapshot": "Shiso Purple Cress",
+     "prep_note": "",
+     "quantity": 0.5,
+     "unit": "g"
+    }
+   ],
+   "steps": [],
+   "sheet_items_cost": 2.1565812939560436,
+   "pos_price": null
+  },
+  {
+   "key": "Tuna Ceviche",
+   "name_en": "Tuna Ceviche",
+   "name_ar": "سيفيتشي تونه",
+   "pos_item_name": "Tuna Ceviche/سيفيتشي تونه",
+   "selling_price": 7.45,
+   "category": "Ceviche",
+   "category_ar": "سيفيتشي",
+   "section": "Japanese",
+   "prep_time_minutes": 7,
+   "expected_waste_pct": 5.0,
+   "include_labor_cost": true,
+   "taste_profile": "",
+   "notes": "Imported from the Luma cook book (updated sheet of 2026-11-30). Sheet recipe code 608.075; sheet items cost 1.668 KWD.",
+   "ingredients": [
+    {
+     "order": 1,
+     "item_sku": "B210",
+     "item_name_snapshot": "Fish Tuna Maguro Fz",
+     "prep_note": "",
+     "quantity": 100.0,
+     "unit": "g"
+    },
+    {
+     "order": 2,
+     "item_sku": "B1992",
+     "item_name_snapshot": "Cucumber Peeled",
+     "prep_note": "Small Cubes",
+     "quantity": 50.0,
+     "unit": "g"
+    },
+    {
+     "order": 3,
+     "item_sku": "B544",
+     "item_name_snapshot": "Red Radish",
+     "prep_note": "Into Thin Sliced",
+     "quantity": 1.0,
+     "unit": "Pc"
+    },
+    {
+     "order": 4,
+     "item_sku": "B548",
+     "item_name_snapshot": "Coriander Leaves",
+     "prep_note": "",
+     "quantity": 1.0,
+     "unit": "Ts"
+    },
+    {
+     "order": 5,
+     "item_sku": "B1565",
+     "item_name_snapshot": "Tiger Milk White",
+     "prep_note": "",
+     "quantity": 3.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 6,
+     "item_sku": "B1764",
+     "item_name_snapshot": "Ceviche Yellow Sauce",
+     "prep_note": "",
+     "quantity": 4.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 7,
+     "item_sku": "B77",
+     "item_name_snapshot": "Pepper Sauce Tabasco",
+     "prep_note": "",
+     "quantity": 2.0,
+     "unit": "Ts"
+    },
+    {
+     "order": 8,
+     "item_sku": "B1954",
+     "item_name_snapshot": "Fresh Lime Juice",
+     "prep_note": "",
+     "quantity": 1.5,
+     "unit": "Tbs"
+    },
+    {
+     "order": 9,
+     "item_sku": "B4",
+     "item_name_snapshot": "Salt",
+     "prep_note": "",
+     "quantity": 0.5,
+     "unit": "Ts"
+    },
+    {
+     "order": 10,
+     "item_sku": "B13",
+     "item_name_snapshot": "Pepper Black Powder",
+     "prep_note": "",
+     "quantity": 0.25,
+     "unit": "Ts"
+    },
+    {
+     "order": 11,
+     "item_sku": "B97",
+     "item_name_snapshot": "Zatar Leaves",
+     "prep_note": "Chopped",
+     "quantity": 5.0,
+     "unit": "g"
+    },
+    {
+     "order": 12,
+     "item_sku": "B2188",
+     "item_name_snapshot": "Sesami Seeds Mix",
+     "prep_note": "",
+     "quantity": 0.125,
+     "unit": "Ts"
+    },
+    {
+     "order": 13,
+     "item_sku": "B1467",
+     "item_name_snapshot": "Affila Cress",
+     "prep_note": "",
+     "quantity": 3.0,
+     "unit": "Pcs"
+    },
+    {
+     "order": 14,
+     "item_sku": "B1664",
+     "item_name_snapshot": "Shiso Purple Cress",
+     "prep_note": "",
+     "quantity": 0.25,
+     "unit": "g"
+    }
+   ],
+   "steps": [],
+   "sheet_items_cost": 1.6681994028138531,
+   "pos_price": 7.25
+  },
+  {
+   "key": "Chiclayo Hamachi Ceviche",
+   "name_en": "Chiclayo Hamachi Ceviche",
+   "name_ar": "تشيكلايو هاماتشي سيفيتشي",
+   "pos_item_name": "Chiclayo Hamachi Ceviche/تشيكلايو هاماتشي سيفيتشي",
+   "selling_price": 5.15,
+   "category": "Ceviche",
+   "category_ar": "سيفيتشي",
+   "section": "Japanese",
+   "prep_time_minutes": 5,
+   "expected_waste_pct": 5.0,
+   "include_labor_cost": true,
+   "taste_profile": "",
+   "notes": "Imported from the Luma cook book (updated sheet of 2026-11-30). Sheet recipe code 563.9; sheet items cost 1.675 KWD.",
+   "ingredients": [
+    {
+     "order": 1,
+     "item_sku": "B222",
+     "item_name_snapshot": "Fish Hamachi Yellw.T",
+     "prep_note": "",
+     "quantity": 100.0,
+     "unit": "g"
+    },
+    {
+     "order": 2,
+     "item_sku": "B359",
+     "item_name_snapshot": "Pineapple Fresh",
+     "prep_note": "10 Pcs Small Cubes",
+     "quantity": 20.0,
+     "unit": "g"
+    },
+    {
+     "order": 3,
+     "item_sku": "B1531",
+     "item_name_snapshot": "Star Fruit",
+     "prep_note": "3 Pcs Sliced",
+     "quantity": 20.0,
+     "unit": "g"
+    },
+    {
+     "order": 4,
+     "item_sku": "B1464",
+     "item_name_snapshot": "Jalapeno Green",
+     "prep_note": "Shredded",
+     "quantity": 1.0,
+     "unit": "g"
+    },
+    {
+     "order": 5,
+     "item_sku": "B2005",
+     "item_name_snapshot": "Shredded Red Jalapeno",
+     "prep_note": "",
+     "quantity": 1.0,
+     "unit": "g"
+    },
+    {
+     "order": 6,
+     "item_sku": "B342",
+     "item_name_snapshot": "Onion Red",
+     "prep_note": "Chopped",
+     "quantity": 0.13,
+     "unit": "Ts"
+    },
+    {
+     "order": 7,
+     "item_sku": "B1433",
+     "item_name_snapshot": "Coconut Cream",
+     "prep_note": "",
+     "quantity": 3.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 8,
+     "item_sku": "B216",
+     "item_name_snapshot": "Fish Sauce",
+     "prep_note": "",
+     "quantity": 0.5,
+     "unit": "Ts"
+    },
+    {
+     "order": 9,
+     "item_sku": "B1565",
+     "item_name_snapshot": "Tiger Milk White",
+     "prep_note": "",
+     "quantity": 2.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 10,
+     "item_sku": "B827",
+     "item_name_snapshot": "Lemon Juice",
+     "prep_note": "",
+     "quantity": 1.0,
+     "unit": "Ts"
+    },
+    {
+     "order": 11,
+     "item_sku": "B4",
+     "item_name_snapshot": "Salt",
+     "prep_note": "",
+     "quantity": 0.125,
+     "unit": "Ts"
+    },
+    {
+     "order": 12,
+     "item_sku": "B13",
+     "item_name_snapshot": "Pepper Black Powder",
+     "prep_note": "",
+     "quantity": 1.0,
+     "unit": "Pinch"
+    },
+    {
+     "order": 13,
+     "item_sku": "B1467",
+     "item_name_snapshot": "Affila Cress",
+     "prep_note": "",
+     "quantity": 3.0,
+     "unit": "Pcs"
+    }
+   ],
+   "steps": [],
+   "sheet_items_cost": 1.6745182303384365,
+   "pos_price": 4.95
+  },
+  {
+   "key": "Callao Classic Ceviche",
+   "name_en": "Callao Classic Ceviche",
+   "name_ar": "سيفيتشي كالاو كلاسيك",
+   "pos_item_name": "Callao Classic Ceviche/سيفيتشي كالاو كلاسيك",
+   "selling_price": 4.55,
+   "category": "Ceviche",
+   "category_ar": "سيفيتشي",
+   "section": "Japanese",
+   "prep_time_minutes": 5,
+   "expected_waste_pct": 1.0,
+   "include_labor_cost": true,
+   "taste_profile": "",
+   "notes": "Imported from the Luma cook book (updated sheet of 2026-11-30). Sheet recipe code 554.175; sheet items cost 1.901 KWD.",
+   "ingredients": [
+    {
+     "order": 1,
+     "item_sku": "B462",
+     "item_name_snapshot": "Fish Sea Bass Filet",
+     "prep_note": "(120g)",
+     "quantity": 0.5,
+     "unit": "EA"
+    },
+    {
+     "order": 2,
+     "item_sku": "B1433",
+     "item_name_snapshot": "Coconut Cream",
+     "prep_note": "",
+     "quantity": 2.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 3,
+     "item_sku": "B1565",
+     "item_name_snapshot": "Tiger Milk White",
+     "prep_note": "",
+     "quantity": 4.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 4,
+     "item_sku": "B216",
+     "item_name_snapshot": "Fish Sauce",
+     "prep_note": "",
+     "quantity": 0.5,
+     "unit": "Ts"
+    },
+    {
+     "order": 5,
+     "item_sku": "B827",
+     "item_name_snapshot": "Lemon Juice",
+     "prep_note": "",
+     "quantity": 3.0,
+     "unit": "Ts"
+    },
+    {
+     "order": 6,
+     "item_sku": "B481",
+     "item_name_snapshot": "Chilli Red Thai",
+     "prep_note": "Chopped",
+     "quantity": 1.0,
+     "unit": "Ts"
+    },
+    {
+     "order": 7,
+     "item_sku": "B401",
+     "item_name_snapshot": "Celery Leaves",
+     "prep_note": "Chopped",
+     "quantity": 0.5,
+     "unit": "Ts"
+    },
+    {
+     "order": 8,
+     "item_sku": "B342",
+     "item_name_snapshot": "Onion Red",
+     "prep_note": "Shredded",
+     "quantity": 1.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 9,
+     "item_sku": "B879",
+     "item_name_snapshot": "Sweet Corn Whole Kernel",
+     "prep_note": "",
+     "quantity": 2.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 10,
+     "item_sku": "B2093",
+     "item_name_snapshot": "Sweet Potato Cleaned",
+     "prep_note": "2 Pcs",
+     "quantity": 50.0,
+     "unit": "g"
+    },
+    {
+     "order": 11,
+     "item_sku": "B548",
+     "item_name_snapshot": "Coriander Leaves",
+     "prep_note": "",
+     "quantity": 1.0,
+     "unit": "Ts"
+    },
+    {
+     "order": 12,
+     "item_sku": "B1463",
+     "item_name_snapshot": "Jalapeno Red",
+     "prep_note": "4 Thin Sliced",
+     "quantity": 4.0,
+     "unit": "g"
+    },
+    {
+     "order": 14,
+     "item_sku": "B4",
+     "item_name_snapshot": "Salt",
+     "prep_note": "",
+     "quantity": 0.125,
+     "unit": "Ts"
+    },
+    {
+     "order": 15,
+     "item_sku": "B13",
+     "item_name_snapshot": "Pepper Black Powder",
+     "prep_note": "",
+     "quantity": 1.0,
+     "unit": "Pinch"
+    },
+    {
+     "order": 16,
+     "item_sku": "B1467",
+     "item_name_snapshot": "Affila Cress",
+     "prep_note": "",
+     "quantity": 3.0,
+     "unit": "Pc"
+    }
+   ],
+   "steps": [],
+   "sheet_items_cost": 1.9007818455677072,
+   "pos_price": 4.35
+  },
+  {
+   "key": "Puntarenas Shrimp Ceviche",
+   "name_en": "Puntarenas Shrimp Ceviche",
+   "name_ar": "سيفيتشي روبيان بونتاريناس",
+   "pos_item_name": "Puntarenas Shrimp Ceviche/سيفيتشي روبيان بونتاريناس",
+   "selling_price": 4.3,
+   "category": "Ceviche",
+   "category_ar": "سيفيتشي",
+   "section": "Japanese",
+   "prep_time_minutes": 5,
+   "expected_waste_pct": 5.0,
+   "include_labor_cost": true,
+   "taste_profile": "",
+   "notes": "Imported from the Luma cook book (updated sheet of 2026-11-30). Sheet recipe code 450.8; sheet items cost 0.951 KWD.",
+   "ingredients": [
+    {
+     "order": 1,
+     "item_sku": "B1887",
+     "item_name_snapshot": "Boiled Shrimp",
+     "prep_note": "",
+     "quantity": 5.0,
+     "unit": "Pcs"
+    },
+    {
+     "order": 2,
+     "item_sku": "B1997",
+     "item_name_snapshot": "Avocado Cleaned",
+     "prep_note": "(5 Pcs Thin Round)",
+     "quantity": 5.0,
+     "unit": "g"
+    },
+    {
+     "order": 3,
+     "item_sku": "B2007",
+     "item_name_snapshot": "Mango Cleaned",
+     "prep_note": "(5 Pcs Thin Round)",
+     "quantity": 5.0,
+     "unit": "g"
+    },
+    {
+     "order": 4,
+     "item_sku": "B544",
+     "item_name_snapshot": "Red Radish",
+     "prep_note": "(5 Pcs Thin Round)",
+     "quantity": 5.0,
+     "unit": "g"
+    },
+    {
+     "order": 5,
+     "item_sku": "B61",
+     "item_name_snapshot": "Togarashi Powder",
+     "prep_note": "",
+     "quantity": 0.125,
+     "unit": "Ts"
+    },
+    {
+     "order": 6,
+     "item_sku": "B386",
+     "item_name_snapshot": "Rice Vinegar Sauce",
+     "prep_note": "",
+     "quantity": 2.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 7,
+     "item_sku": "B87",
+     "item_name_snapshot": "Wasabi Powder",
+     "prep_note": "",
+     "quantity": 0.125,
+     "unit": "Ts"
+    },
+    {
+     "order": 8,
+     "item_sku": "B1873",
+     "item_name_snapshot": "Sesame Tuile",
+     "prep_note": "",
+     "quantity": 10.0,
+     "unit": "g"
+    },
+    {
+     "order": 9,
+     "item_sku": "B2188",
+     "item_name_snapshot": "Sesami Seeds Mix",
+     "prep_note": "",
+     "quantity": 0.125,
+     "unit": "Ts"
+    },
+    {
+     "order": 10,
+     "item_sku": "B1537",
+     "item_name_snapshot": "Classic Seasoning w/lime",
+     "prep_note": "",
+     "quantity": 1.0,
+     "unit": "Pinch"
+    },
+    {
+     "order": 11,
+     "item_sku": "B1467",
+     "item_name_snapshot": "Affila Cress",
+     "prep_note": "",
+     "quantity": 3.0,
+     "unit": "Pcs"
+    },
+    {
+     "order": 12,
+     "item_sku": "B1769",
+     "item_name_snapshot": "Lemon Gel",
+     "prep_note": "",
+     "quantity": 0.125,
+     "unit": "Ts"
+    }
+   ],
+   "steps": [],
+   "sheet_items_cost": 0.9511044409723944,
+   "pos_price": 4.1
+  },
+  {
+   "key": "Carne Ceviche",
+   "name_en": "Carne Ceviche",
+   "name_ar": "كارنـــي سيفيتشـــي",
+   "pos_item_name": "Carne Ceviche/كارنـــي سيفيتشـــي",
+   "selling_price": 7.7,
+   "category": "Ceviche",
+   "category_ar": "سيفيتشي",
+   "section": "Japanese",
+   "prep_time_minutes": 3,
+   "expected_waste_pct": 1.0,
+   "include_labor_cost": true,
+   "taste_profile": "",
+   "notes": "Imported from the Luma cook book (updated sheet of 2026-11-30). Sheet recipe code 341; sheet items cost 4.43 KWD.",
+   "ingredients": [
+    {
+     "order": 1,
+     "item_sku": "B1704",
+     "item_name_snapshot": "Rib Eye Steak",
+     "prep_note": "",
+     "quantity": 80.0,
+     "unit": "g"
+    },
+    {
+     "order": 2,
+     "item_sku": "B4",
+     "item_name_snapshot": "Salt",
+     "prep_note": "",
+     "quantity": 1.0,
+     "unit": "Pinch"
+    },
+    {
+     "order": 3,
+     "item_sku": "B13",
+     "item_name_snapshot": "Pepper Black Powder",
+     "prep_note": "",
+     "quantity": 1.0,
+     "unit": "Pinch"
+    },
+    {
+     "order": 4,
+     "item_sku": "B1577",
+     "item_name_snapshot": "Grill Chimichuri",
+     "prep_note": "",
+     "quantity": 4.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 5,
+     "item_sku": "B35",
+     "item_name_snapshot": "Cheese Parmesan",
+     "prep_note": "Grated",
+     "quantity": 0.5,
+     "unit": "Ts"
+    },
+    {
+     "order": 6,
+     "item_sku": "B678",
+     "item_name_snapshot": "Wild Rocca",
+     "prep_note": "",
+     "quantity": 10.0,
+     "unit": "g"
+    },
+    {
+     "order": 7,
+     "item_sku": "B553",
+     "item_name_snapshot": "Olive Oil",
+     "prep_note": "",
+     "quantity": 0.5,
+     "unit": "Ts"
+    },
+    {
+     "order": 8,
+     "item_sku": "B245",
+     "item_name_snapshot": "Shiso Leaves",
+     "prep_note": "",
+     "quantity": 0.25,
+     "unit": "g"
+    }
+   ],
+   "steps": [],
+   "sheet_items_cost": 4.429763538367347,
+   "pos_price": 7.5
+  },
+  {
+   "key": "Aguachili",
+   "name_en": "Aguachili",
+   "name_ar": "اواشيلي",
+   "pos_item_name": "Aguachili/اواشيلي",
+   "selling_price": 4.75,
+   "category": "Ceviche",
+   "category_ar": "سيفيتشي",
+   "section": "Japanese",
+   "prep_time_minutes": 5,
+   "expected_waste_pct": 1.0,
+   "include_labor_cost": true,
+   "taste_profile": "",
+   "notes": "Imported from the Luma cook book (updated sheet of 2026-11-30). Sheet recipe code 335.25; sheet items cost 1.317 KWD.",
+   "ingredients": [
+    {
+     "order": 1,
+     "item_sku": "B405",
+     "item_name_snapshot": "Shrimp Med Headless",
+     "prep_note": "",
+     "quantity": 5.0,
+     "unit": "Pcs"
+    },
+    {
+     "order": 2,
+     "item_sku": "B1997",
+     "item_name_snapshot": "Avocado Cleaned",
+     "prep_note": "Cubes",
+     "quantity": 0.5,
+     "unit": "Pc"
+    },
+    {
+     "order": 3,
+     "item_sku": "B1544",
+     "item_name_snapshot": "Coriander Pesto Sauce",
+     "prep_note": "(Aguachili Sauce 60ml)",
+     "quantity": 90.0,
+     "unit": "ml"
+    },
+    {
+     "order": 4,
+     "item_sku": "B342",
+     "item_name_snapshot": "Onion Red",
+     "prep_note": "Fine Julienne",
+     "quantity": 10.0,
+     "unit": "g"
+    },
+    {
+     "order": 5,
+     "item_sku": "B1640",
+     "item_name_snapshot": "Taco Hard Yellow",
+     "prep_note": "",
+     "quantity": 1.0,
+     "unit": "EA"
+    },
+    {
+     "order": 6,
+     "item_sku": "B1467",
+     "item_name_snapshot": "Affila Cress",
+     "prep_note": "",
+     "quantity": 3.0,
+     "unit": "Pcs"
+    }
+   ],
+   "steps": [],
+   "sheet_items_cost": 1.3165884795321634,
+   "pos_price": 4.55
+  },
+  {
+   "key": "Salmon Ceviche",
+   "name_en": "Salmon Ceviche",
+   "name_ar": "سيفيتشي سلمون",
+   "pos_item_name": "Salmon Ceviche/سيفيتشي سلمون",
+   "selling_price": 4.55,
+   "category": "Ceviche",
+   "category_ar": "سيفيتشي",
+   "section": "Japanese",
+   "prep_time_minutes": 5,
+   "expected_waste_pct": 5.0,
+   "include_labor_cost": true,
+   "taste_profile": "",
+   "notes": "Imported from the Luma cook book (updated sheet of 2026-11-30). Sheet recipe code 575.425; sheet items cost 1.159 KWD.",
+   "ingredients": [
+    {
+     "order": 1,
+     "item_sku": "B214",
+     "item_name_snapshot": "Fish Salmon Fresh Fz",
+     "prep_note": "",
+     "quantity": 100.0,
+     "unit": "g"
+    },
+    {
+     "order": 2,
+     "item_sku": "B1992",
+     "item_name_snapshot": "Cucumber Peeled",
+     "prep_note": "Small Diced",
+     "quantity": 50.0,
+     "unit": "g"
+    },
+    {
+     "order": 3,
+     "item_sku": "B544",
+     "item_name_snapshot": "Red Radish",
+     "prep_note": "6 Pcs Thin Sliced",
+     "quantity": 0.5,
+     "unit": "Pc"
+    },
+    {
+     "order": 4,
+     "item_sku": "B420",
+     "item_name_snapshot": "Spring Onion",
+     "prep_note": "",
+     "quantity": 1.0,
+     "unit": "Ts"
+    },
+    {
+     "order": 5,
+     "item_sku": "B97",
+     "item_name_snapshot": "Zatar Leaves",
+     "prep_note": "Chopped",
+     "quantity": 5.0,
+     "unit": "g"
+    },
+    {
+     "order": 6,
+     "item_sku": "B2188",
+     "item_name_snapshot": "Sesami Seeds Mix",
+     "prep_note": "",
+     "quantity": 0.125,
+     "unit": "Ts"
+    },
+    {
+     "order": 7,
+     "item_sku": "B1954",
+     "item_name_snapshot": "Fresh Lime Juice",
+     "prep_note": "",
+     "quantity": 1.5,
+     "unit": "Tbs"
+    },
+    {
+     "order": 8,
+     "item_sku": "B1564",
+     "item_name_snapshot": "Tiger Milk Green",
+     "prep_note": "",
+     "quantity": 4.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 9,
+     "item_sku": "B1763",
+     "item_name_snapshot": "Ceviche Orange Sauce",
+     "prep_note": "",
+     "quantity": 3.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 10,
+     "item_sku": "B13",
+     "item_name_snapshot": "Pepper Black Powder",
+     "prep_note": "",
+     "quantity": 0.25,
+     "unit": "Ts"
+    },
+    {
+     "order": 11,
+     "item_sku": "B4",
+     "item_name_snapshot": "Salt",
+     "prep_note": "",
+     "quantity": 0.5,
+     "unit": "Ts"
+    },
+    {
+     "order": 12,
+     "item_sku": "B1467",
+     "item_name_snapshot": "Affila Cress",
+     "prep_note": "",
+     "quantity": 1.0,
+     "unit": "Pcs"
+    },
+    {
+     "order": 13,
+     "item_sku": "B1664",
+     "item_name_snapshot": "Shiso Purple Cress",
+     "prep_note": "",
+     "quantity": 1.0,
+     "unit": "Ts"
+    }
+   ],
+   "steps": [],
+   "sheet_items_cost": 1.1588950954545456,
+   "pos_price": 4.35
+  },
+  {
+   "key": "Tacna Tuna Ceviche",
+   "name_en": "Tacna Tuna Ceviche",
+   "name_ar": "سيفيتشي تونا تاكنا",
+   "pos_item_name": "Tacna Tuna Ceviche/سيفيتشي تونا تاكنا",
+   "selling_price": 7.05,
+   "category": "Ceviche",
+   "category_ar": "سيفيتشي",
+   "section": "Japanese",
+   "prep_time_minutes": 5,
+   "expected_waste_pct": 5.0,
+   "include_labor_cost": true,
+   "taste_profile": "",
+   "notes": "Imported from the Luma cook book (updated sheet of 2026-11-30). Sheet recipe code 670.05; sheet items cost 1.521 KWD.",
+   "ingredients": [
+    {
+     "order": 1,
+     "item_sku": "B210",
+     "item_name_snapshot": "Fish Tuna Maguro Fz",
+     "prep_note": "",
+     "quantity": 100.0,
+     "unit": "g"
+    },
+    {
+     "order": 2,
+     "item_sku": "B1565",
+     "item_name_snapshot": "Tiger Milk White",
+     "prep_note": "(Tacna Sauce 120ml)",
+     "quantity": 225.0,
+     "unit": "ml"
+    },
+    {
+     "order": 3,
+     "item_sku": "B1510",
+     "item_name_snapshot": "Grapes Fruit",
+     "prep_note": "4 Pcs Wedge",
+     "quantity": 60.0,
+     "unit": "g"
+    },
+    {
+     "order": 4,
+     "item_sku": "B1992",
+     "item_name_snapshot": "Cucumber Peeled",
+     "prep_note": "3 Thin Long Cut",
+     "quantity": 2.0,
+     "unit": "g"
+    },
+    {
+     "order": 5,
+     "item_sku": "B1464",
+     "item_name_snapshot": "Jalapeno Green",
+     "prep_note": "5 Pcs Thin Sliced",
+     "quantity": 2.0,
+     "unit": "g"
+    },
+    {
+     "order": 6,
+     "item_sku": "B420",
+     "item_name_snapshot": "Spring Onion",
+     "prep_note": "",
+     "quantity": 1.0,
+     "unit": "g"
+    },
+    {
+     "order": 7,
+     "item_sku": "B1471",
+     "item_name_snapshot": "Edible Flower",
+     "prep_note": "",
+     "quantity": 1.0,
+     "unit": "Pc"
+    }
+   ],
+   "steps": [],
+   "sheet_items_cost": 1.521335383914331,
+   "pos_price": 6.85
+  },
+  {
+   "key": "Peach Mojito",
+   "name_en": "Peach Mojito",
+   "name_ar": "موهيتو الخوخ",
+   "pos_item_name": "Peach Mojito/موهيتو الخوخ",
+   "selling_price": 2.9,
+   "category": "The Element Of Water",
+   "category_ar": "المشروبات",
+   "section": null,
+   "prep_time_minutes": 15,
+   "expected_waste_pct": 10.0,
+   "include_labor_cost": false,
+   "taste_profile": "",
+   "notes": "Imported from the Luma cook book (updated sheet of 2026-11-30). Sheet recipe code 517.95; sheet items cost 0.365 KWD.",
+   "ingredients": [
+    {
+     "order": 1,
+     "item_sku": "B2184",
+     "item_name_snapshot": "Lemon Green Small Wedge",
+     "prep_note": "",
+     "quantity": 2.0,
+     "unit": "Pcs"
+    },
+    {
+     "order": 2,
+     "item_sku": "B1954",
+     "item_name_snapshot": "Fresh Lime Juice",
+     "prep_note": "",
+     "quantity": 20.0,
+     "unit": "ml"
+    },
+    {
+     "order": 3,
+     "item_sku": "B45",
+     "item_name_snapshot": "Syrup Mojito Wild Mint",
+     "prep_note": "",
+     "quantity": 20.0,
+     "unit": "ml"
+    },
+    {
+     "order": 4,
+     "item_sku": "B674",
+     "item_name_snapshot": "Mint Leaves",
+     "prep_note": "",
+     "quantity": 5.0,
+     "unit": "Pcs"
+    },
+    {
+     "order": 5,
+     "item_sku": "B1443",
+     "item_name_snapshot": "Syrup Peach",
+     "prep_note": "",
+     "quantity": 30.0,
+     "unit": "ml"
+    },
+    {
+     "order": 6,
+     "item_sku": "B1430",
+     "item_name_snapshot": "Water Soda",
+     "prep_note": "",
+     "quantity": 150.0,
+     "unit": "ml"
+    },
+    {
+     "order": 7,
+     "item_sku": "B674",
+     "item_name_snapshot": "Mint Leaves",
+     "prep_note": "1 Sprig",
+     "quantity": 2.0,
+     "unit": "g"
+    }
+   ],
+   "steps": [],
+   "sheet_items_cost": 0.3654792,
+   "pos_price": 2.9
+  },
+  {
+   "key": "Churrasco Beef",
+   "name_en": "Churrasco Beef",
+   "name_ar": "لحم شوراسكو",
+   "pos_item_name": "Churrasco Beef/لحم شوراسكو",
+   "selling_price": 12.15,
+   "category": "Churrasco",
+   "category_ar": "شراسكو",
+   "section": "Saltado",
+   "prep_time_minutes": 5,
+   "expected_waste_pct": 1.0,
+   "include_labor_cost": true,
+   "taste_profile": "The Fusion Of Mexican And Brazilian Styled Al Pastor Angus Beef Gyros And Pineapple Grill  Long Skewers With Your Selection Of A Side",
+   "notes": "Imported from the Luma cook book (updated sheet of 2026-11-30). Sheet recipe code 1692.15; sheet items cost 5.189 KWD. Arabic description: مزيــــج مــــن الأسيــــاخ الطويلــــة المصنوعــــة مــــن آل باستــــور أنجــــوس علــــى الطريقــــة المكسيكيــــة والبرازيليــــة مــــن لحــــم البقــــر والجيــــروس والأنانــــاس المشــــوي مــــع اختيــــارك للطبــــق الجانبــــي",
+   "ingredients": [
+    {
+     "order": 1,
+     "item_sku": "B1702",
+     "item_name_snapshot": "Beef Churrasco",
+     "prep_note": "",
+     "quantity": 280.0,
+     "unit": "g"
+    },
+    {
+     "order": 2,
+     "item_sku": "B1592",
+     "item_name_snapshot": "Churrosco Sauce",
+     "prep_note": "",
+     "quantity": 7.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 3,
+     "item_sku": "B359",
+     "item_name_snapshot": "Pineapple Fresh",
+     "prep_note": "3 Pcs (1/4\"IN Round Cut)",
+     "quantity": 90.0,
+     "unit": "g"
+    },
+    {
+     "order": 4,
+     "item_sku": "B1477",
+     "item_name_snapshot": "Cassava Fresh",
+     "prep_note": "",
+     "quantity": 200.0,
+     "unit": "g"
+    },
+    {
+     "order": 5,
+     "item_sku": "B141",
+     "item_name_snapshot": "Butter",
+     "prep_note": "",
+     "quantity": 2.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 6,
+     "item_sku": "B1980",
+     "item_name_snapshot": "Garlic Minced",
+     "prep_note": "",
+     "quantity": 2.0,
+     "unit": "Ts"
+    }
+   ],
+   "steps": [
+    {
+     "step_number": 1,
+     "instruction": "Preheat Flat Top Grill To Medium-High Heat."
+    },
+    {
+     "step_number": 2,
+     "instruction": "Add 1 Tablespoons Of Butter And garlic To The Grill."
+    },
+    {
+     "step_number": 3,
+     "instruction": "Place The Beef On The Grill. Cook For 2 Minutes."
+    },
+    {
+     "step_number": 4,
+     "instruction": "Add 4 Tablespoons Of Churrasco Sauce Over The Chicken."
+    },
+    {
+     "step_number": 5,
+     "instruction": "Cook For One More Minute."
+    },
+    {
+     "step_number": 6,
+     "instruction": "Grill The Pineapple Making Sure Its soft."
+    },
+    {
+     "step_number": 7,
+     "instruction": "Take The BeeF Off The Grill And Place It Onto Churrasco Skewer With The Grilled Pineapple."
+    },
+    {
+     "step_number": 8,
+     "instruction": "Sauté Garlic In Butter, Then roll The churrasco beef on the The Flat top grill And Put More Churrasco Sauce."
+    },
+    {
+     "step_number": 9,
+     "instruction": "Cover The Churrasco With The Skewer. Serve Immediatley #VALUE!"
+    }
+   ],
+   "sheet_items_cost": 5.189470404040405,
+   "pos_price": 11.95
+  },
+  {
+   "key": "Churrasco Chicken",
+   "name_en": "Churrasco Chicken",
+   "name_ar": "دجاج شوراســــكو",
+   "pos_item_name": "Churrasco Chicken/دجاج شوراســــكو",
+   "selling_price": 7.7,
+   "category": "Churrasco",
+   "category_ar": "شراسكو",
+   "section": "Saltado",
+   "prep_time_minutes": 5,
+   "expected_waste_pct": 1.0,
+   "include_labor_cost": true,
+   "taste_profile": "A Brazilian Style Spicy Chicken Gyro Held In Place By 28' Long Skewers. Your Selection With A Sides",
+   "notes": "Imported from the Luma cook book (updated sheet of 2026-11-30). Sheet recipe code 1583.7; sheet items cost 2.409 KWD. Arabic description: جيروسكــــوب الدجــــاج الحــــار علــــى الطريقــــة البرازيليــــة مثبــــت فــــي مكانــــه بواسطــــة أسيــــاخ بطــــول 28 بوصــــة. اختيــــارك مــــع الجوانــــب",
+   "ingredients": [
+    {
+     "order": 1,
+     "item_sku": "B1699",
+     "item_name_snapshot": "Chicken Churrasco",
+     "prep_note": "",
+     "quantity": 380.0,
+     "unit": "g"
+    },
+    {
+     "order": 2,
+     "item_sku": "B1592",
+     "item_name_snapshot": "Churrosco Sauce",
+     "prep_note": "",
+     "quantity": 7.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 3,
+     "item_sku": "B1477",
+     "item_name_snapshot": "Cassava Fresh",
+     "prep_note": "",
+     "quantity": 200.0,
+     "unit": "g"
+    },
+    {
+     "order": 4,
+     "item_sku": "B141",
+     "item_name_snapshot": "Butter",
+     "prep_note": "",
+     "quantity": 2.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 5,
+     "item_sku": "B1980",
+     "item_name_snapshot": "Garlic Minced",
+     "prep_note": "",
+     "quantity": 2.0,
+     "unit": "Ts"
+    }
+   ],
+   "steps": [
+    {
+     "step_number": 1,
+     "instruction": "Preheat Flat-Top Grill To Medium-High Heat."
+    },
+    {
+     "step_number": 2,
+     "instruction": "Add Corn Oil."
+    },
+    {
+     "step_number": 3,
+     "instruction": "Add The Marinated Chicken And Cook For 2–3 Minutes."
+    },
+    {
+     "step_number": 4,
+     "instruction": "Add Butter And Mix."
+    },
+    {
+     "step_number": 5,
+     "instruction": "Add Chopped Garlic And Mix."
+    },
+    {
+     "step_number": 6,
+     "instruction": "Add 4 Tbs Churrasco Sauce And Continue Cooking"
+    },
+    {
+     "step_number": 7,
+     "instruction": "Cook Until The Chicken Absorbs The Sauce Completely."
+    },
+    {
+     "step_number": 8,
+     "instruction": "Remove The Chicken From The Grill And Place It On The Skewer."
+    },
+    {
+     "step_number": 9,
+     "instruction": "Sauté Garlic In Oil. Roll The Churrasco Chicken In The Garlic Oil And Sear Brush With 3 Tbs Churrasco Sauce, Then Sear Again."
+    },
+    {
+     "step_number": 10,
+     "instruction": "Make Sure The Chicken Is Fully Coated With The Sauce."
+    },
+    {
+     "step_number": 11,
+     "instruction": "Cover The Chicken With The Churrasco Skewer. #VALUE!"
+    }
+   ],
+   "sheet_items_cost": 2.4089304040404045,
+   "pos_price": 7.5
+  },
+  {
+   "key": "Churrasco Prawn",
+   "name_en": "Churrasco Prawn",
+   "name_ar": "روبيان شوراسكو",
+   "pos_item_name": "Churrasco Prawn/روبيان شوراسكو",
+   "selling_price": 9.95,
+   "category": "Churrasco",
+   "category_ar": "شراسكو",
+   "section": "Saltado",
+   "prep_time_minutes": 5,
+   "expected_waste_pct": 1.0,
+   "include_labor_cost": true,
+   "taste_profile": "A Brazilian Style Spicy Prawns Held In Place By 28' Long Skewers. Your Selection With A Sides",
+   "notes": "Imported from the Luma cook book (updated sheet of 2026-11-30). Sheet recipe code 1586.95; sheet items cost 2.492 KWD. Arabic description: روبيــــان حــــار علــــى الطريقــــة البرازيليــــة مثبــــت فــــي مكانــــه بواسطــــة أسيــــاخ بطــــول 28 بوصــــة. اختيــــارك مــــع الجوانــــب",
+   "ingredients": [
+    {
+     "order": 1,
+     "item_sku": "B405",
+     "item_name_snapshot": "Shrimp Med Headless",
+     "prep_note": "",
+     "quantity": 350.0,
+     "unit": "g"
+    },
+    {
+     "order": 2,
+     "item_sku": "B1592",
+     "item_name_snapshot": "Churrosco Sauce",
+     "prep_note": "",
+     "quantity": 7.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 3,
+     "item_sku": "B1477",
+     "item_name_snapshot": "Cassava Fresh",
+     "prep_note": "",
+     "quantity": 250.0,
+     "unit": "g"
+    },
+    {
+     "order": 4,
+     "item_sku": "B141",
+     "item_name_snapshot": "Butter",
+     "prep_note": "",
+     "quantity": 2.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 5,
+     "item_sku": "B1980",
+     "item_name_snapshot": "Garlic Minced",
+     "prep_note": "",
+     "quantity": 2.0,
+     "unit": "Ts"
+    },
+    {
+     "order": 6,
+     "item_sku": "B827",
+     "item_name_snapshot": "Lemon Juice",
+     "prep_note": "",
+     "quantity": 2.0,
+     "unit": "Tbs"
+    }
+   ],
+   "steps": [
+    {
+     "step_number": 1,
+     "instruction": "Preheat Flat Top Grill To Medium-High Heat."
+    },
+    {
+     "step_number": 2,
+     "instruction": "Add 1 Tablespoons Of Butter And garlic To The Grill."
+    },
+    {
+     "step_number": 3,
+     "instruction": "Place The Prawn On The Grill. Cook For 2 Min. Salt&Pepper To Taste."
+    },
+    {
+     "step_number": 4,
+     "instruction": "Add 4 Tablespoons Of Churrasco Sauce Over The Shrimp."
+    },
+    {
+     "step_number": 5,
+     "instruction": "Cook For One More Minute Add Lemon Juice."
+    },
+    {
+     "step_number": 6,
+     "instruction": "Take The Prawn Off The Grill And Place It Onto Churrasco Skewer."
+    },
+    {
+     "step_number": 7,
+     "instruction": "Sauté Garlic In Butter, Then roll The churrasco Shrimp on the The Flat top grill And Put More Churrasco Sauce."
+    },
+    {
+     "step_number": 8,
+     "instruction": "Cover The Churrasco With The Skewer. Serve Immediatley The side will be the guest's choice."
+    }
+   ],
+   "sheet_items_cost": 2.492082844231792,
+   "pos_price": 9.75
+  }
+ ],
+ "groups": [
+  {
+   "name_en": "Luma-Churrasco",
+   "name_ar": "",
+   "options": [
+    {
+     "name_en": "Black Pepper Sauce",
+     "name_ar": "صلصة الفلفل الأسود",
+     "price_delta": 0,
+     "pos_mods_string": "Black Pepper Sauce",
+     "deltas": [
+      {
+       "item_sku": "B448",
+       "item_name_snapshot": "Black Pepper Sauce",
+       "quantity": 2.0,
+       "unit": "Tbs",
+       "direction": "add"
+      }
+     ],
+     "variant_key": null,
+     "kind": "addon",
+     "no_consumption_impact": false
+    },
+    {
+     "name_en": "Spicy Sauce",
+     "name_ar": "صلصة باستور حاره",
+     "price_delta": 0,
+     "pos_mods_string": "Spicy Sauce",
+     "deltas": [],
+     "variant_key": null,
+     "kind": "choice",
+     "no_consumption_impact": false
+    },
+    {
+     "name_en": "Creamy Pepper Sauce",
+     "name_ar": "صلصة الفلفل بالكريمة",
+     "price_delta": 0,
+     "pos_mods_string": "Creamy Pepper Sauce",
+     "deltas": [
+      {
+       "item_sku": "B307",
+       "item_name_snapshot": "Grill Tower Sauce",
+       "quantity": 1.0,
+       "unit": "Tbs",
+       "direction": "add"
+      },
+      {
+       "item_sku": "B1592",
+       "item_name_snapshot": "Churrosco Sauce",
+       "quantity": 1.0,
+       "unit": "Tbs",
+       "direction": "add"
+      }
+     ],
+     "variant_key": null,
+     "kind": "addon",
+     "no_consumption_impact": false
+    },
+    {
+     "name_en": "Potato",
+     "name_ar": "بطاطا",
+     "price_delta": 0,
+     "pos_mods_string": "Potato",
+     "deltas": [
+      {
+       "item_sku": "B2009",
+       "item_name_snapshot": "Potato Cubes",
+       "quantity": 60.0,
+       "unit": "g",
+       "direction": "add"
+      }
+     ],
+     "variant_key": null,
+     "kind": "addon",
+     "no_consumption_impact": false
+    },
+    {
+     "name_en": "Mix Veggie",
+     "name_ar": "خضار مشكلة",
+     "price_delta": 0,
+     "pos_mods_string": "Mix Veggie",
+     "deltas": [
+      {
+       "item_sku": "B1490",
+       "item_name_snapshot": "Brussels Sprout",
+       "quantity": 1.0,
+       "unit": "Pc",
+       "direction": "add"
+      },
+      {
+       "item_sku": "B754",
+       "item_name_snapshot": "Baby Carrot Long",
+       "quantity": 1.0,
+       "unit": "Pc",
+       "direction": "add"
+      },
+      {
+       "item_sku": "B2010",
+       "item_name_snapshot": "Asparagus Cleaned",
+       "quantity": 2.0,
+       "unit": "Pc",
+       "direction": "add"
+      },
+      {
+       "item_sku": "B148",
+       "item_name_snapshot": "Cauliflower",
+       "quantity": 50.0,
+       "unit": "g",
+       "direction": "add"
+      },
+      {
+       "item_sku": "B137",
+       "item_name_snapshot": "Broccoli",
+       "quantity": 50.0,
+       "unit": "g",
+       "direction": "add"
+      },
+      {
+       "item_sku": "B108",
+       "item_name_snapshot": "Baby Corn",
+       "quantity": 2.0,
+       "unit": "Pcs",
+       "direction": "add"
+      },
+      {
+       "item_sku": "B1472",
+       "item_name_snapshot": "Zucchini Green",
+       "quantity": 30.0,
+       "unit": "g",
+       "direction": "add"
+      },
+      {
+       "item_sku": "B1473",
+       "item_name_snapshot": "Zucchini Yellow",
+       "quantity": 30.0,
+       "unit": "g",
+       "direction": "add"
+      },
+      {
+       "item_sku": "B143",
+       "item_name_snapshot": "Capsicum Green",
+       "quantity": 30.0,
+       "unit": "g",
+       "direction": "add"
+      },
+      {
+       "item_sku": "B43",
+       "item_name_snapshot": "Capsicum Red",
+       "quantity": 30.0,
+       "unit": "g",
+       "direction": "add"
+      },
+      {
+       "item_sku": "B1467",
+       "item_name_snapshot": "Affila Cress",
+       "quantity": 1.0,
+       "unit": "Pc",
+       "direction": "add"
+      },
+      {
+       "item_sku": "B553",
+       "item_name_snapshot": "Olive Oil",
+       "quantity": 1.0,
+       "unit": "Ts",
+       "direction": "add"
+      },
+      {
+       "item_sku": "B4",
+       "item_name_snapshot": "Salt",
+       "quantity": 1.0,
+       "unit": "Pinch",
+       "direction": "add"
+      },
+      {
+       "item_sku": "B13",
+       "item_name_snapshot": "Pepper Black Powder",
+       "quantity": 1.0,
+       "unit": "Pinch",
+       "direction": "add"
+      }
+     ],
+     "variant_key": null,
+     "kind": "addon",
+     "no_consumption_impact": false
+    },
+    {
+     "name_en": "Cassava",
+     "name_ar": "كاسافا",
+     "price_delta": 0,
+     "pos_mods_string": "Cassava",
+     "deltas": [
+      {
+       "item_sku": "B1477",
+       "item_name_snapshot": "Cassava Fresh",
+       "quantity": 400.0,
+       "unit": "g",
+       "direction": "add"
+      }
+     ],
+     "variant_key": null,
+     "kind": "addon",
+     "no_consumption_impact": false
+    },
+    {
+     "name_en": "Potato Salad",
+     "name_ar": "سلطة البطاطا",
+     "price_delta": 0,
+     "pos_mods_string": "Potato Salad",
+     "deltas": [],
+     "variant_key": null,
+     "kind": "choice",
+     "no_consumption_impact": false
+    },
+    {
+     "name_en": "Soft Tortilla",
+     "name_ar": "سوفت تورتيلا",
+     "price_delta": 0,
+     "pos_mods_string": "Soft Tortilla",
+     "deltas": [
+      {
+       "item_sku": "B1642",
+       "item_name_snapshot": "Taco Soft Green",
+       "quantity": 2.0,
+       "unit": "EA",
+       "direction": "add"
+      },
+      {
+       "item_sku": "B1643",
+       "item_name_snapshot": "Taco Soft Yellow",
+       "quantity": 2.0,
+       "unit": "EA",
+       "direction": "add"
+      },
+      {
+       "item_sku": "B1641",
+       "item_name_snapshot": "Taco Soft Red",
+       "quantity": 2.0,
+       "unit": "EA",
+       "direction": "add"
+      }
+     ],
+     "variant_key": null,
+     "kind": "addon",
+     "no_consumption_impact": false
+    },
+    {
+     "name_en": "Grilled Corn",
+     "name_ar": "ذرة مشوية",
+     "price_delta": 0,
+     "pos_mods_string": "Grilled Corn",
+     "deltas": [
+      {
+       "item_sku": "B1465",
+       "item_name_snapshot": "Corn Yellow Fresh",
+       "quantity": 250.0,
+       "unit": "g",
+       "direction": "add"
+      },
+      {
+       "item_sku": "B1786",
+       "item_name_snapshot": "Mexican Sour Cream",
+       "quantity": 4.0,
+       "unit": "Tbs",
+       "direction": "add"
+      },
+      {
+       "item_sku": "B2018",
+       "item_name_snapshot": "Parsley Chopped",
+       "quantity": 1.0,
+       "unit": "Tbs",
+       "direction": "add"
+      },
+      {
+       "item_sku": "B1537",
+       "item_name_snapshot": "Classic Seasoning w/lime",
+       "quantity": 1.0,
+       "unit": "Ts",
+       "direction": "add"
+      }
+     ],
+     "variant_key": null,
+     "kind": "addon",
+     "no_consumption_impact": false
+    },
+    {
+     "name_en": "Medium",
+     "name_ar": "",
+     "price_delta": 0,
+     "pos_mods_string": "_____Medium",
+     "deltas": [],
+     "variant_key": null,
+     "kind": "instruction",
+     "no_consumption_impact": true
+    },
+    {
+     "name_en": "Medium Well",
+     "name_ar": "",
+     "price_delta": 0,
+     "pos_mods_string": "_____Medium Well",
+     "deltas": [],
+     "variant_key": null,
+     "kind": "instruction",
+     "no_consumption_impact": true
+    },
+    {
+     "name_en": "Welldone",
+     "name_ar": "",
+     "price_delta": 0,
+     "pos_mods_string": "_____Welldone",
+     "deltas": [],
+     "variant_key": null,
+     "kind": "instruction",
+     "no_consumption_impact": true
+    }
+   ]
+  }
+ ],
+ "attach": [
+  {
+   "dish": "Cali Beach Zushi",
+   "groups": [
+    {
+     "group": "Luma-Sauce",
+     "default_role": "optional"
+    }
+   ]
+  },
+  {
+   "dish": "Lima Zushi",
+   "groups": [
+    {
+     "group": "Luma-Sauce",
+     "default_role": "optional"
+    }
+   ]
+  },
+  {
+   "dish": "Akami Zushi",
+   "groups": [
+    {
+     "group": "Luma-Sauce",
+     "default_role": "optional"
+    }
+   ]
+  },
+  {
+   "dish": "Crab Zushi",
+   "groups": [
+    {
+     "group": "Luma-Sauce",
+     "default_role": "optional"
+    }
+   ]
+  },
+  {
+   "dish": "Jazzy Zushi",
+   "groups": [
+    {
+     "group": "Luma-Sauce",
+     "default_role": "optional"
+    }
+   ]
+  },
+  {
+   "dish": "Volcano Zushi",
+   "groups": [
+    {
+     "group": "Luma-Sauce",
+     "default_role": "optional"
+    }
+   ]
+  },
+  {
+   "dish": "Ola Zushi",
+   "groups": [
+    {
+     "group": "Luma-Sauce",
+     "default_role": "optional"
+    }
+   ]
+  },
+  {
+   "dish": "Hashi Zushi",
+   "groups": [
+    {
+     "group": "Luma-Sauce",
+     "default_role": "optional"
+    }
+   ]
+  },
+  {
+   "dish": "Churrasco Beef",
+   "groups": [
+    {
+     "group": "Luma-Churrasco",
+     "default_role": "forced"
+    },
+    {
+     "group": "Luma-Sauce",
+     "default_role": "optional"
+    }
+   ]
+  },
+  {
+   "dish": "Churrasco Chicken",
+   "groups": [
+    {
+     "group": "Luma-Churrasco",
+     "default_role": "forced"
+    },
+    {
+     "group": "Luma-Sauce",
+     "default_role": "optional"
+    }
+   ]
+  },
+  {
+   "dish": "Churrasco Prawn",
+   "groups": [
+    {
+     "group": "Luma-Churrasco",
+     "default_role": "forced"
+    },
+    {
+     "group": "Luma-Sauce",
+     "default_role": "optional"
+    }
+   ]
+  }
+ ]
+}

@@ -138,3 +138,20 @@ class LoadMenuBundleTests(TestCase):
         self.assertEqual(DishRecipe.objects.filter(branch_ref=self.luma).count(), versions)
         self.assertIn('dish_unchanged       3', out)
         self.assertEqual(ModifierGroup.objects.get(name_en='Luma-T-Lomo-Beef').options.count(), 3)
+
+    def test_update_bundle_reuses_an_existing_group_without_rewriting_it(self):
+        self._run('--commit')
+        group = ModifierGroup.objects.get(name_en='Luma-T-Lomo-Beef')
+        group.options.filter(name_en='Mango').update(price_delta=Decimal('0.900'))   # edited since the load
+        update = {**BUNDLE, 'categories': BUNDLE['categories'][:1], 'groups': [],
+                  'dishes': [_dish('Zushi', 'Zushi', pos='Zushi', price=3.95, lines=[_line('RICE', 80, 'g')])],
+                  'attach': [{'dish': 'Zushi', 'groups': [{'group': 'Luma-T-Lomo-Beef', 'default_role': 'optional'}]}]}
+        with open(self.path, 'w', encoding='utf-8') as fh:
+            json.dump(update, fh, ensure_ascii=False)
+        out = self._run('--commit')
+        self.assertNotIn('error', out.lower())
+        zushi = DishRecipe.objects.get(branch_ref=self.luma, name_en='Zushi', is_current=True)
+        self.assertEqual(DishModifierGroup.objects.get(dish=zushi).group_id, group.id)
+        self.assertEqual(group.options.get(name_en='Mango').price_delta, Decimal('0.900'))
+        self.assertEqual(set(self.luma.menu_categories.values_list('name', flat=True)),
+                         {'Carne X', 'Sides Shared (LumaT)'})      # the lists only grow

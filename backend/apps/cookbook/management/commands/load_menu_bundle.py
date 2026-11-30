@@ -31,7 +31,8 @@ Bundle shape (all keys required unless noted):
                 variant_key (dish key, for kind=type),
                 deltas: [{item_sku, item_name_snapshot, quantity, unit(code),
                           direction}]}]}]
-  attach      [{dish (key), groups: [{group (name), default_role}]}]
+  attach      [{dish (key), groups: [{group (name — in `groups`, or already in
+                Cookbook), default_role}]}]
 """
 import json
 
@@ -120,6 +121,12 @@ class Command(AuditedCommand):
             group_ids[g['name_en']] = self._group(g, dish_ids)
         for a in b['attach']:
             did = dish_ids.get(a['dish'])
+            for r in a['groups']:
+                # an update bundle can hang an existing group on a new dish
+                # without carrying (and so overwriting) the group itself
+                if r['group'] not in group_ids:
+                    found = ModifierGroup.objects.filter(name_en=r['group']).first()
+                    group_ids[r['group']] = found.id if found else None
             rows = [{'group': str(group_ids[r['group']]), 'default_role': r['default_role'], 'sort_order': i}
                     for i, r in enumerate(a['groups']) if group_ids.get(r['group'])]
             if not did or not rows:
