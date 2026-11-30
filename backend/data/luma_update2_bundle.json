@@ -1,0 +1,1183 @@
+{
+ "branch": "luma",
+ "categories": [
+  {
+   "name": "Carne (Meat)",
+   "name_ar": ""
+  },
+  {
+   "name": "Sliders & Taco",
+   "name_ar": ""
+  }
+ ],
+ "sections": [
+  "Saltado"
+ ],
+ "dishes": [
+  {
+   "key": "Smoke Blade",
+   "name_en": "Smoke Blade",
+   "name_ar": "لحم بقر بليد",
+   "pos_item_name": "Smoke Blade/لحم بقر بليد",
+   "selling_price": 11.75,
+   "category": "Carne (Meat)",
+   "section": "Saltado",
+   "prep_time_minutes": null,
+   "expected_waste_pct": 1.0,
+   "include_labor_cost": false,
+   "taste_profile": "",
+   "notes": "Recipe from the owner, 2026-11-30.",
+   "ingredients": [
+    {
+     "item_sku": "B1706",
+     "item_name_snapshot": "Oyster Blade",
+     "prep_note": "",
+     "quantity": 1,
+     "unit": "EA",
+     "order": 1
+    },
+    {
+     "item_sku": "B1751",
+     "item_name_snapshot": "Guacamole",
+     "prep_note": "",
+     "quantity": 60,
+     "unit": "g",
+     "order": 2
+    },
+    {
+     "item_sku": "B177",
+     "item_name_snapshot": "Cream Sour",
+     "prep_note": "",
+     "quantity": 60,
+     "unit": "g",
+     "order": 3
+    },
+    {
+     "item_sku": "B1729",
+     "item_name_snapshot": "Pico De Gallo",
+     "prep_note": "",
+     "quantity": 60,
+     "unit": "g",
+     "order": 4
+    },
+    {
+     "item_sku": "B1529",
+     "item_name_snapshot": "Sauce Apple BBQ",
+     "prep_note": "",
+     "quantity": 45,
+     "unit": "ml",
+     "order": 5
+    },
+    {
+     "item_sku": "B1464",
+     "item_name_snapshot": "Jalapeno Green",
+     "prep_note": "12 Pcs Sliced 3mm Thick",
+     "quantity": 6,
+     "unit": "g",
+     "order": 6
+    },
+    {
+     "item_sku": "B1640",
+     "item_name_snapshot": "Taco Hard Yellow",
+     "prep_note": "",
+     "quantity": 6,
+     "unit": "Pcs",
+     "order": 7
+    },
+    {
+     "item_sku": "B114",
+     "item_name_snapshot": "Banana Leaves",
+     "prep_note": "10 Pcs Cut 2cm x 20cm",
+     "quantity": 10,
+     "unit": "g",
+     "order": 8
+    },
+    {
+     "item_sku": "B1632",
+     "item_name_snapshot": "Smoke Garnish Sauce",
+     "prep_note": "",
+     "quantity": 2.3,
+     "unit": "g",
+     "order": 9
+    }
+   ],
+   "steps": []
+  },
+  {
+   "key": "Quito Smoke Short Ribs",
+   "name_en": "Quito Smoke Short Ribs",
+   "name_ar": "لحم شورت ربز",
+   "pos_item_name": "Quito Smoke Short Ribs/لحم شورت ربز",
+   "selling_price": 10.45,
+   "category": "Carne (Meat)",
+   "section": "Saltado",
+   "prep_time_minutes": null,
+   "expected_waste_pct": 1.0,
+   "include_labor_cost": false,
+   "taste_profile": "",
+   "notes": "Recipe from the owner, 2026-11-30.",
+   "ingredients": [
+    {
+     "item_sku": "B1709",
+     "item_name_snapshot": "Short Ribs Smoked",
+     "prep_note": "",
+     "quantity": 1,
+     "unit": "EA",
+     "order": 1
+    },
+    {
+     "item_sku": "B1477",
+     "item_name_snapshot": "Cassava Fresh",
+     "prep_note": "1.2cm x 8cm",
+     "quantity": 250,
+     "unit": "g",
+     "order": 2
+    },
+    {
+     "item_sku": "B1885",
+     "item_name_snapshot": "Sambal",
+     "prep_note": "",
+     "quantity": 45,
+     "unit": "g",
+     "order": 3
+    },
+    {
+     "item_sku": "B1821",
+     "item_name_snapshot": "Salsa Criolla",
+     "prep_note": "",
+     "quantity": 45,
+     "unit": "g",
+     "order": 4
+    },
+    {
+     "item_sku": "B1527",
+     "item_name_snapshot": "Sauce Orange BBQ",
+     "prep_note": "",
+     "quantity": 45,
+     "unit": "ml",
+     "order": 5
+    },
+    {
+     "item_sku": "B1464",
+     "item_name_snapshot": "Jalapeno Green",
+     "prep_note": "12 Pcs Sliced 3mm Thick",
+     "quantity": 6,
+     "unit": "g",
+     "order": 6
+    },
+    {
+     "item_sku": "B114",
+     "item_name_snapshot": "Banana Leaves",
+     "prep_note": "10 Pcs Cut 2cm x 20cm",
+     "quantity": 10,
+     "unit": "g",
+     "order": 7
+    },
+    {
+     "item_sku": "B1632",
+     "item_name_snapshot": "Smoke Garnish Sauce",
+     "prep_note": "",
+     "quantity": 2.3,
+     "unit": "g",
+     "order": 8
+    }
+   ],
+   "steps": []
+  },
+  {
+   "key": "Soft Taco Beef",
+   "name_en": "Soft Taco Beef",
+   "name_ar": "سوفت تاكو لحم",
+   "pos_item_name": "Soft Taco Beef/سوفت تاكو لحم",
+   "selling_price": 4.35,
+   "category": "Sliders & Taco",
+   "section": "Saltado",
+   "prep_time_minutes": null,
+   "expected_waste_pct": 1.0,
+   "include_labor_cost": false,
+   "taste_profile": "",
+   "notes": "Recipe from the owner, 2026-11-30.",
+   "ingredients": [
+    {
+     "item_sku": "B934",
+     "item_name_snapshot": "Bread White",
+     "prep_note": "",
+     "quantity": 3,
+     "unit": "Pcs",
+     "order": 1
+    },
+    {
+     "item_sku": "B1359",
+     "item_name_snapshot": "Beef Brisket Smoked",
+     "prep_note": "Shredded",
+     "quantity": 100,
+     "unit": "g",
+     "order": 2
+    },
+    {
+     "item_sku": "B1528",
+     "item_name_snapshot": "Sauce Korean BBQ",
+     "prep_note": "",
+     "quantity": 2,
+     "unit": "Tbs",
+     "order": 3
+    },
+    {
+     "item_sku": "B1820",
+     "item_name_snapshot": "Mango Salsa",
+     "prep_note": "",
+     "quantity": 2,
+     "unit": "Tbs",
+     "order": 4
+    },
+    {
+     "item_sku": "B1922",
+     "item_name_snapshot": "Aji Verde Sauce",
+     "prep_note": "",
+     "quantity": 2,
+     "unit": "Tbs",
+     "order": 5
+    },
+    {
+     "item_sku": "B112",
+     "item_name_snapshot": "Bamboo Leave SasaNoHa Fz",
+     "prep_note": "",
+     "quantity": 1,
+     "unit": "EA",
+     "order": 6
+    },
+    {
+     "item_sku": "B503",
+     "item_name_snapshot": "Lemon Green Small",
+     "prep_note": "Cut In Two",
+     "quantity": 1,
+     "unit": "Pc",
+     "order": 7
+    },
+    {
+     "item_sku": "B1467",
+     "item_name_snapshot": "Affila Cress",
+     "prep_note": "",
+     "quantity": 3,
+     "unit": "Pcs",
+     "order": 8
+    }
+   ],
+   "steps": []
+  }
+ ],
+ "groups": [
+  {
+   "name_en": "Luma-Smoke Blade-Set",
+   "name_ar": "",
+   "options": [
+    {
+     "name_en": "Peruvian Set",
+     "name_ar": "التشكيلة البروفيه",
+     "price_delta": 0,
+     "kind": "addon",
+     "pos_mods_string": "Peruvian Set",
+     "no_consumption_impact": false,
+     "variant_key": null,
+     "deltas": [
+      {
+       "item_sku": "B1490",
+       "item_name_snapshot": "Brussels Sprout",
+       "quantity": 6.0,
+       "unit": "g",
+       "direction": "add"
+      },
+      {
+       "item_sku": "B754",
+       "item_name_snapshot": "Baby Carrot Long",
+       "quantity": 1.0,
+       "unit": "Pc",
+       "direction": "add"
+      },
+      {
+       "item_sku": "B2010",
+       "item_name_snapshot": "Asparagus Cleaned",
+       "quantity": 1.0,
+       "unit": "Pc",
+       "direction": "add"
+      },
+      {
+       "item_sku": "B148",
+       "item_name_snapshot": "Cauliflower",
+       "quantity": 25.0,
+       "unit": "g",
+       "direction": "add"
+      },
+      {
+       "item_sku": "B137",
+       "item_name_snapshot": "Broccoli",
+       "quantity": 25.0,
+       "unit": "g",
+       "direction": "add"
+      },
+      {
+       "item_sku": "B108",
+       "item_name_snapshot": "Baby Corn",
+       "quantity": 1.0,
+       "unit": "Pc",
+       "direction": "add"
+      },
+      {
+       "item_sku": "B1472",
+       "item_name_snapshot": "Zucchini Green",
+       "quantity": 25.0,
+       "unit": "g",
+       "direction": "add"
+      },
+      {
+       "item_sku": "B1473",
+       "item_name_snapshot": "Zucchini Yellow",
+       "quantity": 25.0,
+       "unit": "g",
+       "direction": "add"
+      },
+      {
+       "item_sku": "B143",
+       "item_name_snapshot": "Capsicum Green",
+       "quantity": 15.0,
+       "unit": "g",
+       "direction": "add"
+      },
+      {
+       "item_sku": "B43",
+       "item_name_snapshot": "Capsicum Red",
+       "quantity": 15.0,
+       "unit": "g",
+       "direction": "add"
+      },
+      {
+       "item_sku": "B1467",
+       "item_name_snapshot": "Affila Cress",
+       "quantity": 1.0,
+       "unit": "Pc",
+       "direction": "add"
+      },
+      {
+       "item_sku": "B1529",
+       "item_name_snapshot": "Sauce Apple BBQ",
+       "quantity": 2.0,
+       "unit": "Tbs",
+       "direction": "add"
+      },
+      {
+       "item_sku": "B1820",
+       "item_name_snapshot": "Mango Salsa",
+       "quantity": 4.0,
+       "unit": "Tbs",
+       "direction": "add"
+      },
+      {
+       "item_sku": "B1577",
+       "item_name_snapshot": "Grill Chimichuri",
+       "quantity": 2.0,
+       "unit": "Tbs",
+       "direction": "add"
+      },
+      {
+       "item_sku": "B1463",
+       "item_name_snapshot": "Jalapeno Red",
+       "quantity": 2.5,
+       "unit": "g",
+       "direction": "add"
+      },
+      {
+       "item_sku": "B1464",
+       "item_name_snapshot": "Jalapeno Green",
+       "quantity": 2.5,
+       "unit": "g",
+       "direction": "add"
+      },
+      {
+       "item_sku": "B1751",
+       "item_name_snapshot": "Guacamole",
+       "quantity": 60,
+       "unit": "g",
+       "direction": "remove"
+      },
+      {
+       "item_sku": "B177",
+       "item_name_snapshot": "Cream Sour",
+       "quantity": 60,
+       "unit": "g",
+       "direction": "remove"
+      },
+      {
+       "item_sku": "B1729",
+       "item_name_snapshot": "Pico De Gallo",
+       "quantity": 60,
+       "unit": "g",
+       "direction": "remove"
+      },
+      {
+       "item_sku": "B1529",
+       "item_name_snapshot": "Sauce Apple BBQ",
+       "quantity": 45,
+       "unit": "ml",
+       "direction": "remove"
+      },
+      {
+       "item_sku": "B1464",
+       "item_name_snapshot": "Jalapeno Green",
+       "quantity": 6,
+       "unit": "g",
+       "direction": "remove"
+      },
+      {
+       "item_sku": "B1640",
+       "item_name_snapshot": "Taco Hard Yellow",
+       "quantity": 6,
+       "unit": "Pcs",
+       "direction": "remove"
+      }
+     ]
+    },
+    {
+     "name_en": "Mexican Set",
+     "name_ar": "التشكيلة المكسيكيه",
+     "price_delta": 0,
+     "kind": "choice",
+     "pos_mods_string": "Mexican Set",
+     "no_consumption_impact": true,
+     "variant_key": null,
+     "deltas": []
+    },
+    {
+     "name_en": "Cassava Set",
+     "name_ar": "تشكيلة الكاسافا",
+     "price_delta": 0,
+     "kind": "addon",
+     "pos_mods_string": "Cassava Set",
+     "no_consumption_impact": false,
+     "variant_key": null,
+     "deltas": [
+      {
+       "item_sku": "B1477",
+       "item_name_snapshot": "Cassava Fresh",
+       "quantity": 250,
+       "unit": "g",
+       "direction": "add"
+      },
+      {
+       "item_sku": "B1885",
+       "item_name_snapshot": "Sambal",
+       "quantity": 45,
+       "unit": "g",
+       "direction": "add"
+      },
+      {
+       "item_sku": "B1821",
+       "item_name_snapshot": "Salsa Criolla",
+       "quantity": 45,
+       "unit": "g",
+       "direction": "add"
+      },
+      {
+       "item_sku": "B1527",
+       "item_name_snapshot": "Sauce Orange BBQ",
+       "quantity": 45,
+       "unit": "ml",
+       "direction": "add"
+      },
+      {
+       "item_sku": "B1464",
+       "item_name_snapshot": "Jalapeno Green",
+       "quantity": 6,
+       "unit": "g",
+       "direction": "add"
+      },
+      {
+       "item_sku": "B1751",
+       "item_name_snapshot": "Guacamole",
+       "quantity": 60,
+       "unit": "g",
+       "direction": "remove"
+      },
+      {
+       "item_sku": "B177",
+       "item_name_snapshot": "Cream Sour",
+       "quantity": 60,
+       "unit": "g",
+       "direction": "remove"
+      },
+      {
+       "item_sku": "B1729",
+       "item_name_snapshot": "Pico De Gallo",
+       "quantity": 60,
+       "unit": "g",
+       "direction": "remove"
+      },
+      {
+       "item_sku": "B1529",
+       "item_name_snapshot": "Sauce Apple BBQ",
+       "quantity": 45,
+       "unit": "ml",
+       "direction": "remove"
+      },
+      {
+       "item_sku": "B1464",
+       "item_name_snapshot": "Jalapeno Green",
+       "quantity": 6,
+       "unit": "g",
+       "direction": "remove"
+      },
+      {
+       "item_sku": "B1640",
+       "item_name_snapshot": "Taco Hard Yellow",
+       "quantity": 6,
+       "unit": "Pcs",
+       "direction": "remove"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name_en": "Luma-Quito Smoke Short Ribs-Set",
+   "name_ar": "",
+   "options": [
+    {
+     "name_en": "Peruvian Set",
+     "name_ar": "التشكيلة البروفيه",
+     "price_delta": 0,
+     "kind": "addon",
+     "pos_mods_string": "Peruvian Set",
+     "no_consumption_impact": false,
+     "variant_key": null,
+     "deltas": [
+      {
+       "item_sku": "B1490",
+       "item_name_snapshot": "Brussels Sprout",
+       "quantity": 6.0,
+       "unit": "g",
+       "direction": "add"
+      },
+      {
+       "item_sku": "B754",
+       "item_name_snapshot": "Baby Carrot Long",
+       "quantity": 1.0,
+       "unit": "Pc",
+       "direction": "add"
+      },
+      {
+       "item_sku": "B2010",
+       "item_name_snapshot": "Asparagus Cleaned",
+       "quantity": 1.0,
+       "unit": "Pc",
+       "direction": "add"
+      },
+      {
+       "item_sku": "B148",
+       "item_name_snapshot": "Cauliflower",
+       "quantity": 25.0,
+       "unit": "g",
+       "direction": "add"
+      },
+      {
+       "item_sku": "B137",
+       "item_name_snapshot": "Broccoli",
+       "quantity": 25.0,
+       "unit": "g",
+       "direction": "add"
+      },
+      {
+       "item_sku": "B108",
+       "item_name_snapshot": "Baby Corn",
+       "quantity": 1.0,
+       "unit": "Pc",
+       "direction": "add"
+      },
+      {
+       "item_sku": "B1472",
+       "item_name_snapshot": "Zucchini Green",
+       "quantity": 25.0,
+       "unit": "g",
+       "direction": "add"
+      },
+      {
+       "item_sku": "B1473",
+       "item_name_snapshot": "Zucchini Yellow",
+       "quantity": 25.0,
+       "unit": "g",
+       "direction": "add"
+      },
+      {
+       "item_sku": "B143",
+       "item_name_snapshot": "Capsicum Green",
+       "quantity": 15.0,
+       "unit": "g",
+       "direction": "add"
+      },
+      {
+       "item_sku": "B43",
+       "item_name_snapshot": "Capsicum Red",
+       "quantity": 15.0,
+       "unit": "g",
+       "direction": "add"
+      },
+      {
+       "item_sku": "B1467",
+       "item_name_snapshot": "Affila Cress",
+       "quantity": 1.0,
+       "unit": "Pc",
+       "direction": "add"
+      },
+      {
+       "item_sku": "B1529",
+       "item_name_snapshot": "Sauce Apple BBQ",
+       "quantity": 2.0,
+       "unit": "Tbs",
+       "direction": "add"
+      },
+      {
+       "item_sku": "B1820",
+       "item_name_snapshot": "Mango Salsa",
+       "quantity": 4.0,
+       "unit": "Tbs",
+       "direction": "add"
+      },
+      {
+       "item_sku": "B1577",
+       "item_name_snapshot": "Grill Chimichuri",
+       "quantity": 2.0,
+       "unit": "Tbs",
+       "direction": "add"
+      },
+      {
+       "item_sku": "B1463",
+       "item_name_snapshot": "Jalapeno Red",
+       "quantity": 2.5,
+       "unit": "g",
+       "direction": "add"
+      },
+      {
+       "item_sku": "B1464",
+       "item_name_snapshot": "Jalapeno Green",
+       "quantity": 2.5,
+       "unit": "g",
+       "direction": "add"
+      },
+      {
+       "item_sku": "B1477",
+       "item_name_snapshot": "Cassava Fresh",
+       "quantity": 250,
+       "unit": "g",
+       "direction": "remove"
+      },
+      {
+       "item_sku": "B1885",
+       "item_name_snapshot": "Sambal",
+       "quantity": 45,
+       "unit": "g",
+       "direction": "remove"
+      },
+      {
+       "item_sku": "B1821",
+       "item_name_snapshot": "Salsa Criolla",
+       "quantity": 45,
+       "unit": "g",
+       "direction": "remove"
+      },
+      {
+       "item_sku": "B1527",
+       "item_name_snapshot": "Sauce Orange BBQ",
+       "quantity": 45,
+       "unit": "ml",
+       "direction": "remove"
+      },
+      {
+       "item_sku": "B1464",
+       "item_name_snapshot": "Jalapeno Green",
+       "quantity": 6,
+       "unit": "g",
+       "direction": "remove"
+      }
+     ]
+    },
+    {
+     "name_en": "Mexican Set",
+     "name_ar": "التشكيلة المكسيكيه",
+     "price_delta": 0,
+     "kind": "addon",
+     "pos_mods_string": "Mexican Set",
+     "no_consumption_impact": false,
+     "variant_key": null,
+     "deltas": [
+      {
+       "item_sku": "B1639",
+       "item_name_snapshot": "Taco Hard Green",
+       "quantity": 1.0,
+       "unit": "EA",
+       "direction": "add"
+      },
+      {
+       "item_sku": "B1638",
+       "item_name_snapshot": "Taco Hard Red",
+       "quantity": 2.0,
+       "unit": "EA",
+       "direction": "add"
+      },
+      {
+       "item_sku": "B1640",
+       "item_name_snapshot": "Taco Hard Yellow",
+       "quantity": 2.0,
+       "unit": "EA",
+       "direction": "add"
+      },
+      {
+       "item_sku": "B1751",
+       "item_name_snapshot": "Guacamole",
+       "quantity": 4.0,
+       "unit": "Tbs",
+       "direction": "add"
+      },
+      {
+       "item_sku": "B1527",
+       "item_name_snapshot": "Sauce Orange BBQ",
+       "quantity": 2.0,
+       "unit": "Tbs",
+       "direction": "add"
+      },
+      {
+       "item_sku": "B177",
+       "item_name_snapshot": "Cream Sour",
+       "quantity": 2.0,
+       "unit": "Tbs",
+       "direction": "add"
+      },
+      {
+       "item_sku": "B1729",
+       "item_name_snapshot": "Pico De Gallo",
+       "quantity": 4.0,
+       "unit": "Tbs",
+       "direction": "add"
+      },
+      {
+       "item_sku": "B1464",
+       "item_name_snapshot": "Jalapeno Green",
+       "quantity": 2.5,
+       "unit": "g",
+       "direction": "add"
+      },
+      {
+       "item_sku": "B1463",
+       "item_name_snapshot": "Jalapeno Red",
+       "quantity": 2.5,
+       "unit": "g",
+       "direction": "add"
+      },
+      {
+       "item_sku": "B1477",
+       "item_name_snapshot": "Cassava Fresh",
+       "quantity": 250,
+       "unit": "g",
+       "direction": "remove"
+      },
+      {
+       "item_sku": "B1885",
+       "item_name_snapshot": "Sambal",
+       "quantity": 45,
+       "unit": "g",
+       "direction": "remove"
+      },
+      {
+       "item_sku": "B1821",
+       "item_name_snapshot": "Salsa Criolla",
+       "quantity": 45,
+       "unit": "g",
+       "direction": "remove"
+      },
+      {
+       "item_sku": "B1527",
+       "item_name_snapshot": "Sauce Orange BBQ",
+       "quantity": 45,
+       "unit": "ml",
+       "direction": "remove"
+      },
+      {
+       "item_sku": "B1464",
+       "item_name_snapshot": "Jalapeno Green",
+       "quantity": 6,
+       "unit": "g",
+       "direction": "remove"
+      }
+     ]
+    },
+    {
+     "name_en": "Cassava Set",
+     "name_ar": "تشكيلة الكاسافا",
+     "price_delta": 0,
+     "kind": "choice",
+     "pos_mods_string": "Cassava Set",
+     "no_consumption_impact": true,
+     "variant_key": null,
+     "deltas": []
+    }
+   ]
+  },
+  {
+   "name_en": "Luma-Churrasco",
+   "name_ar": "",
+   "options": [
+    {
+     "name_en": "Black Pepper Sauce",
+     "name_ar": "صلصة الفلفل الأسود",
+     "price_delta": 0,
+     "pos_mods_string": "Black Pepper Sauce",
+     "deltas": [
+      {
+       "item_sku": "B448",
+       "item_name_snapshot": "Black Pepper Sauce",
+       "quantity": 2.0,
+       "unit": "Tbs",
+       "direction": "add"
+      }
+     ],
+     "variant_key": null,
+     "kind": "addon",
+     "no_consumption_impact": false
+    },
+    {
+     "name_en": "Spicy Sauce",
+     "name_ar": "صلصة باستور حاره",
+     "price_delta": 0,
+     "pos_mods_string": "Spicy Sauce",
+     "deltas": [],
+     "variant_key": null,
+     "kind": "choice",
+     "no_consumption_impact": false
+    },
+    {
+     "name_en": "Creamy Pepper Sauce",
+     "name_ar": "صلصة الفلفل بالكريمة",
+     "price_delta": 0,
+     "pos_mods_string": "Creamy Pepper Sauce",
+     "deltas": [
+      {
+       "item_sku": "B307",
+       "item_name_snapshot": "Grill Tower Sauce",
+       "quantity": 1.0,
+       "unit": "Tbs",
+       "direction": "add"
+      },
+      {
+       "item_sku": "B1592",
+       "item_name_snapshot": "Churrosco Sauce",
+       "quantity": 1.0,
+       "unit": "Tbs",
+       "direction": "add"
+      }
+     ],
+     "variant_key": null,
+     "kind": "addon",
+     "no_consumption_impact": false
+    },
+    {
+     "name_en": "Potato",
+     "name_ar": "بطاطا",
+     "price_delta": 0,
+     "pos_mods_string": "Potato",
+     "deltas": [
+      {
+       "item_sku": "B2009",
+       "item_name_snapshot": "Potato Cubes",
+       "quantity": 60.0,
+       "unit": "g",
+       "direction": "add"
+      }
+     ],
+     "variant_key": null,
+     "kind": "addon",
+     "no_consumption_impact": false
+    },
+    {
+     "name_en": "Mix Veggie",
+     "name_ar": "خضار مشكلة",
+     "price_delta": 0,
+     "pos_mods_string": "Mix Veggie",
+     "deltas": [
+      {
+       "item_sku": "B1490",
+       "item_name_snapshot": "Brussels Sprout",
+       "quantity": 1.0,
+       "unit": "Pc",
+       "direction": "add"
+      },
+      {
+       "item_sku": "B754",
+       "item_name_snapshot": "Baby Carrot Long",
+       "quantity": 1.0,
+       "unit": "Pc",
+       "direction": "add"
+      },
+      {
+       "item_sku": "B2010",
+       "item_name_snapshot": "Asparagus Cleaned",
+       "quantity": 2.0,
+       "unit": "Pc",
+       "direction": "add"
+      },
+      {
+       "item_sku": "B148",
+       "item_name_snapshot": "Cauliflower",
+       "quantity": 50.0,
+       "unit": "g",
+       "direction": "add"
+      },
+      {
+       "item_sku": "B137",
+       "item_name_snapshot": "Broccoli",
+       "quantity": 50.0,
+       "unit": "g",
+       "direction": "add"
+      },
+      {
+       "item_sku": "B108",
+       "item_name_snapshot": "Baby Corn",
+       "quantity": 2.0,
+       "unit": "Pcs",
+       "direction": "add"
+      },
+      {
+       "item_sku": "B1472",
+       "item_name_snapshot": "Zucchini Green",
+       "quantity": 30.0,
+       "unit": "g",
+       "direction": "add"
+      },
+      {
+       "item_sku": "B1473",
+       "item_name_snapshot": "Zucchini Yellow",
+       "quantity": 30.0,
+       "unit": "g",
+       "direction": "add"
+      },
+      {
+       "item_sku": "B143",
+       "item_name_snapshot": "Capsicum Green",
+       "quantity": 30.0,
+       "unit": "g",
+       "direction": "add"
+      },
+      {
+       "item_sku": "B43",
+       "item_name_snapshot": "Capsicum Red",
+       "quantity": 30.0,
+       "unit": "g",
+       "direction": "add"
+      },
+      {
+       "item_sku": "B1467",
+       "item_name_snapshot": "Affila Cress",
+       "quantity": 1.0,
+       "unit": "Pc",
+       "direction": "add"
+      },
+      {
+       "item_sku": "B553",
+       "item_name_snapshot": "Olive Oil",
+       "quantity": 1.0,
+       "unit": "Ts",
+       "direction": "add"
+      },
+      {
+       "item_sku": "B4",
+       "item_name_snapshot": "Salt",
+       "quantity": 1.0,
+       "unit": "Pinch",
+       "direction": "add"
+      },
+      {
+       "item_sku": "B13",
+       "item_name_snapshot": "Pepper Black Powder",
+       "quantity": 1.0,
+       "unit": "Pinch",
+       "direction": "add"
+      }
+     ],
+     "variant_key": null,
+     "kind": "addon",
+     "no_consumption_impact": false
+    },
+    {
+     "name_en": "Cassava",
+     "name_ar": "كاسافا",
+     "price_delta": 0,
+     "pos_mods_string": "Cassava",
+     "deltas": [
+      {
+       "item_sku": "B1477",
+       "item_name_snapshot": "Cassava Fresh",
+       "quantity": 400.0,
+       "unit": "g",
+       "direction": "add"
+      }
+     ],
+     "variant_key": null,
+     "kind": "addon",
+     "no_consumption_impact": false
+    },
+    {
+     "name_en": "Potato Salad",
+     "name_ar": "سلطة البطاطا",
+     "price_delta": 0,
+     "pos_mods_string": "Potato Salad",
+     "deltas": [
+      {
+       "item_sku": "B1819",
+       "item_name_snapshot": "Potato Salad",
+       "quantity": 100,
+       "unit": "g",
+       "direction": "add"
+      }
+     ],
+     "variant_key": null,
+     "kind": "addon",
+     "no_consumption_impact": false
+    },
+    {
+     "name_en": "Soft Tortilla",
+     "name_ar": "سوفت تورتيلا",
+     "price_delta": 0,
+     "pos_mods_string": "Soft Tortilla",
+     "deltas": [
+      {
+       "item_sku": "B1642",
+       "item_name_snapshot": "Taco Soft Green",
+       "quantity": 2.0,
+       "unit": "EA",
+       "direction": "add"
+      },
+      {
+       "item_sku": "B1643",
+       "item_name_snapshot": "Taco Soft Yellow",
+       "quantity": 2.0,
+       "unit": "EA",
+       "direction": "add"
+      },
+      {
+       "item_sku": "B1641",
+       "item_name_snapshot": "Taco Soft Red",
+       "quantity": 2.0,
+       "unit": "EA",
+       "direction": "add"
+      }
+     ],
+     "variant_key": null,
+     "kind": "addon",
+     "no_consumption_impact": false
+    },
+    {
+     "name_en": "Grilled Corn",
+     "name_ar": "ذرة مشوية",
+     "price_delta": 0,
+     "pos_mods_string": "Grilled Corn",
+     "deltas": [
+      {
+       "item_sku": "B1465",
+       "item_name_snapshot": "Corn Yellow Fresh",
+       "quantity": 250.0,
+       "unit": "g",
+       "direction": "add"
+      },
+      {
+       "item_sku": "B1786",
+       "item_name_snapshot": "Mexican Sour Cream",
+       "quantity": 4.0,
+       "unit": "Tbs",
+       "direction": "add"
+      },
+      {
+       "item_sku": "B2018",
+       "item_name_snapshot": "Parsley Chopped",
+       "quantity": 1.0,
+       "unit": "Tbs",
+       "direction": "add"
+      },
+      {
+       "item_sku": "B1537",
+       "item_name_snapshot": "Classic Seasoning w/lime",
+       "quantity": 1.0,
+       "unit": "Ts",
+       "direction": "add"
+      }
+     ],
+     "variant_key": null,
+     "kind": "addon",
+     "no_consumption_impact": false
+    },
+    {
+     "name_en": "Medium",
+     "name_ar": "",
+     "price_delta": 0,
+     "pos_mods_string": "_____Medium",
+     "deltas": [],
+     "variant_key": null,
+     "kind": "instruction",
+     "no_consumption_impact": true
+    },
+    {
+     "name_en": "Medium Well",
+     "name_ar": "",
+     "price_delta": 0,
+     "pos_mods_string": "_____Medium Well",
+     "deltas": [],
+     "variant_key": null,
+     "kind": "instruction",
+     "no_consumption_impact": true
+    },
+    {
+     "name_en": "Welldone",
+     "name_ar": "",
+     "price_delta": 0,
+     "pos_mods_string": "_____Welldone",
+     "deltas": [],
+     "variant_key": null,
+     "kind": "instruction",
+     "no_consumption_impact": true
+    }
+   ]
+  }
+ ],
+ "attach": [
+  {
+   "dish": "Smoke Blade",
+   "groups": [
+    {
+     "group": "Luma-Smoke Blade-Set",
+     "default_role": "forced"
+    },
+    {
+     "group": "Luma-Sauce",
+     "default_role": "optional"
+    }
+   ]
+  },
+  {
+   "dish": "Quito Smoke Short Ribs",
+   "groups": [
+    {
+     "group": "Luma-Quito Smoke Short Ribs-Set",
+     "default_role": "forced"
+    },
+    {
+     "group": "Luma-Sauce",
+     "default_role": "optional"
+    }
+   ]
+  },
+  {
+   "dish": "Soft Taco Beef",
+   "groups": [
+    {
+     "group": "Luma-Sauce",
+     "default_role": "optional"
+    }
+   ]
+  }
+ ]
+}
