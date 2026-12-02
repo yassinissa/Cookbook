@@ -1,0 +1,2701 @@
+{
+ "branch": "luma",
+ "categories": [
+  {
+   "name": "The Element Of Water",
+   "name_ar": "المشروبات"
+  }
+ ],
+ "sections": [],
+ "conversions": [
+  {
+   "item_sku": "B1095",
+   "lines": [
+    {
+     "label": "1 Pinch",
+     "quantity": 0.2,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "item_sku": "B117",
+   "lines": [
+    {
+     "label": "1 Ts",
+     "quantity": 5.0,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "item_sku": "B13",
+   "lines": [
+    {
+     "label": "1 Pinch",
+     "quantity": 0.15,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "item_sku": "B1434",
+   "lines": [
+    {
+     "label": "1 Ts",
+     "quantity": 1.52,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "item_sku": "B1455",
+   "lines": [
+    {
+     "label": "1 Pcs",
+     "quantity": 0.15,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "item_sku": "B1456",
+   "lines": [
+    {
+     "label": "1 Pcs",
+     "quantity": 5.0,
+     "unit": "g"
+    },
+    {
+     "label": "1 Pc",
+     "quantity": 5.0,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "item_sku": "B1471",
+   "lines": [
+    {
+     "label": "1 Pc",
+     "quantity": 0.2,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "item_sku": "B151",
+   "lines": [
+    {
+     "label": "1 Pc",
+     "quantity": 12.0,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "item_sku": "B1537",
+   "lines": [
+    {
+     "label": "1 Ts",
+     "quantity": 2.0,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "item_sku": "B1985",
+   "lines": [
+    {
+     "label": "1 Tbs",
+     "quantity": 15.0,
+     "unit": "g"
+    },
+    {
+     "label": "1 Ts",
+     "quantity": 5.0,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "item_sku": "B2184",
+   "lines": [
+    {
+     "label": "1 Pcs",
+     "quantity": 14.0,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "item_sku": "B2198",
+   "lines": [
+    {
+     "label": "1 Cup",
+     "quantity": 248.0,
+     "unit": "g"
+    },
+    {
+     "label": "1 Pcs",
+     "quantity": 15.0,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "item_sku": "B2199",
+   "lines": [
+    {
+     "label": "1 Cup",
+     "quantity": 216.0,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "item_sku": "B343",
+   "lines": [
+    {
+     "label": "1 Pc",
+     "quantity": 185.0,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "item_sku": "B383",
+   "lines": [
+    {
+     "label": "1 Pcs",
+     "quantity": 5.0,
+     "unit": "g"
+    },
+    {
+     "label": "1 Pc",
+     "quantity": 5.0,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "item_sku": "B396",
+   "lines": [
+    {
+     "label": "1 Pcs",
+     "quantity": 8.0,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "item_sku": "B4",
+   "lines": [
+    {
+     "label": "1 Ts",
+     "quantity": 5.68,
+     "unit": "g"
+    },
+    {
+     "label": "1 Pinch",
+     "quantity": 0.36,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "item_sku": "B429",
+   "lines": [
+    {
+     "label": "1 Ltr",
+     "quantity": 840.0,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "item_sku": "B466",
+   "lines": [
+    {
+     "label": "1 Pinch",
+     "quantity": 0.16,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "item_sku": "B594",
+   "lines": [
+    {
+     "label": "1 Pcs",
+     "quantity": 45.0,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "item_sku": "B674",
+   "lines": [
+    {
+     "label": "1 Pcs",
+     "quantity": 0.18,
+     "unit": "g"
+    },
+    {
+     "label": "1 Pc",
+     "quantity": 0.18,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "item_sku": "B695",
+   "lines": [
+    {
+     "label": "1 Pcs",
+     "quantity": 2.0,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "item_sku": "B77",
+   "lines": [
+    {
+     "label": "1 Ts",
+     "quantity": 5.04,
+     "unit": "ml"
+    }
+   ]
+  },
+  {
+   "item_sku": "B78",
+   "lines": [
+    {
+     "label": "1 Ts",
+     "quantity": 3.2,
+     "unit": "g"
+    }
+   ]
+  }
+ ],
+ "dishes": [
+  {
+   "key": "Elena",
+   "name_en": "Elena",
+   "name_ar": "إيلينا",
+   "pos_item_name": "Elena/إيلينا",
+   "selling_price": 2.25,
+   "category": "The Element Of Water",
+   "section": null,
+   "prep_time_minutes": null,
+   "expected_waste_pct": 0,
+   "include_labor_cost": false,
+   "taste_profile": "",
+   "notes": "From the Luma bar sheet BAR123 (2026-12-02); sheet cost 0.115 KWD.",
+   "ingredients": [
+    {
+     "order": 1,
+     "item_sku": "B1950",
+     "item_name_snapshot": "Dark Cane",
+     "prep_note": "",
+     "quantity": 60.0,
+     "unit": "ml"
+    },
+    {
+     "order": 2,
+     "item_sku": "B1953",
+     "item_name_snapshot": "Roasted Corn Syrup",
+     "prep_note": "",
+     "quantity": 60.0,
+     "unit": "ml"
+    },
+    {
+     "order": 3,
+     "item_sku": "B258",
+     "item_name_snapshot": "Ice Cream Vanilla Fz",
+     "prep_note": "",
+     "quantity": 30.0,
+     "unit": "ml"
+    },
+    {
+     "order": 4,
+     "item_sku": "B2198",
+     "item_name_snapshot": "Cube Ice",
+     "prep_note": "",
+     "quantity": 1.0,
+     "unit": "Pc"
+    }
+   ],
+   "steps": []
+  },
+  {
+   "key": "Daiquiri",
+   "name_en": "Daiquiri",
+   "name_ar": "دايكيري",
+   "pos_item_name": "Daiquiri/دايكيري",
+   "selling_price": 2.25,
+   "category": "The Element Of Water",
+   "section": null,
+   "prep_time_minutes": null,
+   "expected_waste_pct": 0,
+   "include_labor_cost": false,
+   "taste_profile": "",
+   "notes": "From the Luma bar sheet BAR123 (2026-12-02); sheet cost 0.147 KWD.",
+   "ingredients": [
+    {
+     "order": 1,
+     "item_sku": "B1950",
+     "item_name_snapshot": "Dark Cane",
+     "prep_note": "",
+     "quantity": 60.0,
+     "unit": "ml"
+    },
+    {
+     "order": 2,
+     "item_sku": "B827",
+     "item_name_snapshot": "Lemon Juice",
+     "prep_note": "",
+     "quantity": 20.0,
+     "unit": "ml"
+    },
+    {
+     "order": 3,
+     "item_sku": "B429",
+     "item_name_snapshot": "Sugar Bag",
+     "prep_note": "",
+     "quantity": 30.0,
+     "unit": "ml"
+    }
+   ],
+   "steps": []
+  },
+  {
+   "key": "Sangria",
+   "name_en": "Sangria",
+   "name_ar": "سانجريا",
+   "pos_item_name": "",
+   "selling_price": 2.5,
+   "category": "The Element Of Water",
+   "section": null,
+   "prep_time_minutes": null,
+   "expected_waste_pct": 0,
+   "include_labor_cost": false,
+   "taste_profile": "",
+   "notes": "From the Luma bar sheet BAR123 (2026-12-02); sheet cost 0.117 KWD.",
+   "ingredients": [
+    {
+     "order": 1,
+     "item_sku": "B603",
+     "item_name_snapshot": "Berries Mix Whole Fz",
+     "prep_note": "",
+     "quantity": 50.0,
+     "unit": "g"
+    },
+    {
+     "order": 2,
+     "item_sku": "B1970",
+     "item_name_snapshot": "Hibiscus Syrup",
+     "prep_note": "",
+     "quantity": 200.0,
+     "unit": "ml"
+    },
+    {
+     "order": 3,
+     "item_sku": "B2227",
+     "item_name_snapshot": "Carbonated Water",
+     "prep_note": "",
+     "quantity": 150.0,
+     "unit": "ml"
+    },
+    {
+     "order": 4,
+     "item_sku": "B343",
+     "item_name_snapshot": "Orange",
+     "prep_note": "(1 Sliced)",
+     "quantity": 15.0,
+     "unit": "g"
+    },
+    {
+     "order": 5,
+     "item_sku": "B674",
+     "item_name_snapshot": "Mint Leaves",
+     "prep_note": "",
+     "quantity": 3.0,
+     "unit": "g"
+    }
+   ],
+   "steps": []
+  },
+  {
+   "key": "Classic Mojito",
+   "name_en": "Classic Mojito",
+   "name_ar": "موهيتو كلاسيك",
+   "pos_item_name": "Classic Mojito/موهيتو كلاسيك",
+   "selling_price": 2.95,
+   "category": "The Element Of Water",
+   "section": null,
+   "prep_time_minutes": null,
+   "expected_waste_pct": 0,
+   "include_labor_cost": false,
+   "taste_profile": "",
+   "notes": "From the Luma bar sheet BAR123 (2026-12-02); sheet cost 0.406 KWD.",
+   "ingredients": [
+    {
+     "order": 1,
+     "item_sku": "B2184",
+     "item_name_snapshot": "Lemon Green Small Wedge",
+     "prep_note": "",
+     "quantity": 3.0,
+     "unit": "Pcs"
+    },
+    {
+     "order": 2,
+     "item_sku": "B1954",
+     "item_name_snapshot": "Fresh Lime Juice",
+     "prep_note": "",
+     "quantity": 40.0,
+     "unit": "ml"
+    },
+    {
+     "order": 3,
+     "item_sku": "B303",
+     "item_name_snapshot": "Syrup Mojito Wild Mint",
+     "prep_note": "",
+     "quantity": 40.0,
+     "unit": "ml"
+    },
+    {
+     "order": 4,
+     "item_sku": "B674",
+     "item_name_snapshot": "Mint Leaves",
+     "prep_note": "",
+     "quantity": 8.0,
+     "unit": "Pcs"
+    },
+    {
+     "order": 5,
+     "item_sku": "B4",
+     "item_name_snapshot": "Salt",
+     "prep_note": "(Garnish)",
+     "quantity": 0.125,
+     "unit": "Ts"
+    },
+    {
+     "order": 6,
+     "item_sku": "B503",
+     "item_name_snapshot": "Lemon Green Small",
+     "prep_note": "Wheel (Garnish)",
+     "quantity": 10.0,
+     "unit": "g"
+    },
+    {
+     "order": 7,
+     "item_sku": "B2198",
+     "item_name_snapshot": "Cube Ice",
+     "prep_note": "",
+     "quantity": 0.5,
+     "unit": "Cup"
+    }
+   ],
+   "steps": []
+  },
+  {
+   "key": "Mix Berries Mojito",
+   "name_en": "Mix Berries Mojito",
+   "name_ar": "مكس بيري موهيتو",
+   "pos_item_name": "Mix Berries Mojito/مكس بيري موهيتو",
+   "selling_price": 3.25,
+   "category": "The Element Of Water",
+   "section": null,
+   "prep_time_minutes": null,
+   "expected_waste_pct": 0,
+   "include_labor_cost": false,
+   "taste_profile": "",
+   "notes": "From the Luma bar sheet BAR123 (2026-12-02); sheet cost 0.977 KWD.",
+   "ingredients": [
+    {
+     "order": 1,
+     "item_sku": "B396",
+     "item_name_snapshot": "Blackberry Fresh",
+     "prep_note": "",
+     "quantity": 3.0,
+     "unit": "Pcs"
+    },
+    {
+     "order": 2,
+     "item_sku": "B383",
+     "item_name_snapshot": "Rasberry Fresh",
+     "prep_note": "",
+     "quantity": 3.0,
+     "unit": "Pcs"
+    },
+    {
+     "order": 3,
+     "item_sku": "B695",
+     "item_name_snapshot": "Blueberry",
+     "prep_note": "",
+     "quantity": 4.0,
+     "unit": "Pcs"
+    },
+    {
+     "order": 4,
+     "item_sku": "B648",
+     "item_name_snapshot": "Blackberry Sauce",
+     "prep_note": "",
+     "quantity": 40.0,
+     "unit": "ml"
+    },
+    {
+     "order": 5,
+     "item_sku": "B303",
+     "item_name_snapshot": "Syrup Mojito Wild Mint",
+     "prep_note": "",
+     "quantity": 40.0,
+     "unit": "ml"
+    },
+    {
+     "order": 6,
+     "item_sku": "B1954",
+     "item_name_snapshot": "Fresh Lime Juice",
+     "prep_note": "",
+     "quantity": 40.0,
+     "unit": "ml"
+    },
+    {
+     "order": 7,
+     "item_sku": "B674",
+     "item_name_snapshot": "Mint Leaves",
+     "prep_note": "",
+     "quantity": 8.0,
+     "unit": "Pcs"
+    },
+    {
+     "order": 8,
+     "item_sku": "B2227",
+     "item_name_snapshot": "Carbonated Water",
+     "prep_note": "",
+     "quantity": 300.0,
+     "unit": "ml"
+    },
+    {
+     "order": 9,
+     "item_sku": "B2198",
+     "item_name_snapshot": "Cube Ice",
+     "prep_note": "",
+     "quantity": 0.5,
+     "unit": "Cup"
+    }
+   ],
+   "steps": []
+  },
+  {
+   "key": "Blue Lagoon Mojito",
+   "name_en": "Blue Lagoon Mojito",
+   "name_ar": "بلو لاجون موهيتو",
+   "pos_item_name": "Blue Lagoon Mojito/بلو لاجون موهيتو",
+   "selling_price": 2.95,
+   "category": "The Element Of Water",
+   "section": null,
+   "prep_time_minutes": null,
+   "expected_waste_pct": 0,
+   "include_labor_cost": false,
+   "taste_profile": "",
+   "notes": "From the Luma bar sheet BAR123 (2026-12-02); sheet cost 0.637 KWD.",
+   "ingredients": [
+    {
+     "order": 1,
+     "item_sku": "B2184",
+     "item_name_snapshot": "Lemon Green Small Wedge",
+     "prep_note": "",
+     "quantity": 3.0,
+     "unit": "Pcs"
+    },
+    {
+     "order": 2,
+     "item_sku": "B1954",
+     "item_name_snapshot": "Fresh Lime Juice",
+     "prep_note": "",
+     "quantity": 40.0,
+     "unit": "ml"
+    },
+    {
+     "order": 3,
+     "item_sku": "B303",
+     "item_name_snapshot": "Syrup Mojito Wild Mint",
+     "prep_note": "",
+     "quantity": 40.0,
+     "unit": "ml"
+    },
+    {
+     "order": 4,
+     "item_sku": "B49",
+     "item_name_snapshot": "Syrup Blue Lagoon",
+     "prep_note": "",
+     "quantity": 40.0,
+     "unit": "ml"
+    },
+    {
+     "order": 5,
+     "item_sku": "B2227",
+     "item_name_snapshot": "Carbonated Water",
+     "prep_note": "",
+     "quantity": 300.0,
+     "unit": "ml"
+    },
+    {
+     "order": 6,
+     "item_sku": "B674",
+     "item_name_snapshot": "Mint Leaves",
+     "prep_note": "",
+     "quantity": 8.0,
+     "unit": "Pcs"
+    },
+    {
+     "order": 7,
+     "item_sku": "B2198",
+     "item_name_snapshot": "Cube Ice",
+     "prep_note": "",
+     "quantity": 0.5,
+     "unit": "Cup"
+    }
+   ],
+   "steps": []
+  },
+  {
+   "key": "Chili Chocolate Mojito",
+   "name_en": "Chili Chocolate Mojito",
+   "name_ar": "موهيتو شوكولاتة بالفلفل",
+   "pos_item_name": "Chili Chocolate Mojito/موهيتو شوكولاتة بالفلفل",
+   "selling_price": 2.9,
+   "category": "The Element Of Water",
+   "section": null,
+   "prep_time_minutes": null,
+   "expected_waste_pct": 0,
+   "include_labor_cost": false,
+   "taste_profile": "",
+   "notes": "From the Luma bar sheet BAR123 (2026-12-02); sheet cost 0.358 KWD.",
+   "ingredients": [
+    {
+     "order": 1,
+     "item_sku": "B481",
+     "item_name_snapshot": "Chilli Red Thai",
+     "prep_note": "",
+     "quantity": 2.0,
+     "unit": "g"
+    },
+    {
+     "order": 2,
+     "item_sku": "B1954",
+     "item_name_snapshot": "Fresh Lime Juice",
+     "prep_note": "",
+     "quantity": 20.0,
+     "unit": "ml"
+    },
+    {
+     "order": 3,
+     "item_sku": "B303",
+     "item_name_snapshot": "Syrup Mojito Wild Mint",
+     "prep_note": "",
+     "quantity": 20.0,
+     "unit": "ml"
+    },
+    {
+     "order": 4,
+     "item_sku": "B1461",
+     "item_name_snapshot": "Syrup Chocolate",
+     "prep_note": "",
+     "quantity": 30.0,
+     "unit": "ml"
+    },
+    {
+     "order": 5,
+     "item_sku": "B2184",
+     "item_name_snapshot": "Lemon Green Small Wedge",
+     "prep_note": "",
+     "quantity": 2.0,
+     "unit": "Pcs"
+    },
+    {
+     "order": 6,
+     "item_sku": "B2227",
+     "item_name_snapshot": "Carbonated Water",
+     "prep_note": "",
+     "quantity": 120.0,
+     "unit": "ml"
+    },
+    {
+     "order": 7,
+     "item_sku": "B2198",
+     "item_name_snapshot": "Cube Ice",
+     "prep_note": "",
+     "quantity": 6.0,
+     "unit": "Pcs"
+    }
+   ],
+   "steps": []
+  },
+  {
+   "key": "Passion Fruit Mojito",
+   "name_en": "Passion Fruit Mojito",
+   "name_ar": "موهيتو باشن فروت",
+   "pos_item_name": "Passion Fruit Mojito/موهيتو باشن فروت",
+   "selling_price": 2.9,
+   "category": "The Element Of Water",
+   "section": null,
+   "prep_time_minutes": null,
+   "expected_waste_pct": 0,
+   "include_labor_cost": false,
+   "taste_profile": "",
+   "notes": "From the Luma bar sheet BAR123 (2026-12-02); sheet cost 0.31 KWD.",
+   "ingredients": [
+    {
+     "order": 1,
+     "item_sku": "B2184",
+     "item_name_snapshot": "Lemon Green Small Wedge",
+     "prep_note": "",
+     "quantity": 2.0,
+     "unit": "Pcs"
+    },
+    {
+     "order": 2,
+     "item_sku": "B1954",
+     "item_name_snapshot": "Fresh Lime Juice",
+     "prep_note": "",
+     "quantity": 20.0,
+     "unit": "ml"
+    },
+    {
+     "order": 3,
+     "item_sku": "B303",
+     "item_name_snapshot": "Syrup Mojito Wild Mint",
+     "prep_note": "",
+     "quantity": 20.0,
+     "unit": "ml"
+    },
+    {
+     "order": 4,
+     "item_sku": "B2174",
+     "item_name_snapshot": "Syrup Passion Fruit",
+     "prep_note": "",
+     "quantity": 20.0,
+     "unit": "ml"
+    },
+    {
+     "order": 5,
+     "item_sku": "B2227",
+     "item_name_snapshot": "Carbonated Water",
+     "prep_note": "",
+     "quantity": 150.0,
+     "unit": "ml"
+    },
+    {
+     "order": 6,
+     "item_sku": "B1985",
+     "item_name_snapshot": "Passion Fruit Pulp",
+     "prep_note": "",
+     "quantity": 2.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 7,
+     "item_sku": "B674",
+     "item_name_snapshot": "Mint Leaves",
+     "prep_note": "Sprig",
+     "quantity": 1.0,
+     "unit": "g"
+    }
+   ],
+   "steps": []
+  },
+  {
+   "key": "Peach Mojito",
+   "name_en": "Peach Mojito",
+   "name_ar": "موهيتو الخوخ",
+   "pos_item_name": "Peach Mojito/موهيتو الخوخ",
+   "selling_price": 2.9,
+   "category": "The Element Of Water",
+   "section": null,
+   "prep_time_minutes": 15,
+   "expected_waste_pct": 10.0,
+   "include_labor_cost": false,
+   "taste_profile": "",
+   "notes": "From the Luma bar sheet BAR123 (2026-12-02); sheet cost 0.4 KWD.",
+   "ingredients": [
+    {
+     "order": 1,
+     "item_sku": "B2184",
+     "item_name_snapshot": "Lemon Green Small Wedge",
+     "prep_note": "",
+     "quantity": 2.0,
+     "unit": "Pcs"
+    },
+    {
+     "order": 2,
+     "item_sku": "B1954",
+     "item_name_snapshot": "Fresh Lime Juice",
+     "prep_note": "",
+     "quantity": 20.0,
+     "unit": "ml"
+    },
+    {
+     "order": 3,
+     "item_sku": "B303",
+     "item_name_snapshot": "Syrup Mojito Wild Mint",
+     "prep_note": "",
+     "quantity": 20.0,
+     "unit": "ml"
+    },
+    {
+     "order": 4,
+     "item_sku": "B674",
+     "item_name_snapshot": "Mint Leaves",
+     "prep_note": "",
+     "quantity": 5.0,
+     "unit": "Pcs"
+    },
+    {
+     "order": 5,
+     "item_sku": "B1443",
+     "item_name_snapshot": "Syrup Peach",
+     "prep_note": "",
+     "quantity": 30.0,
+     "unit": "ml"
+    },
+    {
+     "order": 6,
+     "item_sku": "B2227",
+     "item_name_snapshot": "Carbonated Water",
+     "prep_note": "",
+     "quantity": 150.0,
+     "unit": "ml"
+    },
+    {
+     "order": 7,
+     "item_sku": "B2199",
+     "item_name_snapshot": "Crushed Ice",
+     "prep_note": "",
+     "quantity": 0.5,
+     "unit": "Cup"
+    },
+    {
+     "order": 8,
+     "item_sku": "B674",
+     "item_name_snapshot": "Mint Leaves",
+     "prep_note": "Sprig",
+     "quantity": 1.0,
+     "unit": "g"
+    }
+   ],
+   "steps": []
+  },
+  {
+   "key": "Berries Ice Tea",
+   "name_en": "Berries Ice Tea",
+   "name_ar": "بيريز ايس تي",
+   "pos_item_name": "Berries Ice Tea/بيريز ايس تي",
+   "selling_price": 2.75,
+   "category": "The Element Of Water",
+   "section": null,
+   "prep_time_minutes": null,
+   "expected_waste_pct": 0,
+   "include_labor_cost": false,
+   "taste_profile": "",
+   "notes": "From the Luma bar sheet BAR123 (2026-12-02); sheet cost 0.47 KWD.",
+   "ingredients": [
+    {
+     "order": 1,
+     "item_sku": "B1987",
+     "item_name_snapshot": "English Tea Brewed",
+     "prep_note": "",
+     "quantity": 250.0,
+     "unit": "ml"
+    },
+    {
+     "order": 2,
+     "item_sku": "B179",
+     "item_name_snapshot": "Juice Cranberry",
+     "prep_note": "",
+     "quantity": 30.0,
+     "unit": "ml"
+    },
+    {
+     "order": 3,
+     "item_sku": "B434",
+     "item_name_snapshot": "Syrup Black Berry",
+     "prep_note": "",
+     "quantity": 40.0,
+     "unit": "ml"
+    },
+    {
+     "order": 4,
+     "item_sku": "B827",
+     "item_name_snapshot": "Lemon Juice",
+     "prep_note": "",
+     "quantity": 10.0,
+     "unit": "ml"
+    },
+    {
+     "order": 5,
+     "item_sku": "B1414",
+     "item_name_snapshot": "Syrup Strawberry",
+     "prep_note": "",
+     "quantity": 10.0,
+     "unit": "ml"
+    },
+    {
+     "order": 6,
+     "item_sku": "B603",
+     "item_name_snapshot": "Berries Mix Whole Fz",
+     "prep_note": "",
+     "quantity": 50.0,
+     "unit": "g"
+    },
+    {
+     "order": 7,
+     "item_sku": "B2198",
+     "item_name_snapshot": "Cube Ice",
+     "prep_note": "",
+     "quantity": 6.0,
+     "unit": "Pcs"
+    }
+   ],
+   "steps": []
+  },
+  {
+   "key": "Passion Ice Tea",
+   "name_en": "Passion Ice Tea",
+   "name_ar": "ايس تي باشن فروت",
+   "pos_item_name": "Passion Ice Tea/ايس تي باشن فروت",
+   "selling_price": 2.75,
+   "category": "The Element Of Water",
+   "section": null,
+   "prep_time_minutes": null,
+   "expected_waste_pct": 0,
+   "include_labor_cost": false,
+   "taste_profile": "",
+   "notes": "From the Luma bar sheet BAR123 (2026-12-02); sheet cost 0.429 KWD.",
+   "ingredients": [
+    {
+     "order": 1,
+     "item_sku": "B1987",
+     "item_name_snapshot": "English Tea Brewed",
+     "prep_note": "",
+     "quantity": 200.0,
+     "unit": "ml"
+    },
+    {
+     "order": 2,
+     "item_sku": "B48",
+     "item_name_snapshot": "Syrup Sugar Cane",
+     "prep_note": "",
+     "quantity": 20.0,
+     "unit": "ml"
+    },
+    {
+     "order": 3,
+     "item_sku": "B2174",
+     "item_name_snapshot": "Syrup Passion Fruit",
+     "prep_note": "",
+     "quantity": 20.0,
+     "unit": "ml"
+    },
+    {
+     "order": 4,
+     "item_sku": "B827",
+     "item_name_snapshot": "Lemon Juice",
+     "prep_note": "",
+     "quantity": 20.0,
+     "unit": "ml"
+    },
+    {
+     "order": 5,
+     "item_sku": "B1985",
+     "item_name_snapshot": "Passion Fruit Pulp",
+     "prep_note": "",
+     "quantity": 0.5,
+     "unit": "Ts"
+    },
+    {
+     "order": 6,
+     "item_sku": "B594",
+     "item_name_snapshot": "Passion Fruit",
+     "prep_note": "(Garnish)",
+     "quantity": 0.5,
+     "unit": "Pcs"
+    },
+    {
+     "order": 7,
+     "item_sku": "B1985",
+     "item_name_snapshot": "Passion Fruit Pulp",
+     "prep_note": "(Garnish)",
+     "quantity": 0.5,
+     "unit": "Ts"
+    },
+    {
+     "order": 8,
+     "item_sku": "B2198",
+     "item_name_snapshot": "Cube Ice",
+     "prep_note": "",
+     "quantity": 6.0,
+     "unit": "Pcs"
+    }
+   ],
+   "steps": []
+  },
+  {
+   "key": "Lemon Ice Tea",
+   "name_en": "Lemon Ice Tea",
+   "name_ar": "ليمون ايس تي",
+   "pos_item_name": "Lemon Ice Tea/ليمون ايس تي",
+   "selling_price": 2.5,
+   "category": "The Element Of Water",
+   "section": null,
+   "prep_time_minutes": null,
+   "expected_waste_pct": 0,
+   "include_labor_cost": false,
+   "taste_profile": "",
+   "notes": "From the Luma bar sheet BAR123 (2026-12-02); sheet cost 0.162 KWD.",
+   "ingredients": [
+    {
+     "order": 1,
+     "item_sku": "B1987",
+     "item_name_snapshot": "English Tea Brewed",
+     "prep_note": "",
+     "quantity": 150.0,
+     "unit": "ml"
+    },
+    {
+     "order": 2,
+     "item_sku": "B827",
+     "item_name_snapshot": "Lemon Juice",
+     "prep_note": "",
+     "quantity": 10.0,
+     "unit": "ml"
+    },
+    {
+     "order": 3,
+     "item_sku": "B48",
+     "item_name_snapshot": "Syrup Sugar Cane",
+     "prep_note": "",
+     "quantity": 20.0,
+     "unit": "ml"
+    }
+   ],
+   "steps": []
+  },
+  {
+   "key": "Amazing Ice Tea",
+   "name_en": "Amazing Ice Tea",
+   "name_ar": "شاي مثلج مذهل",
+   "pos_item_name": "Amazing Ice Tea/شاي مثلج مذهل",
+   "selling_price": 2.9,
+   "category": "The Element Of Water",
+   "section": null,
+   "prep_time_minutes": null,
+   "expected_waste_pct": 0,
+   "include_labor_cost": false,
+   "taste_profile": "",
+   "notes": "From the Luma bar sheet BAR123 (2026-12-02); sheet cost 0.952 KWD.",
+   "ingredients": [
+    {
+     "order": 1,
+     "item_sku": "B1987",
+     "item_name_snapshot": "English Tea Brewed",
+     "prep_note": "",
+     "quantity": 200.0,
+     "unit": "ml"
+    },
+    {
+     "order": 2,
+     "item_sku": "B827",
+     "item_name_snapshot": "Lemon Juice",
+     "prep_note": "",
+     "quantity": 60.0,
+     "unit": "ml"
+    },
+    {
+     "order": 3,
+     "item_sku": "B905",
+     "item_name_snapshot": "Syrup Vanilla",
+     "prep_note": "",
+     "quantity": 50.0,
+     "unit": "ml"
+    },
+    {
+     "order": 4,
+     "item_sku": "B1799",
+     "item_name_snapshot": "Cola Six",
+     "prep_note": "",
+     "quantity": 30.0,
+     "unit": "ml"
+    }
+   ],
+   "steps": []
+  },
+  {
+   "key": "Bloody Mary",
+   "name_en": "Bloody Mary",
+   "name_ar": "بلودي ماري",
+   "pos_item_name": "Bloody Mary/بلودي ماري",
+   "selling_price": 2.75,
+   "category": "The Element Of Water",
+   "section": null,
+   "prep_time_minutes": null,
+   "expected_waste_pct": 0,
+   "include_labor_cost": false,
+   "taste_profile": "",
+   "notes": "From the Luma bar sheet BAR123 (2026-12-02); sheet cost 0.318 KWD.",
+   "ingredients": [
+    {
+     "order": 1,
+     "item_sku": "B1422",
+     "item_name_snapshot": "Juice Tomato",
+     "prep_note": "",
+     "quantity": 90.0,
+     "unit": "ml"
+    },
+    {
+     "order": 2,
+     "item_sku": "B1951",
+     "item_name_snapshot": "Juniper Botanical",
+     "prep_note": "",
+     "quantity": 50.0,
+     "unit": "ml"
+    },
+    {
+     "order": 3,
+     "item_sku": "B827",
+     "item_name_snapshot": "Lemon Juice",
+     "prep_note": "",
+     "quantity": 25.0,
+     "unit": "ml"
+    },
+    {
+     "order": 4,
+     "item_sku": "B77",
+     "item_name_snapshot": "Pepper Sauce Tabasco",
+     "prep_note": "(5 Drops)",
+     "quantity": 0.125,
+     "unit": "Ts"
+    },
+    {
+     "order": 5,
+     "item_sku": "B928",
+     "item_name_snapshot": "Worcestershire Sauce",
+     "prep_note": "",
+     "quantity": 3.0,
+     "unit": "ml"
+    },
+    {
+     "order": 6,
+     "item_sku": "B4",
+     "item_name_snapshot": "Salt",
+     "prep_note": "",
+     "quantity": 1.0,
+     "unit": "Pinch"
+    },
+    {
+     "order": 7,
+     "item_sku": "B13",
+     "item_name_snapshot": "Pepper Black Powder",
+     "prep_note": "",
+     "quantity": 1.0,
+     "unit": "Pinch"
+    },
+    {
+     "order": 8,
+     "item_sku": "B271",
+     "item_name_snapshot": "Lemon Yellow",
+     "prep_note": "(3 Sliced)",
+     "quantity": 20.0,
+     "unit": "g"
+    },
+    {
+     "order": 9,
+     "item_sku": "B151",
+     "item_name_snapshot": "Tomato Cherry",
+     "prep_note": "",
+     "quantity": 1.0,
+     "unit": "Pc"
+    },
+    {
+     "order": 10,
+     "item_sku": "B401",
+     "item_name_snapshot": "Celery Leaves",
+     "prep_note": "(1 Stalk)",
+     "quantity": 15.0,
+     "unit": "g"
+    }
+   ],
+   "steps": []
+  },
+  {
+   "key": "Oceana",
+   "name_en": "Oceana",
+   "name_ar": "اوشيانا",
+   "pos_item_name": "Oceana/اوشيانا",
+   "selling_price": 2.75,
+   "category": "The Element Of Water",
+   "section": null,
+   "prep_time_minutes": null,
+   "expected_waste_pct": 0,
+   "include_labor_cost": false,
+   "taste_profile": "",
+   "notes": "From the Luma bar sheet BAR123 (2026-12-02); sheet cost 0.297 KWD.",
+   "ingredients": [
+    {
+     "order": 1,
+     "item_sku": "B1951",
+     "item_name_snapshot": "Juniper Botanical",
+     "prep_note": "",
+     "quantity": 45.0,
+     "unit": "ml"
+    },
+    {
+     "order": 2,
+     "item_sku": "B357",
+     "item_name_snapshot": "Juice Pineapple",
+     "prep_note": "",
+     "quantity": 100.0,
+     "unit": "ml"
+    },
+    {
+     "order": 3,
+     "item_sku": "B49",
+     "item_name_snapshot": "Syrup Blue Lagoon",
+     "prep_note": "",
+     "quantity": 20.0,
+     "unit": "ml"
+    },
+    {
+     "order": 4,
+     "item_sku": "B1433",
+     "item_name_snapshot": "Coconut Cream",
+     "prep_note": "",
+     "quantity": 15.0,
+     "unit": "ml"
+    },
+    {
+     "order": 5,
+     "item_sku": "B2198",
+     "item_name_snapshot": "Cube Ice",
+     "prep_note": "",
+     "quantity": 6.0,
+     "unit": "Pcs"
+    },
+    {
+     "order": 6,
+     "item_sku": "B1471",
+     "item_name_snapshot": "Edible Flower",
+     "prep_note": "",
+     "quantity": 1.0,
+     "unit": "Pc"
+    }
+   ],
+   "steps": []
+  },
+  {
+   "key": "Thyme off",
+   "name_en": "Thyme off",
+   "name_ar": "تايم اوف",
+   "pos_item_name": "Thyme off/تايـــم اوف",
+   "selling_price": 2.5,
+   "category": "The Element Of Water",
+   "section": null,
+   "prep_time_minutes": null,
+   "expected_waste_pct": 0,
+   "include_labor_cost": false,
+   "taste_profile": "",
+   "notes": "From the Luma bar sheet BAR123 (2026-12-02); sheet cost 0.244 KWD.",
+   "ingredients": [
+    {
+     "order": 1,
+     "item_sku": "B1999",
+     "item_name_snapshot": "Thyme Syrup",
+     "prep_note": "",
+     "quantity": 25.0,
+     "unit": "ml"
+    },
+    {
+     "order": 2,
+     "item_sku": "B827",
+     "item_name_snapshot": "Lemon Juice",
+     "prep_note": "",
+     "quantity": 25.0,
+     "unit": "ml"
+    },
+    {
+     "order": 3,
+     "item_sku": "B1441",
+     "item_name_snapshot": "Ginger Beer Sparkling",
+     "prep_note": "",
+     "quantity": 130.0,
+     "unit": "ml"
+    },
+    {
+     "order": 4,
+     "item_sku": "B2198",
+     "item_name_snapshot": "Cube Ice",
+     "prep_note": "",
+     "quantity": 6.0,
+     "unit": "Pcs"
+    }
+   ],
+   "steps": []
+  },
+  {
+   "key": "Citrus Margarita",
+   "name_en": "Citrus Margarita",
+   "name_ar": "مارجريتا سيتروس",
+   "pos_item_name": "Citrus Margarita/مارجريتا سيتروس",
+   "selling_price": 2.5,
+   "category": "The Element Of Water",
+   "section": null,
+   "prep_time_minutes": null,
+   "expected_waste_pct": 0,
+   "include_labor_cost": false,
+   "taste_profile": "",
+   "notes": "From the Luma bar sheet BAR123 (2026-12-02); sheet cost 0.378 KWD.",
+   "ingredients": [
+    {
+     "order": 1,
+     "item_sku": "B1954",
+     "item_name_snapshot": "Fresh Lime Juice",
+     "prep_note": "",
+     "quantity": 45.0,
+     "unit": "ml"
+    },
+    {
+     "order": 2,
+     "item_sku": "B1978",
+     "item_name_snapshot": "Orange Juice",
+     "prep_note": "",
+     "quantity": 15.0,
+     "unit": "ml"
+    },
+    {
+     "order": 3,
+     "item_sku": "B238",
+     "item_name_snapshot": "Syrup Green Apple",
+     "prep_note": "",
+     "quantity": 20.0,
+     "unit": "ml"
+    },
+    {
+     "order": 4,
+     "item_sku": "B1419",
+     "item_name_snapshot": "Syrup Agave",
+     "prep_note": "",
+     "quantity": 10.0,
+     "unit": "ml"
+    },
+    {
+     "order": 5,
+     "item_sku": "B5",
+     "item_name_snapshot": "Syrup Grenadine",
+     "prep_note": "",
+     "quantity": 10.0,
+     "unit": "ml"
+    },
+    {
+     "order": 6,
+     "item_sku": "B1537",
+     "item_name_snapshot": "Classic Seasoning w/lime",
+     "prep_note": "(Salted Rim)",
+     "quantity": 0.125,
+     "unit": "Ts"
+    },
+    {
+     "order": 7,
+     "item_sku": "B2198",
+     "item_name_snapshot": "Cube Ice",
+     "prep_note": "",
+     "quantity": 6.0,
+     "unit": "Pcs"
+    },
+    {
+     "order": 8,
+     "item_sku": "B343",
+     "item_name_snapshot": "Orange",
+     "prep_note": "Peel (With Stamp)",
+     "quantity": 10.0,
+     "unit": "g"
+    }
+   ],
+   "steps": []
+  },
+  {
+   "key": "Apple Margarita",
+   "name_en": "Apple Margarita",
+   "name_ar": "ابل مارغاريتا",
+   "pos_item_name": "Apple Margarita/ابل مارغاريتا",
+   "selling_price": 2.5,
+   "category": "The Element Of Water",
+   "section": null,
+   "prep_time_minutes": null,
+   "expected_waste_pct": 0,
+   "include_labor_cost": false,
+   "taste_profile": "",
+   "notes": "From the Luma bar sheet BAR123 (2026-12-02); sheet cost 0.354 KWD.",
+   "ingredients": [
+    {
+     "order": 1,
+     "item_sku": "B1954",
+     "item_name_snapshot": "Fresh Lime Juice",
+     "prep_note": "",
+     "quantity": 45.0,
+     "unit": "ml"
+    },
+    {
+     "order": 2,
+     "item_sku": "B1978",
+     "item_name_snapshot": "Orange Juice",
+     "prep_note": "",
+     "quantity": 15.0,
+     "unit": "ml"
+    },
+    {
+     "order": 3,
+     "item_sku": "B238",
+     "item_name_snapshot": "Syrup Green Apple",
+     "prep_note": "",
+     "quantity": 20.0,
+     "unit": "ml"
+    },
+    {
+     "order": 4,
+     "item_sku": "B1419",
+     "item_name_snapshot": "Syrup Agave",
+     "prep_note": "",
+     "quantity": 10.0,
+     "unit": "ml"
+    },
+    {
+     "order": 5,
+     "item_sku": "B5",
+     "item_name_snapshot": "Syrup Grenadine",
+     "prep_note": "",
+     "quantity": 5.0,
+     "unit": "ml"
+    },
+    {
+     "order": 6,
+     "item_sku": "B1537",
+     "item_name_snapshot": "Classic Seasoning w/lime",
+     "prep_note": "(Salted Rim)",
+     "quantity": 0.125,
+     "unit": "Ts"
+    },
+    {
+     "order": 7,
+     "item_sku": "B343",
+     "item_name_snapshot": "Orange",
+     "prep_note": "Peel (With Stamp)",
+     "quantity": 10.0,
+     "unit": "g"
+    },
+    {
+     "order": 8,
+     "item_sku": "B2198",
+     "item_name_snapshot": "Cube Ice",
+     "prep_note": "",
+     "quantity": 6.0,
+     "unit": "Pcs"
+    }
+   ],
+   "steps": []
+  },
+  {
+   "key": "3rd Degree",
+   "name_en": "3rd Degree",
+   "name_ar": "الدرجة الثالثة",
+   "pos_item_name": "3rd Degree/الدرجة الثالثة",
+   "selling_price": 3.1,
+   "category": "The Element Of Water",
+   "section": null,
+   "prep_time_minutes": null,
+   "expected_waste_pct": 0,
+   "include_labor_cost": false,
+   "taste_profile": "",
+   "notes": "From the Luma bar sheet BAR123 (2026-12-02); sheet cost 0.919 KWD.",
+   "ingredients": [
+    {
+     "order": 1,
+     "item_sku": "B1583",
+     "item_name_snapshot": "Spirit Italy Spritz",
+     "prep_note": "",
+     "quantity": 50.0,
+     "unit": "ml"
+    },
+    {
+     "order": 2,
+     "item_sku": "B876",
+     "item_name_snapshot": "Syrup Strawberry",
+     "prep_note": "",
+     "quantity": 20.0,
+     "unit": "ml"
+    },
+    {
+     "order": 3,
+     "item_sku": "B394",
+     "item_name_snapshot": "Ginger Sauce",
+     "prep_note": "(Syrup)",
+     "quantity": 30.0,
+     "unit": "ml"
+    },
+    {
+     "order": 4,
+     "item_sku": "B2227",
+     "item_name_snapshot": "Carbonated Water",
+     "prep_note": "",
+     "quantity": 50.0,
+     "unit": "ml"
+    },
+    {
+     "order": 5,
+     "item_sku": "B481",
+     "item_name_snapshot": "Chilli Red Thai",
+     "prep_note": "",
+     "quantity": 4.0,
+     "unit": "g"
+    },
+    {
+     "order": 6,
+     "item_sku": "B2198",
+     "item_name_snapshot": "Cube Ice",
+     "prep_note": "(2 Cubes Inside)",
+     "quantity": 6.0,
+     "unit": "Pcs"
+    },
+    {
+     "order": 7,
+     "item_sku": "B503",
+     "item_name_snapshot": "Lemon Green Small",
+     "prep_note": "(1 Pc Dehydrated)",
+     "quantity": 5.0,
+     "unit": "g"
+    }
+   ],
+   "steps": []
+  },
+  {
+   "key": "Chan Chan",
+   "name_en": "Chan Chan",
+   "name_ar": "تشان تشان",
+   "pos_item_name": "Chan Chan/تشان تشان",
+   "selling_price": 3.1,
+   "category": "The Element Of Water",
+   "section": null,
+   "prep_time_minutes": null,
+   "expected_waste_pct": 0,
+   "include_labor_cost": false,
+   "taste_profile": "",
+   "notes": "From the Luma bar sheet BAR123 (2026-12-02); sheet cost 0.799 KWD.",
+   "ingredients": [
+    {
+     "order": 1,
+     "item_sku": "B1952",
+     "item_name_snapshot": "Homemade Bitter Infuse",
+     "prep_note": "",
+     "quantity": 30.0,
+     "unit": "ml"
+    },
+    {
+     "order": 2,
+     "item_sku": "B1413",
+     "item_name_snapshot": "Cabernet Sauvignon",
+     "prep_note": "",
+     "quantity": 60.0,
+     "unit": "ml"
+    },
+    {
+     "order": 3,
+     "item_sku": "B1954",
+     "item_name_snapshot": "Fresh Lime Juice",
+     "prep_note": "",
+     "quantity": 20.0,
+     "unit": "ml"
+    },
+    {
+     "order": 4,
+     "item_sku": "B1416",
+     "item_name_snapshot": "Syrup Coconut",
+     "prep_note": "",
+     "quantity": 20.0,
+     "unit": "ml"
+    },
+    {
+     "order": 5,
+     "item_sku": "B603",
+     "item_name_snapshot": "Berries Mix Whole Fz",
+     "prep_note": "",
+     "quantity": 60.0,
+     "unit": "g"
+    },
+    {
+     "order": 6,
+     "item_sku": "B2199",
+     "item_name_snapshot": "Crushed Ice",
+     "prep_note": "",
+     "quantity": 1.0,
+     "unit": "Cup"
+    },
+    {
+     "order": 7,
+     "item_sku": "B359",
+     "item_name_snapshot": "Pineapple Fresh",
+     "prep_note": "(Leaf Fan)",
+     "quantity": 30.0,
+     "unit": "g"
+    }
+   ],
+   "steps": []
+  },
+  {
+   "key": "Bahamas",
+   "name_en": "Bahamas",
+   "name_ar": "الباهاما",
+   "pos_item_name": "Bahamas/الباهاما",
+   "selling_price": 2.95,
+   "category": "The Element Of Water",
+   "section": null,
+   "prep_time_minutes": null,
+   "expected_waste_pct": 0,
+   "include_labor_cost": false,
+   "taste_profile": "",
+   "notes": "From the Luma bar sheet BAR123 (2026-12-02); sheet cost 0.488 KWD.",
+   "ingredients": [
+    {
+     "order": 1,
+     "item_sku": "B1950",
+     "item_name_snapshot": "Dark Cane",
+     "prep_note": "",
+     "quantity": 60.0,
+     "unit": "ml"
+    },
+    {
+     "order": 2,
+     "item_sku": "B1446",
+     "item_name_snapshot": "Syrup Watermelon",
+     "prep_note": "",
+     "quantity": 20.0,
+     "unit": "ml"
+    },
+    {
+     "order": 3,
+     "item_sku": "B1416",
+     "item_name_snapshot": "Syrup Coconut",
+     "prep_note": "",
+     "quantity": 20.0,
+     "unit": "ml"
+    },
+    {
+     "order": 4,
+     "item_sku": "B178",
+     "item_name_snapshot": "Cream Whipping",
+     "prep_note": "(Espuma)",
+     "quantity": 30.0,
+     "unit": "ml"
+    },
+    {
+     "order": 5,
+     "item_sku": "B1456",
+     "item_name_snapshot": "Cocktail Cherries Maraschino",
+     "prep_note": "",
+     "quantity": 3.0,
+     "unit": "Pcs"
+    },
+    {
+     "order": 6,
+     "item_sku": "B2199",
+     "item_name_snapshot": "Crushed Ice",
+     "prep_note": "",
+     "quantity": 0.5,
+     "unit": "Cup"
+    }
+   ],
+   "steps": []
+  },
+  {
+   "key": "Basil Grande",
+   "name_en": "Basil Grande",
+   "name_ar": "باسيل جراندي",
+   "pos_item_name": "Basil Grande/باسيل جراندي",
+   "selling_price": 2.9,
+   "category": "The Element Of Water",
+   "section": null,
+   "prep_time_minutes": null,
+   "expected_waste_pct": 0,
+   "include_labor_cost": false,
+   "taste_profile": "",
+   "notes": "From the Luma bar sheet BAR123 (2026-12-02); sheet cost 0.623 KWD.",
+   "ingredients": [
+    {
+     "order": 1,
+     "item_sku": "B1415",
+     "item_name_snapshot": "Syrup Almond",
+     "prep_note": "",
+     "quantity": 80.0,
+     "unit": "ml"
+    },
+    {
+     "order": 2,
+     "item_sku": "B1954",
+     "item_name_snapshot": "Fresh Lime Juice",
+     "prep_note": "",
+     "quantity": 40.0,
+     "unit": "ml"
+    },
+    {
+     "order": 3,
+     "item_sku": "B1743",
+     "item_name_snapshot": "Basil Leaves",
+     "prep_note": "(5 Pcs)",
+     "quantity": 2.0,
+     "unit": "g"
+    },
+    {
+     "order": 4,
+     "item_sku": "B2227",
+     "item_name_snapshot": "Carbonated Water",
+     "prep_note": "",
+     "quantity": 200.0,
+     "unit": "ml"
+    },
+    {
+     "order": 5,
+     "item_sku": "B383",
+     "item_name_snapshot": "Rasberry Fresh",
+     "prep_note": "(Garnish)",
+     "quantity": 1.0,
+     "unit": "Pcs"
+    },
+    {
+     "order": 6,
+     "item_sku": "B2199",
+     "item_name_snapshot": "Crushed Ice",
+     "prep_note": "",
+     "quantity": 0.5,
+     "unit": "Cup"
+    },
+    {
+     "order": 7,
+     "item_sku": "B1743",
+     "item_name_snapshot": "Basil Leaves",
+     "prep_note": "Garnish (Garnish)",
+     "quantity": 1.0,
+     "unit": "g"
+    }
+   ],
+   "steps": []
+  },
+  {
+   "key": "Pina Colada",
+   "name_en": "Pina Colada",
+   "name_ar": "بينا كولادا",
+   "pos_item_name": "Pina Colada/بينا كولادا",
+   "selling_price": 2.5,
+   "category": "The Element Of Water",
+   "section": null,
+   "prep_time_minutes": null,
+   "expected_waste_pct": 0,
+   "include_labor_cost": false,
+   "taste_profile": "",
+   "notes": "From the Luma bar sheet BAR123 (2026-12-02); sheet cost 0.547 KWD.",
+   "ingredients": [
+    {
+     "order": 1,
+     "item_sku": "B55",
+     "item_name_snapshot": "Syrup Pina Coco",
+     "prep_note": "",
+     "quantity": 100.0,
+     "unit": "ml"
+    },
+    {
+     "order": 2,
+     "item_sku": "B357",
+     "item_name_snapshot": "Juice Pineapple",
+     "prep_note": "",
+     "quantity": 100.0,
+     "unit": "ml"
+    },
+    {
+     "order": 3,
+     "item_sku": "B466",
+     "item_name_snapshot": "Cinnamon Powder",
+     "prep_note": "",
+     "quantity": 1.0,
+     "unit": "Pinch"
+    },
+    {
+     "order": 4,
+     "item_sku": "B2198",
+     "item_name_snapshot": "Cube Ice",
+     "prep_note": "",
+     "quantity": 10.0,
+     "unit": "Pcs"
+    },
+    {
+     "order": 5,
+     "item_sku": "B359",
+     "item_name_snapshot": "Pineapple Fresh",
+     "prep_note": "Dehydrated (1 Pc)",
+     "quantity": 20.0,
+     "unit": "g"
+    }
+   ],
+   "steps": []
+  },
+  {
+   "key": "Rio",
+   "name_en": "Rio",
+   "name_ar": "ريو",
+   "pos_item_name": "Rio/ريو",
+   "selling_price": 2.75,
+   "category": "The Element Of Water",
+   "section": null,
+   "prep_time_minutes": null,
+   "expected_waste_pct": 0,
+   "include_labor_cost": false,
+   "taste_profile": "",
+   "notes": "From the Luma bar sheet BAR123 (2026-12-02); sheet cost 0.415 KWD.",
+   "ingredients": [
+    {
+     "order": 1,
+     "item_sku": "B2174",
+     "item_name_snapshot": "Syrup Passion Fruit",
+     "prep_note": "",
+     "quantity": 20.0,
+     "unit": "ml"
+    },
+    {
+     "order": 2,
+     "item_sku": "B394",
+     "item_name_snapshot": "Ginger Sauce",
+     "prep_note": "",
+     "quantity": 10.0,
+     "unit": "ml"
+    },
+    {
+     "order": 3,
+     "item_sku": "B5",
+     "item_name_snapshot": "Syrup Grenadine",
+     "prep_note": "",
+     "quantity": 10.0,
+     "unit": "ml"
+    },
+    {
+     "order": 4,
+     "item_sku": "B1978",
+     "item_name_snapshot": "Orange Juice",
+     "prep_note": "",
+     "quantity": 120.0,
+     "unit": "ml"
+    },
+    {
+     "order": 5,
+     "item_sku": "B357",
+     "item_name_snapshot": "Juice Pineapple",
+     "prep_note": "",
+     "quantity": 60.0,
+     "unit": "ml"
+    },
+    {
+     "order": 6,
+     "item_sku": "B1954",
+     "item_name_snapshot": "Fresh Lime Juice",
+     "prep_note": "",
+     "quantity": 20.0,
+     "unit": "ml"
+    },
+    {
+     "order": 7,
+     "item_sku": "B1985",
+     "item_name_snapshot": "Passion Fruit Pulp",
+     "prep_note": "(Garnish)",
+     "quantity": 1.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 8,
+     "item_sku": "B2199",
+     "item_name_snapshot": "Crushed Ice",
+     "prep_note": "",
+     "quantity": 0.5,
+     "unit": "Cup"
+    },
+    {
+     "order": 9,
+     "item_sku": "B383",
+     "item_name_snapshot": "Rasberry Fresh",
+     "prep_note": "(Garnish)",
+     "quantity": 1.0,
+     "unit": "Pc"
+    },
+    {
+     "order": 10,
+     "item_sku": "B359",
+     "item_name_snapshot": "Pineapple Fresh",
+     "prep_note": "leaf (Garnish)",
+     "quantity": 10.0,
+     "unit": "g"
+    },
+    {
+     "order": 11,
+     "item_sku": "B1095",
+     "item_name_snapshot": "Sugar Icing",
+     "prep_note": "",
+     "quantity": 1.0,
+     "unit": "Pinch"
+    }
+   ],
+   "steps": []
+  },
+  {
+   "key": "Mangolada",
+   "name_en": "Mangolada",
+   "name_ar": "مانغولادا",
+   "pos_item_name": "Mangolada/مانغولادا",
+   "selling_price": 2.75,
+   "category": "The Element Of Water",
+   "section": null,
+   "prep_time_minutes": null,
+   "expected_waste_pct": 0,
+   "include_labor_cost": false,
+   "taste_profile": "",
+   "notes": "From the Luma bar sheet BAR123 (2026-12-02); sheet cost 0.732 KWD.",
+   "ingredients": [
+    {
+     "order": 1,
+     "item_sku": "B1433",
+     "item_name_snapshot": "Coconut Cream",
+     "prep_note": "(200ml)",
+     "quantity": 265.0,
+     "unit": "ml"
+    },
+    {
+     "order": 2,
+     "item_sku": "B929",
+     "item_name_snapshot": "Mango Pulp Fz",
+     "prep_note": "",
+     "quantity": 150.0,
+     "unit": "g"
+    },
+    {
+     "order": 3,
+     "item_sku": "B1426",
+     "item_name_snapshot": "Juice Mango",
+     "prep_note": "",
+     "quantity": 50.0,
+     "unit": "ml"
+    },
+    {
+     "order": 4,
+     "item_sku": "B2199",
+     "item_name_snapshot": "Crushed Ice",
+     "prep_note": "",
+     "quantity": 0.5,
+     "unit": "Cup"
+    },
+    {
+     "order": 5,
+     "item_sku": "B1434",
+     "item_name_snapshot": "Coconut Flakes",
+     "prep_note": "(Roasted)",
+     "quantity": 0.125,
+     "unit": "Ts"
+    },
+    {
+     "order": 6,
+     "item_sku": "B1471",
+     "item_name_snapshot": "Edible Flower",
+     "prep_note": "",
+     "quantity": 1.0,
+     "unit": "Pc"
+    }
+   ],
+   "steps": []
+  },
+  {
+   "key": "Capsicum Parana",
+   "name_en": "Capsicum Parana",
+   "name_ar": "فليفلة بارانا",
+   "pos_item_name": "Capsicum Parana/فليفلة بارانا",
+   "selling_price": 3.1,
+   "category": "The Element Of Water",
+   "section": null,
+   "prep_time_minutes": null,
+   "expected_waste_pct": 0,
+   "include_labor_cost": false,
+   "taste_profile": "",
+   "notes": "From the Luma bar sheet BAR123 (2026-12-02); sheet cost 0.512 KWD.",
+   "ingredients": [
+    {
+     "order": 1,
+     "item_sku": "B1978",
+     "item_name_snapshot": "Orange Juice",
+     "prep_note": "",
+     "quantity": 80.0,
+     "unit": "ml"
+    },
+    {
+     "order": 2,
+     "item_sku": "B357",
+     "item_name_snapshot": "Juice Pineapple",
+     "prep_note": "",
+     "quantity": 80.0,
+     "unit": "ml"
+    },
+    {
+     "order": 3,
+     "item_sku": "B1525",
+     "item_name_snapshot": "Sauce Passion Fruit",
+     "prep_note": "",
+     "quantity": 20.0,
+     "unit": "ml"
+    },
+    {
+     "order": 4,
+     "item_sku": "B1952",
+     "item_name_snapshot": "Homemade Bitter Infuse",
+     "prep_note": "",
+     "quantity": 20.0,
+     "unit": "ml"
+    },
+    {
+     "order": 5,
+     "item_sku": "B394",
+     "item_name_snapshot": "Ginger Sauce",
+     "prep_note": "Syrup",
+     "quantity": 10.0,
+     "unit": "ml"
+    },
+    {
+     "order": 6,
+     "item_sku": "B792",
+     "item_name_snapshot": "Ginger Ale",
+     "prep_note": "",
+     "quantity": 150.0,
+     "unit": "ml"
+    },
+    {
+     "order": 7,
+     "item_sku": "B343",
+     "item_name_snapshot": "Orange",
+     "prep_note": "(Grilled)",
+     "quantity": 0.5,
+     "unit": "Pc"
+    },
+    {
+     "order": 8,
+     "item_sku": "B117",
+     "item_name_snapshot": "BBQ Sauce",
+     "prep_note": "(For Grilled Orange)",
+     "quantity": 0.5,
+     "unit": "Ts"
+    }
+   ],
+   "steps": []
+  },
+  {
+   "key": "Earthquake",
+   "name_en": "Earthquake",
+   "name_ar": "ايرث كويك",
+   "pos_item_name": "Earthquake/ايرث كويك",
+   "selling_price": 2.75,
+   "category": "The Element Of Water",
+   "section": null,
+   "prep_time_minutes": null,
+   "expected_waste_pct": 0,
+   "include_labor_cost": false,
+   "taste_profile": "",
+   "notes": "From the Luma bar sheet BAR123 (2026-12-02); sheet cost 0.333 KWD.",
+   "ingredients": [
+    {
+     "order": 1,
+     "item_sku": "B737",
+     "item_name_snapshot": "Nescafe",
+     "prep_note": "",
+     "quantity": 1.0,
+     "unit": "g"
+    },
+    {
+     "order": 2,
+     "item_sku": "B1442",
+     "item_name_snapshot": "Oreo Cookies Orig",
+     "prep_note": "(2Pcs Mixed/1Pc Garnish))",
+     "quantity": 30.0,
+     "unit": "g"
+    },
+    {
+     "order": 3,
+     "item_sku": "B178",
+     "item_name_snapshot": "Cream Whipping",
+     "prep_note": "",
+     "quantity": 30.0,
+     "unit": "ml"
+    },
+    {
+     "order": 4,
+     "item_sku": "B903",
+     "item_name_snapshot": "Syrup Hazelnut",
+     "prep_note": "",
+     "quantity": 15.0,
+     "unit": "ml"
+    },
+    {
+     "order": 5,
+     "item_sku": "B1256",
+     "item_name_snapshot": "Milk FullFat NoPowder",
+     "prep_note": "",
+     "quantity": 120.0,
+     "unit": "ml"
+    },
+    {
+     "order": 6,
+     "item_sku": "B78",
+     "item_name_snapshot": "Turmeric Powder",
+     "prep_note": "Garnish (Rim)",
+     "quantity": 0.125,
+     "unit": "Ts"
+    },
+    {
+     "order": 7,
+     "item_sku": "B1456",
+     "item_name_snapshot": "Cocktail Cherries Maraschino",
+     "prep_note": "",
+     "quantity": 1.0,
+     "unit": "Pc"
+    },
+    {
+     "order": 8,
+     "item_sku": "B674",
+     "item_name_snapshot": "Mint Leaves",
+     "prep_note": "",
+     "quantity": 1.0,
+     "unit": "Pc"
+    },
+    {
+     "order": 9,
+     "item_sku": "B2198",
+     "item_name_snapshot": "Cube Ice",
+     "prep_note": "",
+     "quantity": 8.0,
+     "unit": "Pcs"
+    }
+   ],
+   "steps": []
+  },
+  {
+   "key": "Chika De Luma",
+   "name_en": "Chika De Luma",
+   "name_ar": "تشيكا دي لوما",
+   "pos_item_name": "Chika De Luma/تشيكا دي لوما",
+   "selling_price": 2.75,
+   "category": "The Element Of Water",
+   "section": null,
+   "prep_time_minutes": null,
+   "expected_waste_pct": 0,
+   "include_labor_cost": false,
+   "taste_profile": "",
+   "notes": "From the Luma bar sheet BAR123 (2026-12-02); sheet cost 0.386 KWD.",
+   "ingredients": [
+    {
+     "order": 1,
+     "item_sku": "B357",
+     "item_name_snapshot": "Juice Pineapple",
+     "prep_note": "(60ml Kombucha)",
+     "quantity": 120.0,
+     "unit": "ml"
+    },
+    {
+     "order": 2,
+     "item_sku": "B1429",
+     "item_name_snapshot": "Water Coconut",
+     "prep_note": "",
+     "quantity": 60.0,
+     "unit": "ml"
+    },
+    {
+     "order": 3,
+     "item_sku": "B178",
+     "item_name_snapshot": "Cream Whipping",
+     "prep_note": "",
+     "quantity": 20.0,
+     "unit": "ml"
+    },
+    {
+     "order": 4,
+     "item_sku": "B1416",
+     "item_name_snapshot": "Syrup Coconut",
+     "prep_note": "",
+     "quantity": 30.0,
+     "unit": "ml"
+    },
+    {
+     "order": 5,
+     "item_sku": "B2198",
+     "item_name_snapshot": "Cube Ice",
+     "prep_note": "",
+     "quantity": 0.5,
+     "unit": "Cup"
+    }
+   ],
+   "steps": []
+  },
+  {
+   "key": "Ice Mocha Frappe",
+   "name_en": "Ice Mocha Frappe",
+   "name_ar": "ايس موكا فراب",
+   "pos_item_name": "Ice Mocha Frappe/ايس موكا فراب",
+   "selling_price": 2.75,
+   "category": "The Element Of Water",
+   "section": null,
+   "prep_time_minutes": null,
+   "expected_waste_pct": 0,
+   "include_labor_cost": false,
+   "taste_profile": "",
+   "notes": "From the Luma bar sheet BAR123 (2026-12-02); sheet cost 0.4 KWD.",
+   "ingredients": [
+    {
+     "order": 1,
+     "item_sku": "B48",
+     "item_name_snapshot": "Syrup Sugar Cane",
+     "prep_note": "",
+     "quantity": 20.0,
+     "unit": "ml"
+    },
+    {
+     "order": 2,
+     "item_sku": "B1540",
+     "item_name_snapshot": "Chocolate Dark Sauce",
+     "prep_note": "",
+     "quantity": 40.0,
+     "unit": "ml"
+    },
+    {
+     "order": 3,
+     "item_sku": "B1455",
+     "item_name_snapshot": "Coffee Roasted",
+     "prep_note": "",
+     "quantity": 8.0,
+     "unit": "Pcs"
+    },
+    {
+     "order": 4,
+     "item_sku": "B2002",
+     "item_name_snapshot": "Espresso Single Shot",
+     "prep_note": "",
+     "quantity": 30.0,
+     "unit": "ml"
+    },
+    {
+     "order": 5,
+     "item_sku": "B178",
+     "item_name_snapshot": "Cream Whipping",
+     "prep_note": "(Whipped)",
+     "quantity": 30.0,
+     "unit": "ml"
+    }
+   ],
+   "steps": []
+  },
+  {
+   "key": "Berries Latte",
+   "name_en": "Berries Latte",
+   "name_ar": "لاتيه التوت",
+   "pos_item_name": "Berries Latte/لاتيـــه التوت",
+   "selling_price": 2.5,
+   "category": "The Element Of Water",
+   "section": null,
+   "prep_time_minutes": null,
+   "expected_waste_pct": 0,
+   "include_labor_cost": false,
+   "taste_profile": "",
+   "notes": "From the Luma bar sheet BAR123 (2026-12-02); sheet cost 0.362 KWD.",
+   "ingredients": [
+    {
+     "order": 1,
+     "item_sku": "B2002",
+     "item_name_snapshot": "Espresso Single Shot",
+     "prep_note": "",
+     "quantity": 30.0,
+     "unit": "ml"
+    },
+    {
+     "order": 2,
+     "item_sku": "B647",
+     "item_name_snapshot": "Blackberry Syrup",
+     "prep_note": "",
+     "quantity": 25.0,
+     "unit": "ml"
+    },
+    {
+     "order": 3,
+     "item_sku": "B178",
+     "item_name_snapshot": "Cream Whipping",
+     "prep_note": "",
+     "quantity": 25.0,
+     "unit": "ml"
+    },
+    {
+     "order": 4,
+     "item_sku": "B1256",
+     "item_name_snapshot": "Milk FullFat NoPowder",
+     "prep_note": "",
+     "quantity": 100.0,
+     "unit": "ml"
+    },
+    {
+     "order": 5,
+     "item_sku": "B2199",
+     "item_name_snapshot": "Crushed Ice",
+     "prep_note": "",
+     "quantity": 0.5,
+     "unit": "Cup"
+    }
+   ],
+   "steps": []
+  },
+  {
+   "key": "Iced Latte",
+   "name_en": "Iced Latte",
+   "name_ar": "ايس لاتيه",
+   "pos_item_name": "Iced Latte/ايس لاتيه",
+   "selling_price": 2.1,
+   "category": "The Element Of Water",
+   "section": null,
+   "prep_time_minutes": null,
+   "expected_waste_pct": 0,
+   "include_labor_cost": false,
+   "taste_profile": "",
+   "notes": "From the Luma bar sheet BAR123 (2026-12-02); sheet cost 0.233 KWD.",
+   "ingredients": [
+    {
+     "order": 1,
+     "item_sku": "B2002",
+     "item_name_snapshot": "Espresso Single Shot",
+     "prep_note": "",
+     "quantity": 30.0,
+     "unit": "ml"
+    },
+    {
+     "order": 2,
+     "item_sku": "B1256",
+     "item_name_snapshot": "Milk FullFat NoPowder",
+     "prep_note": "",
+     "quantity": 150.0,
+     "unit": "ml"
+    },
+    {
+     "order": 3,
+     "item_sku": "B2198",
+     "item_name_snapshot": "Cube Ice",
+     "prep_note": "",
+     "quantity": 8.0,
+     "unit": "Pcs"
+    }
+   ],
+   "steps": []
+  },
+  {
+   "key": "Butter Beer",
+   "name_en": "Butter Beer",
+   "name_ar": "كريم صودا بير",
+   "pos_item_name": "Butter Beer/كريم صودا بير",
+   "selling_price": 2.9,
+   "category": "The Element Of Water",
+   "section": null,
+   "prep_time_minutes": null,
+   "expected_waste_pct": 0,
+   "include_labor_cost": false,
+   "taste_profile": "",
+   "notes": "From the Luma bar sheet BAR123 (2026-12-02); sheet cost 0.708 KWD.",
+   "ingredients": [
+    {
+     "order": 1,
+     "item_sku": "B1428",
+     "item_name_snapshot": "Cream Soda",
+     "prep_note": "",
+     "quantity": 700.0,
+     "unit": "ml"
+    },
+    {
+     "order": 2,
+     "item_sku": "B178",
+     "item_name_snapshot": "Cream Whipping",
+     "prep_note": "(Whipped)",
+     "quantity": 100.0,
+     "unit": "ml"
+    }
+   ],
+   "steps": []
+  },
+  {
+   "key": "Cherry Cola Beer",
+   "name_en": "Cherry Cola Beer",
+   "name_ar": "شيري صودا بير",
+   "pos_item_name": "Cherry Cola Beer/شيري صودا بير",
+   "selling_price": 2.9,
+   "category": "The Element Of Water",
+   "section": null,
+   "prep_time_minutes": null,
+   "expected_waste_pct": 0,
+   "include_labor_cost": false,
+   "taste_profile": "",
+   "notes": "From the Luma bar sheet BAR123 (2026-12-02); sheet cost 0.911 KWD.",
+   "ingredients": [
+    {
+     "order": 1,
+     "item_sku": "B1570",
+     "item_name_snapshot": "Green Sour Cherry",
+     "prep_note": "",
+     "quantity": 700.0,
+     "unit": "ml"
+    },
+    {
+     "order": 2,
+     "item_sku": "B178",
+     "item_name_snapshot": "Cream Whipping",
+     "prep_note": "(Whipped)",
+     "quantity": 100.0,
+     "unit": "ml"
+    }
+   ],
+   "steps": []
+  },
+  {
+   "key": "Lemon Cola Beer",
+   "name_en": "Lemon Cola Beer",
+   "name_ar": "ليمون صودا بير",
+   "pos_item_name": "Lemon Cola Beer/ليمون صودا بير",
+   "selling_price": 2.9,
+   "category": "The Element Of Water",
+   "section": null,
+   "prep_time_minutes": null,
+   "expected_waste_pct": 0,
+   "include_labor_cost": false,
+   "taste_profile": "",
+   "notes": "From the Luma bar sheet BAR123 (2026-12-02); sheet cost 0.928 KWD.",
+   "ingredients": [
+    {
+     "order": 1,
+     "item_sku": "B1569",
+     "item_name_snapshot": "Soft Drink Green Lemon",
+     "prep_note": "",
+     "quantity": 700.0,
+     "unit": "ml"
+    },
+    {
+     "order": 2,
+     "item_sku": "B2046",
+     "item_name_snapshot": "Cream Whipping",
+     "prep_note": "(Whipped)",
+     "quantity": 100.0,
+     "unit": "ml"
+    }
+   ],
+   "steps": []
+  },
+  {
+   "key": "Grilled Lemon",
+   "name_en": "Grilled Lemon",
+   "name_ar": "عصير الليمون المشوي",
+   "pos_item_name": "Grilled Lemon/عصير الليمون المشوي",
+   "selling_price": 2.1,
+   "category": "The Element Of Water",
+   "section": null,
+   "prep_time_minutes": null,
+   "expected_waste_pct": 0,
+   "include_labor_cost": false,
+   "taste_profile": "",
+   "notes": "From the Luma bar sheet BAR123 (2026-12-02); sheet cost 0.359 KWD.",
+   "ingredients": [
+    {
+     "order": 1,
+     "item_sku": "B271",
+     "item_name_snapshot": "Lemon Yellow",
+     "prep_note": "",
+     "quantity": 300.0,
+     "unit": "g"
+    },
+    {
+     "order": 2,
+     "item_sku": "B48",
+     "item_name_snapshot": "Syrup Sugar Cane",
+     "prep_note": "",
+     "quantity": 30.0,
+     "unit": "ml"
+    },
+    {
+     "order": 3,
+     "item_sku": "B271",
+     "item_name_snapshot": "Lemon Yellow",
+     "prep_note": "(Wheel)",
+     "quantity": 10.0,
+     "unit": "g"
+    },
+    {
+     "order": 4,
+     "item_sku": "B117",
+     "item_name_snapshot": "BBQ Sauce",
+     "prep_note": "(Garnish)",
+     "quantity": 0.125,
+     "unit": "Ts"
+    }
+   ],
+   "steps": []
+  },
+  {
+   "key": "Grilled Orange",
+   "name_en": "Grilled Orange",
+   "name_ar": "عصير البرتقال المشوي",
+   "pos_item_name": "Grilled Orange/عصير البرتقال المشوي",
+   "selling_price": 2.1,
+   "category": "The Element Of Water",
+   "section": null,
+   "prep_time_minutes": null,
+   "expected_waste_pct": 0,
+   "include_labor_cost": false,
+   "taste_profile": "",
+   "notes": "From the Luma bar sheet BAR123 (2026-12-02); sheet cost 0.386 KWD.",
+   "ingredients": [
+    {
+     "order": 1,
+     "item_sku": "B1978",
+     "item_name_snapshot": "Orange Juice",
+     "prep_note": "",
+     "quantity": 300.0,
+     "unit": "ml"
+    },
+    {
+     "order": 2,
+     "item_sku": "B343",
+     "item_name_snapshot": "Orange",
+     "prep_note": "(Wheel) Garnish",
+     "quantity": 15.0,
+     "unit": "g"
+    },
+    {
+     "order": 3,
+     "item_sku": "B117",
+     "item_name_snapshot": "BBQ Sauce",
+     "prep_note": "(garnish)",
+     "quantity": 0.125,
+     "unit": "Ts"
+    }
+   ],
+   "steps": []
+  },
+  {
+   "key": "Grilled Pineapple",
+   "name_en": "Grilled Pineapple",
+   "name_ar": "عصير الأناناس المشوي",
+   "pos_item_name": "Grilled Pineapple/عصير الأناناس المشوي",
+   "selling_price": 2.75,
+   "category": "The Element Of Water",
+   "section": null,
+   "prep_time_minutes": null,
+   "expected_waste_pct": 0,
+   "include_labor_cost": false,
+   "taste_profile": "",
+   "notes": "From the Luma bar sheet BAR123 (2026-12-02); sheet cost 0.193 KWD.",
+   "ingredients": [
+    {
+     "order": 1,
+     "item_sku": "B357",
+     "item_name_snapshot": "Juice Pineapple",
+     "prep_note": "",
+     "quantity": 300.0,
+     "unit": "ml"
+    },
+    {
+     "order": 2,
+     "item_sku": "B359",
+     "item_name_snapshot": "Pineapple Fresh",
+     "prep_note": "Grilled (Garnish)",
+     "quantity": 30.0,
+     "unit": "g"
+    },
+    {
+     "order": 3,
+     "item_sku": "B117",
+     "item_name_snapshot": "BBQ Sauce",
+     "prep_note": "",
+     "quantity": 0.125,
+     "unit": "Ts"
+    }
+   ],
+   "steps": []
+  },
+  {
+   "key": "Americano",
+   "name_en": "Americano",
+   "name_ar": "قهوة امريكانو",
+   "pos_item_name": "Americano/قهـــوة امريكانـــو",
+   "selling_price": 1.95,
+   "category": "The Element Of Water",
+   "section": null,
+   "prep_time_minutes": null,
+   "expected_waste_pct": 0,
+   "include_labor_cost": false,
+   "taste_profile": "",
+   "notes": "From the Luma bar sheet BAR123 (2026-12-02); sheet cost 0.123 KWD.",
+   "ingredients": [
+    {
+     "order": 1,
+     "item_sku": "B2002",
+     "item_name_snapshot": "Espresso Single Shot",
+     "prep_note": "",
+     "quantity": 30.0,
+     "unit": "ml"
+    },
+    {
+     "order": 2,
+     "item_sku": "B2024",
+     "item_name_snapshot": "Water Filter",
+     "prep_note": "",
+     "quantity": 30.0,
+     "unit": "ml"
+    }
+   ],
+   "steps": []
+  },
+  {
+   "key": "Cappuccino",
+   "name_en": "Cappuccino",
+   "name_ar": "كابتشينو",
+   "pos_item_name": "Cappuccino/كابتشينـــو",
+   "selling_price": 1.95,
+   "category": "The Element Of Water",
+   "section": null,
+   "prep_time_minutes": null,
+   "expected_waste_pct": 0,
+   "include_labor_cost": false,
+   "taste_profile": "",
+   "notes": "From the Luma bar sheet BAR123 (2026-12-02); sheet cost 0.138 KWD.",
+   "ingredients": [
+    {
+     "order": 1,
+     "item_sku": "B2002",
+     "item_name_snapshot": "Espresso Single Shot",
+     "prep_note": "",
+     "quantity": 30.0,
+     "unit": "ml"
+    },
+    {
+     "order": 2,
+     "item_sku": "B1256",
+     "item_name_snapshot": "Milk FullFat NoPowder",
+     "prep_note": "",
+     "quantity": 30.0,
+     "unit": "ml"
+    }
+   ],
+   "steps": []
+  }
+ ],
+ "groups": [],
+ "attach": []
+}

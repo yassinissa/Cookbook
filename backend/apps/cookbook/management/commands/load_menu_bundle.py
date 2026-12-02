@@ -33,8 +33,18 @@ Bundle shape (all keys required unless noted):
                           direction}]}]}]
   attach      [{dish (key), groups: [{group (name — in `groups`, or already in
                 Cookbook), default_role}]}]
+  conversions (optional) [{item_sku, lines: [{label ("1 Pcs"), quantity, unit(code)}]}]
+                — an item's own measure lines, loaded before the dishes so
+                they cost with them. A line is only ADDED when the item has
+                no line for that unit yet: hand-entered values always win.
+                Saving one syncs it to inventory-platform (as the screen
+                does); a dry run skips that push.
+
+After the load every bundle dish's costing problems (unknown SKU, no price, no
+conversion) are listed, so a dry run shows what would not cost or publish.
 """
 import json
+from unittest import mock
 
 from django.conf import settings
 from django.contrib.auth import get_user_model
@@ -42,9 +52,13 @@ from django.core.management.base import CommandError
 from django.db import transaction
 
 from apps.cookbook.audit import AuditedCommand
+from apps.cookbook.costing import LABEL_UNIT_CODE
+from apps.cookbook.parsing import label_parts
 from apps.cookbook.models import (
-    Branch, DishRecipe, DishRecipeActivityLog, MenuCategory, ModifierGroup, Section, UnitScale,
+    Branch, DishRecipe, DishRecipeActivityLog, ItemConversion, MenuCategory, ModifierGroup, Section,
+    UnitScale,
 )
+from apps.cookbook.views import ItemConversionViewSet
 
 API = '/api/cookbook'
 
@@ -93,14 +107,22 @@ class Command(AuditedCommand):
         self.client, user = self._client(opts.get('user'))
         self.errors, self.notes = [], []
         self.stats = dict(dish_created=0, dish_updated=0, dish_unchanged=0, groups_created=0,
-                          groups_updated=0, attached=0, categories_created=0)
+                          groups_updated=0, attached=0, categories_created=0, conversion_lines_added=0)
         self.stdout.write(f"{'COMMIT' if opts['commit'] else 'DRY RUN'} as {user.username}: "
                           f"{len(b['dishes'])} dishes, {len(b['groups'])} groups")
         from apps.cookbook.services import inventory_items_snapshot
+        # a dry run must not push conversion tables to inventory-platform
+        no_push = mock.patch.object(ItemConversionViewSet, '_sync', lambda _self, sku: {'ok': None, 'dry_run': True})
         try:
             with inventory_items_snapshot() as items, transaction.atomic():
                 self.stdout.write(f'inventory items fetched once for the whole load: {len(items)}')
-                self._load(b)
+                if not opts['commit']:
+                    no_push.start()
+                try:
+                    self._load(b)
+                finally:
+                    if not opts['commit']:
+                        no_push.stop()
                 if not opts['commit']:
                     raise _DryRun()
         except _DryRun:
@@ -113,6 +135,8 @@ class Command(AuditedCommand):
             raise CommandError(f"No brand with slug {b['branch']!r}")
         self.units = {u.code: u.id for u in UnitScale.objects.all()}
         cats, secs = self._lists(branch, b)
+        for c in b.get('conversions', []):
+            self._conversion(c)
         dish_ids = {}
         for d in b['dishes']:
             dish_ids[d['key']] = self._dish(branch, d, cats, secs)
@@ -137,6 +161,46 @@ class Command(AuditedCommand):
                 self._fail(f"attach {a['dish']}", err)
             else:
                 self.stats['attached'] += 1
+        self.cost_issues = []
+        for d in b['dishes']:
+            dish = DishRecipe.objects.filter(id=dish_ids.get(d['key'])).first() if dish_ids.get(d['key']) else None
+            for i in ((dish.cost_breakdown or {}).get('issues') or []) if dish else []:
+                self.cost_issues.append(f"{d['name_en']}: {i.get('sku')} {i.get('status')} — {i.get('detail')}")
+
+    def _conversion(self, c):
+        """Add the item's missing measure lines; never touch an existing one."""
+        sku = c['item_sku']
+        conv = ItemConversion.objects.filter(item_sku__iexact=sku).prefetch_related('lines__unit').first()
+        have = set()
+        lines = []
+        for ln in (conv.lines.all() if conv else []):
+            word = label_parts(ln.label)[1]
+            have.add(LABEL_UNIT_CODE.get((word or '').lower()))
+            lines.append({'label': ln.label, 'quantity': ln.quantity, 'unit': str(ln.unit_id) if ln.unit_id else None,
+                          'gram_equivalent': ln.gram_equivalent})
+        added = []
+        for ln in c['lines']:
+            code = LABEL_UNIT_CODE.get((label_parts(ln['label'])[1] or '').lower())
+            uid = self.units.get(ln['unit'])
+            if code is None or uid is None:
+                self._fail(f'conversion {sku}', f"can't read {ln['label']!r} = {ln['unit']!r}")
+                continue
+            if code in have:
+                continue
+            have.add(code)
+            lines.append({'label': ln['label'], 'quantity': ln['quantity'], 'unit': str(uid), 'gram_equivalent': None})
+            added.append(f"{ln['label']} = {ln['quantity']} {ln['unit']}")
+        if not added:
+            return
+        if conv:
+            _, err = self._call('patch', f'{API}/item-conversions/{conv.item_sku}/', {'lines': lines})
+        else:
+            _, err = self._call('post', f'{API}/item-conversions/', {'item_sku': sku, 'lines': lines})
+        if err:
+            self._fail(f'conversion {sku}', err)
+            return
+        self.stats['conversion_lines_added'] += len(added)
+        self.notes.append(f"conversion {sku}: added {', '.join(added)}")
 
     def _lists(self, branch, b):
         """The brand's own category + section lists (Brands screen semantics)."""
@@ -266,6 +330,10 @@ class Command(AuditedCommand):
             self.stdout.write(f'  {k:20} {v}')
         for n in self.notes:
             self.stdout.write(f'  note: {n}')
+        issues = getattr(self, 'cost_issues', [])
+        self.stdout.write(f'{len(issues)} costing issue(s) on the bundle dishes' + (':' if issues else '.'))
+        for i in issues:
+            self.stdout.write(f'  - {i}')
         if self.errors:
             self.stdout.write(self.style.ERROR(f'{len(self.errors)} error(s):'))
             for e in self.errors:

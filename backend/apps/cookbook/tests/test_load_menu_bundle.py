@@ -7,6 +7,7 @@ bundle makes no new versions.
 """
 import io
 import json
+from unittest import mock
 import tempfile
 from decimal import Decimal
 
@@ -155,3 +156,39 @@ class LoadMenuBundleTests(TestCase):
         self.assertEqual(group.options.get(name_en='Mango').price_delta, Decimal('0.900'))
         self.assertEqual(set(self.luma.menu_categories.values_list('name', flat=True)),
                          {'Carne X', 'Sides Shared (LumaT)'})      # the lists only grow
+
+    def _with_conversions(self, conversions):
+        with open(self.path, 'w', encoding='utf-8') as fh:
+            json.dump({**BUNDLE, 'conversions': conversions}, fh, ensure_ascii=False)
+
+    def test_conversions_only_add_lines_the_item_does_not_have(self):
+        from apps.cookbook.models import ItemConversion, ItemConversionLine, UnitScale
+        units = {u.code: u for u in UnitScale.objects.all()}
+        ice = ItemConversion.objects.create(item_sku='ICE')
+        ItemConversionLine.objects.create(item_conversion=ice, label='1 Cup', quantity=Decimal('200'), unit=units['g'])
+        self._with_conversions([{'item_sku': 'ICE', 'lines': [
+            {'label': '1 Cup', 'quantity': 248, 'unit': 'g'},     # hand-entered 200 g wins
+            {'label': '1 Pcs', 'quantity': 15, 'unit': 'g'}]},
+            {'item_sku': 'MINT', 'lines': [{'label': '1 Pcs', 'quantity': 0.18, 'unit': 'g'}]}])
+        with mock.patch('apps.cookbook.views.ItemConversionViewSet._sync', return_value={'ok': True}) as sync:
+            out = self._run('--commit')
+        self.assertNotIn('error', out.lower())
+        self.assertIn('conversion_lines_added 2', out)
+        self.assertEqual(sync.call_count, 2)          # a commit pushes like the screen does
+        got = {l.label: l.quantity for l in ItemConversion.objects.get(item_sku='ICE').lines.all()}
+        self.assertEqual(got, {'1 Cup': Decimal('200'), '1 Pcs': Decimal('15')})
+        self.assertTrue(ItemConversion.objects.filter(item_sku='MINT', lines__label='1 Pcs').exists())
+
+    def test_dry_run_conversions_neither_stay_nor_reach_inventory(self):
+        from apps.cookbook.models import ItemConversion
+        self._with_conversions([{'item_sku': 'MINT', 'lines': [{'label': '1 Pcs', 'quantity': 0.18, 'unit': 'g'}]}])
+        with mock.patch('apps.cookbook.publishing.sync_item_conversions') as push:
+            out = self._run()
+        self.assertIn('conversion_lines_added 1', out)
+        push.assert_not_called()
+        self.assertFalse(ItemConversion.objects.filter(item_sku='MINT').exists())
+
+    def test_reports_each_dish_costing_issue(self):
+        out = self._run()
+        self.assertIn('costing issue(s) on the bundle dishes', out)
+        self.assertIn('Fries: POTATO', out)      # not in the (empty) fake catalogue
