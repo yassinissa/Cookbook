@@ -161,6 +161,11 @@ class RecipeViewSetBase(
     """
     permission_classes = [IsAuthenticated]
     detail_serializer_class = None  # set by subclass
+    # The list is paged (25) and the app fetches every page in parallel: with
+    # no ORDER BY, Postgres may hand back overlapping pages, so some recipes
+    # showed twice and others never (Luma's drinks, 2026-12-02). `id` breaks
+    # name ties. OrderingFilter uses this when the request sends no ordering.
+    ordering = ['name_en', 'id']
 
     def get_queryset(self):
         """The list shows only current versions; archived revisions stay
