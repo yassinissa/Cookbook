@@ -80,8 +80,22 @@ the bundle).
 - `CORS_ALLOWED_ORIGINS` → `https://inventory.greenhillskw.co`
 - `CSRF_TRUSTED_ORIGINS` → `https://inventory.greenhillskw.co,https://inventory-api.greenhillskw.co`
 
+**`greenhill-email`** (inventory's Environment Group): `FRONTEND_URL` →
+`https://inventory.greenhillskw.co` (where the "View →" buttons in alert and
+digest emails point).
+
 **`greenhill-app`**: `VITE_API_URL` → `https://inventory-api.greenhillskw.co/api`
-then redeploy.
+then **Manual Deploy → Clear build cache & deploy**.
+
+Every address above is set in the dashboard only: both `render.yaml` files mark
+them `sync: false`, so a Blueprint sync never puts an old one back (inventory's
+were hard-coded in its `render.yaml` until 2026-12-08). As a safety net, both
+APIs' `config/settings/production.py` always allow their own `.onrender.com`
+and `greenhillskw.co` addresses (`OWN_API_HOSTS` / `OWN_APP_ORIGINS`), so a
+missing or stale dashboard value can't lock anyone out. Inventory's GRN
+stickers encode the app's full address in their QR: the in-app scanner reads
+any address, but a phone camera follows the old one — keep the old address
+alive until stickers printed before the switch are used up.
 
 ### 1d. Verify
 Log in on `https://cookbook.greenhillskw.co`, open a recipe + photo, load the

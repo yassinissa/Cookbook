@@ -55,6 +55,18 @@ CSRF_TRUSTED_ORIGINS = config(
     'CSRF_TRUSTED_ORIGINS', default=','.join(CORS_ALLOWED_ORIGINS), cast=Csv()
 )
 
+# ─── The company's own addresses ─────────────────────────────────────────────
+# Always allowed, on top of the env vars above, so the app keeps working if a
+# dashboard value is lost or not updated yet — on Render today and on
+# greenhillskw.co (DEPLOY_SELFHOST.md). A new host still only needs its
+# address added in the env vars.
+OWN_API_HOSTS = ['cookbook-api-do9z.onrender.com', 'cookbook-api.greenhillskw.co']
+OWN_APP_ORIGINS = ['https://cookbook-frontend-ggzu.onrender.com', 'https://cookbook.greenhillskw.co']
+ALLOWED_HOSTS = list(ALLOWED_HOSTS) + [h for h in OWN_API_HOSTS if h not in ALLOWED_HOSTS]
+CORS_ALLOWED_ORIGINS = list(CORS_ALLOWED_ORIGINS) + [o for o in OWN_APP_ORIGINS if o not in CORS_ALLOWED_ORIGINS]
+CSRF_TRUSTED_ORIGINS = list(CSRF_TRUSTED_ORIGINS) + [
+    o for o in OWN_APP_ORIGINS + [f'https://{h}' for h in OWN_API_HOSTS] if o not in CSRF_TRUSTED_ORIGINS]
+
 # ─── SECURITY HEADERS ────────────────────────────────────────────────────────
 # Render terminates TLS at its edge and forwards to gunicorn over plain HTTP —
 # without this Django thinks every request is insecure (secure-cookie + HSTS
