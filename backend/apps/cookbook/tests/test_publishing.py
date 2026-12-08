@@ -86,6 +86,7 @@ class DishPublishTests(APITestCase):
         self.client.force_authenticate(self.admin)
 
     def test_first_publish_posts_and_stores_the_id(self):
+        DishRecipe.objects.filter(pk=self.dish.pk).update(expected_waste_pct=Decimal('5.00'))
         fake = FakeClient()
         with patch_client(fake):
             r = self.client.post(f'/api/cookbook/dish-recipes/{self.dish.id}/publish/')
@@ -99,6 +100,7 @@ class DishPublishTests(APITestCase):
         self.assertEqual(payload['name_en'], 'Toum Dip')
         self.assertEqual(payload['brand'], 'salmiya')   # from branch_ref.slug
         self.assertEqual(payload['pos_item_name'], 'Toum Dip')
+        self.assertEqual(Decimal(payload['waste_pct']), Decimal('5'))   # for inventory's menu engineering cost
         self.assertEqual(payload['ingredients'], [
             {'item': 'itm-1', 'quantity': '500.000', 'unit': 'u-g'},
             {'item': 'itm-2', 'quantity': '180.000', 'unit': 'u-ml'},

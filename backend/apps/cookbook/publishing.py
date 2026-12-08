@@ -267,6 +267,9 @@ def publish_dish_recipe(recipe, *, client=None):
         'pos_item_name': recipe.pos_item_name or recipe.name_en,
         'notes': recipe.notes,
         'selling_price': str(recipe.selling_price) if recipe.selling_price is not None else None,
+        # Not used for deduction: inventory's menu engineering report adds it
+        # to its live ingredient cost so its food cost matches ours (no labour).
+        'waste_pct': str(recipe.expected_waste_pct or 0),
         'ingredients': lines,
     }
     try:
