@@ -6,13 +6,16 @@ button — no shortcuts, so brand/SKU/unit resolution behaves identically.
 Archived versions are never published.
 
 Dry-run by default; pass --commit to actually push. --include-stale also
-re-publishes dishes edited since their last publish; --exclude (repeatable)
-leaves a dish out by its English name.
+re-publishes dishes edited since their last publish; --refresh re-sends dishes
+that are published and unchanged since (same recipe, so only fields added to
+the publish payload later reach inventory — e.g. waste_pct, 2026-12-08);
+--exclude (repeatable) leaves a dish out by its English name.
 
 Usage:
     python manage.py publish_branch_dishes dine
     python manage.py publish_branch_dishes dine --commit
     python manage.py publish_branch_dishes sando --include-stale --exclude "Beef Slider" --commit
+    python manage.py publish_branch_dishes luma --refresh --commit
 """
 from django.core.management.base import CommandError
 
@@ -35,6 +38,9 @@ class Command(AuditedCommand):
         parser.add_argument('--commit', action='store_true', help='Actually publish (default: dry run).')
         parser.add_argument('--include-stale', action='store_true',
                             help='Also re-publish dishes edited since their last publish.')
+        parser.add_argument('--refresh', action='store_true',
+                            help='Also re-send dishes already published and unchanged since '
+                                 '(nothing new in the recipe; picks up newer publish fields such as waste %%).')
         parser.add_argument('--exclude', action='append', default=[], metavar='NAME',
                             help='Leave out this dish (English name). Repeatable.')
 
@@ -48,7 +54,9 @@ class Command(AuditedCommand):
         current = DishRecipe.objects.filter(branch_ref=branch, is_current=True).order_by('name_en')
         dishes = [d for d in current
                   if d.name_en.casefold() not in excluded
-                  and (not d.inventory_recipe_id or (opts['include_stale'] and _is_stale(d)))]
+                  and (not d.inventory_recipe_id
+                       or (opts['include_stale'] and _is_stale(d))
+                       or (opts['refresh'] and not _is_stale(d)))]
         self.stdout.write(f'{len(dishes)} dish(es) to publish for {branch.name_en} ({branch.slug})')
 
         if not opts['commit']:

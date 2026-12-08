@@ -112,6 +112,10 @@ class PublishBranchDishesTests(TestCase):
     def test_stale_and_exclude(self):
         self.assertEqual(self._published('--include-stale', '--exclude', 'held'), {'New', 'Edited'})
 
+    def test_refresh_resends_unchanged_published_dishes_only(self):
+        # Edited-but-unpublished work stays unpublished; only the clean copy is re-sent.
+        self.assertEqual(self._published('--refresh', '--exclude', 'new', '--exclude', 'held'), {'Clean'})
+
     def test_dry_run_publishes_nothing(self):
         with mock.patch('apps.cookbook.management.commands.publish_branch_dishes.publish_dish_recipe') as publish:
             out = _run('publish_branch_dishes', 'sando')
