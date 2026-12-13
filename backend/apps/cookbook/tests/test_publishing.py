@@ -169,7 +169,7 @@ class DishPublishTests(APITestCase):
         fake = FakeClient()
         with patch_client(fake):
             r = self.client.post(f'/api/cookbook/dish-recipes/{self.dish.id}/publish/')
-        self.assertEqual(r.status_code, 502)
+        self.assertEqual(r.status_code, 400)
         self.assertIn('branch', r.data['detail'].lower())
         self.assertEqual(fake.calls, [])   # never reached the platform
 
@@ -246,20 +246,20 @@ class ProductionPublishTests(APITestCase):
         self.assertEqual(payload['output_item'], 'itm-out')
         self.assertEqual(payload['output_qty'], '2.400')
 
-    def test_missing_output_item_is_502(self):
+    def test_missing_output_item_is_400(self):
         self.recipe.output_item_sku = 'PR-NOTREAL'
         self.recipe.save(update_fields=['output_item_sku'])
         with patch_client(FakeClient()):
             r = self.client.post(f'/api/cookbook/production-recipes/{self.recipe.id}/publish/')
-        self.assertEqual(r.status_code, 502)
+        self.assertEqual(r.status_code, 400)
         self.assertIn('PR-NOTREAL', r.data['detail'])
 
-    def test_unlinked_prep_kitchen_is_502(self):
+    def test_unlinked_prep_kitchen_is_400(self):
         self.pk.inventory_store_id = ''
         self.pk.save(update_fields=['inventory_store_id'])
         with patch_client(FakeClient()):
             r = self.client.post(f'/api/cookbook/production-recipes/{self.recipe.id}/publish/')
-        self.assertEqual(r.status_code, 502)
+        self.assertEqual(r.status_code, 400)
         self.assertIn('prep kitchen', r.data['detail'].lower())
 
 

@@ -25,7 +25,16 @@ from apps.integrations.inventory_client import InventoryClient, InventoryAPIErro
 
 class RecipePublishError(Exception):
     """The recipe could not be pushed — bad reference data, or the platform
-    rejected the payload. `args[0]` is a user-facing message."""
+    rejected the payload. `args[0]` is a user-facing message. Raised as-is it
+    means inventory-platform failed or refused the push (the view answers 502)."""
+
+
+class RecipeNotReady(RecipePublishError):
+    """The recipe itself needs fixing before it can be published (no branch,
+    no matching ingredients, a unit that can't convert to the stock unit, a
+    missing output item or unlinked prep kitchen). Nothing was sent to
+    inventory-platform; the view answers 400 so it isn't counted as a
+    server failure."""
 
 
 # Cookbook's UnitScale codes and inventory-platform's unit codes are the same
@@ -160,7 +169,7 @@ def _sync_units(client, units):
 
 def _raise_issues(issues):
     if issues:
-        raise RecipePublishError(
+        raise RecipeNotReady(
             'Not published. inventory-platform deducts stock in each item\'s stock unit, and '
             'these lines can\'t be converted to it, so POS sales would not deduct them:\n- '
             + '\n- '.join(issues))
@@ -241,7 +250,7 @@ def publish_dish_recipe(recipe, *, client=None):
     # can be published; there is no safe default.
     brand = getattr(recipe.branch_ref, 'slug', '') or ''
     if not brand:
-        raise RecipePublishError(
+        raise RecipeNotReady(
             'This dish has no branch set — link it to a branch (brand) before publishing, '
             'so its recipe and POS mappings don\'t collide with another brand\'s.')
 
@@ -256,7 +265,7 @@ def publish_dish_recipe(recipe, *, client=None):
                                      d.unit if d.unit_id else None)[3])
     _raise_issues([i for i in issues if i])
     if not lines:
-        raise RecipePublishError(
+        raise RecipeNotReady(
             'None of this recipe’s ingredients match an inventory item — nothing to publish.')
     warnings += _sync_units(client, units)
 
@@ -420,13 +429,13 @@ def publish_production_recipe(recipe, *, client=None):
 
     output_id = cat.sku_to_id.get(recipe.output_item_sku)
     if output_id is None:
-        raise RecipePublishError(
+        raise RecipeNotReady(
             f'The output item "{recipe.output_item_sku}" must exist on inventory-platform '
             f'before this recipe can be published.')
 
     prep_kitchen_id = getattr(recipe.prep_kitchen_ref, 'inventory_store_id', '') or ''
     if not prep_kitchen_id:
-        raise RecipePublishError(
+        raise RecipeNotReady(
             'This recipe’s prep kitchen is not linked to an inventory-platform store '
             '(set PrepKitchen.inventory_store_id).')
 
@@ -554,11 +563,11 @@ def publish_branch_prep_recipe(recipe, *, client=None):
 
     brand = getattr(recipe.branch_ref, 'slug', '') or ''
     if not brand:
-        raise RecipePublishError(
+        raise RecipeNotReady(
             'This branch prep recipe has no brand — choose which brand\'s restaurants make it.')
     output_id = cat.sku_to_id.get(recipe.output_item_sku)
     if output_id is None:
-        raise RecipePublishError(
+        raise RecipeNotReady(
             f'The output item "{recipe.output_item_sku}" must exist on inventory-platform '
             f'before this recipe can be published.')
 
@@ -569,7 +578,7 @@ def publish_branch_prep_recipe(recipe, *, client=None):
         issues.append(output_issue)
     _raise_issues(issues)
     if not lines:
-        raise RecipePublishError('Add at least one ingredient before publishing.')
+        raise RecipeNotReady('Add at least one ingredient before publishing.')
     if output_note:
         warnings.append(output_note)
     warnings += _sync_units(client, units)

@@ -93,7 +93,7 @@ class ProductionYieldTests(APITestCase):
 
     def test_no_conversion_refuses_and_sends_nothing(self):
         r, fake = self.publish('KG')                   # litres, kg stock, no density
-        self.assertEqual(r.status_code, 502)
+        self.assertEqual(r.status_code, 400)
         self.assertIn('Yield 5 Ltr of PR-SAUCE', r.data['detail'])
         self.assertEqual(fake.calls, [])
 

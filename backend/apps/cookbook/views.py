@@ -25,7 +25,7 @@ from .serializers import (
 )
 from .serializers.reference import PrepKitchenSerializer
 from .services import apply_cost
-from .publishing import RecipePublishError, publish_dish_recipe, publish_production_recipe
+from .publishing import RecipeNotReady, RecipePublishError, publish_dish_recipe, publish_production_recipe
 from .versioning import diff_recipes, diff_summary
 
 
@@ -248,10 +248,14 @@ class RecipeViewSetBase(
     def publish(self, request, pk=None):
         """Push this recipe to inventory-platform (POST first time, PATCH
         after). Ingredient/unit mismatches come back as `warnings`, not
-        failures; a hard failure is a 502 with the platform's message."""
+        failures. A recipe that needs fixing first (no branch, a unit that
+        can't convert, ...) is a 400; a failure on the platform's side is a
+        502 with its message."""
         recipe = self.get_object()
         try:
             result = self._publish_to_inventory(recipe)
+        except RecipeNotReady as e:
+            return Response({'detail': str(e)}, status=400)
         except RecipePublishError as e:
             return Response({'detail': str(e)}, status=502)
         self._log_published(recipe, request)
