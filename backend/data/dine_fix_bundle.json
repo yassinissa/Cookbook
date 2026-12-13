@@ -1,0 +1,270 @@
+{
+ "branch": "dine",
+ "categories": [
+  {
+   "name": "Dip & Hamsa",
+   "name_ar": "حمسات و تغميسات"
+  },
+  {
+   "name": "Magic Carpet Flatbread",
+   "name_ar": "مشروحات بساط الريح"
+  }
+ ],
+ "sections": [
+  "Appetizer"
+ ],
+ "conversions": [
+  {
+   "item_sku": "B145",
+   "lines": [
+    {
+     "label": "1 Pc",
+     "quantity": 0.12,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "item_sku": "B547",
+   "lines": [
+    {
+     "label": "1 Pc",
+     "quantity": 0.25,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "item_sku": "B528",
+   "lines": [
+    {
+     "label": "1 Pc",
+     "quantity": 2,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "item_sku": "B584",
+   "lines": [
+    {
+     "label": "1 Pc",
+     "quantity": 2,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "item_sku": "B26",
+   "lines": [
+    {
+     "label": "1 Ts",
+     "quantity": 1.01,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "item_sku": "B1096",
+   "lines": [
+    {
+     "label": "1 Ts",
+     "quantity": 4.6,
+     "unit": "g"
+    }
+   ]
+  }
+ ],
+ "dishes": [
+  {
+   "key": "Labna Sour",
+   "name_en": "Labna Sour",
+   "name_ar": "لبنه بالحامض و دبس الرمان",
+   "pos_item_name": "Labna Sour/لبنـــه بالحامـــض و دبـــس الرمـــان",
+   "selling_price": 1.7,
+   "category": "Dip & Hamsa",
+   "category_ar": "حمسات و تغميسات",
+   "section": "Appetizer",
+   "prep_time_minutes": 3,
+   "expected_waste_pct": 1.0,
+   "include_labor_cost": true,
+   "taste_profile": "",
+   "notes": "Imported from the Dine cook book (sheet of 2026-12-13). Sheet recipe code 816.95; sheet items cost 0.116 KWD.",
+   "ingredients": [
+    {
+     "order": 1,
+     "item_sku": "B138",
+     "item_name_snapshot": "Lebna",
+     "prep_note": "Labneh President (10 Tbs = 170 g)",
+     "quantity": 170.0,
+     "unit": "g"
+    },
+    {
+     "order": 2,
+     "item_sku": "B540",
+     "item_name_snapshot": "Pomegranate Molasses",
+     "prep_note": "Roman Syrup (2 Ts = 12 g)",
+     "quantity": 2,
+     "unit": "Ts"
+    },
+    {
+     "order": 3,
+     "item_sku": "B597",
+     "item_name_snapshot": "Mint Leaves Dry",
+     "prep_note": "Dry Mint (1/4 Ts)",
+     "quantity": 0.25,
+     "unit": "Ts"
+    },
+    {
+     "order": 4,
+     "item_sku": "B341",
+     "item_name_snapshot": "Olive Oil Spanish",
+     "prep_note": "Olive Oil (1 Ts)",
+     "quantity": 1.0,
+     "unit": "Ts"
+    },
+    {
+     "order": 5,
+     "item_sku": "B501",
+     "item_name_snapshot": "Pomegranate Fruit",
+     "prep_note": "Pomegranate Seeds (1 Ts = 10 pc)",
+     "quantity": 1.0,
+     "unit": "Ts"
+    },
+    {
+     "order": 6,
+     "item_sku": "B674",
+     "item_name_snapshot": "Mint Leaves",
+     "prep_note": "Mint Sprig (1 pc)",
+     "quantity": 1.0,
+     "unit": "Pc"
+    }
+   ],
+   "steps": [
+    {
+     "step_number": 1,
+     "instruction": "Take a mixing bowl, add 10 tablespoons of labneh, add dry mint, add Roman syrup and mix all the ingredients well."
+    },
+    {
+     "step_number": 2,
+     "instruction": "Take a round serving bowl and transfer the mixed labneh into the mold."
+    },
+    {
+     "step_number": 3,
+     "instruction": "Garnish with 10 pomegranate slices, top with olive oil and a sprig of mint."
+    }
+   ],
+   "sheet_items_cost": 0.11567075146198831
+  },
+  {
+   "key": "Onion Cheese Flat Bread",
+   "name_en": "Onion Cheese Flat Bread",
+   "name_ar": "مشروحة البصل والجبن",
+   "pos_item_name": "Onion Cheese Flat Bread/مشروحة البصل والجبن",
+   "selling_price": 2.95,
+   "category": "Magic Carpet Flatbread",
+   "category_ar": "مشروحات بساط الريح",
+   "section": "Appetizer",
+   "prep_time_minutes": 3,
+   "expected_waste_pct": 1.0,
+   "include_labor_cost": true,
+   "taste_profile": "",
+   "notes": "Imported from the Dine cook book (sheet of 2026-12-13). Sheet recipe code 1498.45; sheet items cost 0.669 KWD.",
+   "ingredients": [
+    {
+     "order": 1,
+     "item_sku": "B1250",
+     "item_name_snapshot": "Dough Fatayer White",
+     "prep_note": "Pizza Dough (200 g)",
+     "quantity": 200.0,
+     "unit": "g"
+    },
+    {
+     "order": 2,
+     "item_sku": "B366",
+     "item_name_snapshot": "White Sauce",
+     "prep_note": "White Sauce (1 Tbs = 35-40 g)",
+     "quantity": 37.5,
+     "unit": "ml"
+    },
+    {
+     "order": 3,
+     "item_sku": "B524",
+     "item_name_snapshot": "Cheese Mozzarella Block Fz",
+     "prep_note": "Mozzarella Cheese (8 Tbs = 80 g)",
+     "quantity": 80.0,
+     "unit": "g"
+    },
+    {
+     "order": 4,
+     "item_sku": "B1878",
+     "item_name_snapshot": "Caramelized Onion",
+     "prep_note": "Caramelized Onion (40 g)",
+     "quantity": 40.0,
+     "unit": "g"
+    },
+    {
+     "order": 5,
+     "item_sku": "B804",
+     "item_name_snapshot": "Cheese Parmesan Powder",
+     "prep_note": "Parmesan Cheese Powder (1 Tbs = 10 g)",
+     "quantity": 10.0,
+     "unit": "g"
+    },
+    {
+     "order": 6,
+     "item_sku": "B34",
+     "item_name_snapshot": "Cheese Baffalo Mozarella Fz",
+     "prep_note": "Buffalo Mozzarella Cheese (20 g)",
+     "quantity": 20.0,
+     "unit": "g"
+    },
+    {
+     "order": 7,
+     "item_sku": "B151",
+     "item_name_snapshot": "Tomato Cherry",
+     "prep_note": "Cherry Tomato Half Cut (3 pieces)",
+     "quantity": 3.0,
+     "unit": "Pc"
+    },
+    {
+     "order": 8,
+     "item_sku": "B110",
+     "item_name_snapshot": "Basil Leaves Fz",
+     "prep_note": "Basil Leaves (3 pieces)",
+     "quantity": 3.0,
+     "unit": "Pc"
+    },
+    {
+     "order": 9,
+     "item_sku": "B341",
+     "item_name_snapshot": "Olive Oil Spanish",
+     "prep_note": "Olive Oil (1 Ts)",
+     "quantity": 1.0,
+     "unit": "Ts"
+    }
+   ],
+   "steps": [
+    {
+     "step_number": 1,
+     "instruction": "Take 250 grams of pizza dough, roll it into a long shape."
+    },
+    {
+     "step_number": 2,
+     "instruction": "Take aluminum foil, place the flat bread on aluminum foil. Spread the white sauce on the bread, add the mozzarella cheese (80 g), add the caramelized onions (40 g), add the Parmesan cheese powder (10 g), add the buffalo mozzarella cheese (20 g) and bake in the oven (180 C) for 3 minutes."
+    },
+    {
+     "step_number": 3,
+     "instruction": "Apply olive oil on the edge of the flatbread, cut into 7 pieces and place on a wooden tray."
+    },
+    {
+     "step_number": 4,
+     "instruction": "Garnish: top with half cut grilled cherry tomatoes (3 pieces) and basil leaves."
+    }
+   ],
+   "sheet_items_cost": 0.6688807859569142
+  }
+ ],
+ "groups": [],
+ "attach": []
+}

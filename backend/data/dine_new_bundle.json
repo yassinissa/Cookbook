@@ -2217,8 +2217,8 @@
      "item_sku": "B540",
      "item_name_snapshot": "Pomegranate Molasses",
      "prep_note": "Roman Syrup (2 Ts = 12 g)",
-     "quantity": 12.0,
-     "unit": "g"
+     "quantity": 2,
+     "unit": "Ts"
     },
     {
      "order": 3,
@@ -3062,7 +3062,7 @@
      "item_name_snapshot": "White Sauce",
      "prep_note": "White Sauce (1 Tbs = 35-40 g)",
      "quantity": 37.5,
-     "unit": "g"
+     "unit": "ml"
     },
     {
      "order": 3,
