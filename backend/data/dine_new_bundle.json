@@ -1,0 +1,3249 @@
+{
+ "branch": "dine",
+ "categories": [
+  {
+   "name": "Summer To Winter",
+   "name_ar": "بين الصيف و الشتاء"
+  },
+  {
+   "name": "Home Sweet Home",
+   "name_ar": "أطباق بيتنا"
+  },
+  {
+   "name": "Fried With Friends",
+   "name_ar": "مقالي مع الأصدقاء"
+  },
+  {
+   "name": "Cheeeeese",
+   "name_ar": "صواني الأجبان"
+  },
+  {
+   "name": "Dip & Hamsa",
+   "name_ar": "حمسات و تغميسات"
+  },
+  {
+   "name": "Egg Of The Day",
+   "name_ar": "بيض إشراقة الصباح"
+  },
+  {
+   "name": "Magic Carpet Flatbread",
+   "name_ar": "مشروحات بساط الريح"
+  }
+ ],
+ "sections": [
+  "Appetizer",
+  "Arabic",
+  "Breakfast"
+ ],
+ "conversions": [
+  {
+   "item_sku": "B107",
+   "lines": [
+    {
+     "label": "1 Tbs",
+     "quantity": 9.37,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "item_sku": "B110",
+   "lines": [
+    {
+     "label": "1 Ts",
+     "quantity": 0.44,
+     "unit": "g"
+    },
+    {
+     "label": "1 Pc",
+     "quantity": 0.5,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "item_sku": "B1127",
+   "lines": [
+    {
+     "label": "1 Tbs",
+     "quantity": 15.0,
+     "unit": "ml"
+    }
+   ]
+  },
+  {
+   "item_sku": "B1184",
+   "lines": [
+    {
+     "label": "1 Tbs",
+     "quantity": 15.0,
+     "unit": "ml"
+    }
+   ]
+  },
+  {
+   "item_sku": "B13",
+   "lines": [
+    {
+     "label": "1 Ts",
+     "quantity": 2.32,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "item_sku": "B131",
+   "lines": [
+    {
+     "label": "1 Ts",
+     "quantity": 2.32,
+     "unit": "g"
+    },
+    {
+     "label": "1 Pinch",
+     "quantity": 0.15,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "item_sku": "B138",
+   "lines": [
+    {
+     "label": "1 Tbs",
+     "quantity": 15.0,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "item_sku": "B141",
+   "lines": [
+    {
+     "label": "1 Tbs",
+     "quantity": 14.2,
+     "unit": "g"
+    },
+    {
+     "label": "1 Ts",
+     "quantity": 4.734,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "item_sku": "B143",
+   "lines": [
+    {
+     "label": "1 Ts",
+     "quantity": 3.1,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "item_sku": "B144",
+   "lines": [
+    {
+     "label": "1 Ts",
+     "quantity": 3.1,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "item_sku": "B146",
+   "lines": [
+    {
+     "label": "1 Tbs",
+     "quantity": 6.0,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "item_sku": "B151",
+   "lines": [
+    {
+     "label": "1 Pc",
+     "quantity": 12.0,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "item_sku": "B157",
+   "lines": [
+    {
+     "label": "1 Ts",
+     "quantity": 2.72,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "item_sku": "B17",
+   "lines": [
+    {
+     "label": "1 Ts",
+     "quantity": 2.0,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "item_sku": "B1878",
+   "lines": [
+    {
+     "label": "1 Tbs",
+     "quantity": 20.0,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "item_sku": "B1980",
+   "lines": [
+    {
+     "label": "1 Tbs",
+     "quantity": 15.0,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "item_sku": "B2018",
+   "lines": [
+    {
+     "label": "1 Ts",
+     "quantity": 1.0,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "item_sku": "B206",
+   "lines": [
+    {
+     "label": "1 Pinch",
+     "quantity": 0.04,
+     "unit": "g"
+    },
+    {
+     "label": "1 Ts",
+     "quantity": 0.68,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "item_sku": "B2147",
+   "lines": [
+    {
+     "label": "1 Tbs",
+     "quantity": 15.0,
+     "unit": "ml"
+    }
+   ]
+  },
+  {
+   "item_sku": "B2208",
+   "lines": [
+    {
+     "label": "1 Tbs",
+     "quantity": 11.0,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "item_sku": "B234",
+   "lines": [
+    {
+     "label": "1 Ts",
+     "quantity": 3.0,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "item_sku": "B250",
+   "lines": [
+    {
+     "label": "1 Ts",
+     "quantity": 2.0,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "item_sku": "B28",
+   "lines": [
+    {
+     "label": "1 Ts",
+     "quantity": 2.12,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "item_sku": "B282",
+   "lines": [
+    {
+     "label": "1 Pc",
+     "quantity": 10.0,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "item_sku": "B288",
+   "lines": [
+    {
+     "label": "1 Ts",
+     "quantity": 1.67,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "item_sku": "B298",
+   "lines": [
+    {
+     "label": "1 Ts",
+     "quantity": 2.0,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "item_sku": "B314",
+   "lines": [
+    {
+     "label": "1 Tbs",
+     "quantity": 7.0,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "item_sku": "B341",
+   "lines": [
+    {
+     "label": "1 Tbs",
+     "quantity": 15.0,
+     "unit": "ml"
+    },
+    {
+     "label": "1 Ts",
+     "quantity": 5.0,
+     "unit": "ml"
+    }
+   ]
+  },
+  {
+   "item_sku": "B342",
+   "lines": [
+    {
+     "label": "1 Tbs",
+     "quantity": 10.0,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "item_sku": "B379",
+   "lines": [
+    {
+     "label": "1 Ts",
+     "quantity": 2.12,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "item_sku": "B4",
+   "lines": [
+    {
+     "label": "1 Pinch",
+     "quantity": 0.36,
+     "unit": "g"
+    },
+    {
+     "label": "1 Ts",
+     "quantity": 5.72,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "item_sku": "B429",
+   "lines": [
+    {
+     "label": "1 Tbs",
+     "quantity": 12.6,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "item_sku": "B43",
+   "lines": [
+    {
+     "label": "1 Ts",
+     "quantity": 3.1,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "item_sku": "B485",
+   "lines": [
+    {
+     "label": "1 Ts",
+     "quantity": 5.0,
+     "unit": "ml"
+    }
+   ]
+  },
+  {
+   "item_sku": "B501",
+   "lines": [
+    {
+     "label": "1 Ts",
+     "quantity": 5.0,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "item_sku": "B533",
+   "lines": [
+    {
+     "label": "1 Tbs",
+     "quantity": 10.0,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "item_sku": "B540",
+   "lines": [
+    {
+     "label": "1 Ts",
+     "quantity": 5.0,
+     "unit": "ml"
+    }
+   ]
+  },
+  {
+   "item_sku": "B548",
+   "lines": [
+    {
+     "label": "1 Tbs",
+     "quantity": 2.5,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "item_sku": "B578",
+   "lines": [
+    {
+     "label": "1 Ts",
+     "quantity": 2.0,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "item_sku": "B597",
+   "lines": [
+    {
+     "label": "1 Ts",
+     "quantity": 1.0,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "item_sku": "B61",
+   "lines": [
+    {
+     "label": "1 Pinch",
+     "quantity": 0.17,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "item_sku": "B627",
+   "lines": [
+    {
+     "label": "1 Pc",
+     "quantity": 52.0,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "item_sku": "B674",
+   "lines": [
+    {
+     "label": "1 Pc",
+     "quantity": 0.18,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "item_sku": "B694",
+   "lines": [
+    {
+     "label": "1 Ts",
+     "quantity": 2.32,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "item_sku": "B72",
+   "lines": [
+    {
+     "label": "1 Ts",
+     "quantity": 3.67,
+     "unit": "g"
+    },
+    {
+     "label": "1 Tbs",
+     "quantity": 11.0,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "item_sku": "B75",
+   "lines": [
+    {
+     "label": "1 Tbs",
+     "quantity": 14.0,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "item_sku": "B78",
+   "lines": [
+    {
+     "label": "1 Ts",
+     "quantity": 3.2,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "item_sku": "B8",
+   "lines": [
+    {
+     "label": "1 Ts",
+     "quantity": 5.04,
+     "unit": "ml"
+    }
+   ]
+  },
+  {
+   "item_sku": "B818",
+   "lines": [
+    {
+     "label": "1 Tbs",
+     "quantity": 15.0,
+     "unit": "ml"
+    }
+   ]
+  },
+  {
+   "item_sku": "B821",
+   "lines": [
+    {
+     "label": "1 Tbs",
+     "quantity": 15.0,
+     "unit": "ml"
+    }
+   ]
+  },
+  {
+   "item_sku": "B864",
+   "lines": [
+    {
+     "label": "1 Tbs",
+     "quantity": 14.0,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "item_sku": "B887",
+   "lines": [
+    {
+     "label": "1 Ts",
+     "quantity": 6.135,
+     "unit": "g"
+    }
+   ]
+  }
+ ],
+ "dishes": [
+  {
+   "key": "Passion Fruit Mojito",
+   "name_en": "Passion Fruit Mojito",
+   "name_ar": "موهيتو فاكهة العاطفة",
+   "pos_item_name": "Passion Fruit Mojito/موهيتو فاكهة العاطفة",
+   "selling_price": 2.75,
+   "category": "Summer To Winter",
+   "category_ar": "بين الصيف و الشتاء",
+   "section": "Appetizer",
+   "prep_time_minutes": 3,
+   "expected_waste_pct": 1.0,
+   "include_labor_cost": true,
+   "taste_profile": "",
+   "notes": "Imported from the Dine cook book (sheet of 2026-12-13). Sheet recipe code 750.75; sheet items cost 0.422 KWD.",
+   "ingredients": [
+    {
+     "order": 1,
+     "item_sku": "B2174",
+     "item_name_snapshot": "Syrup Passion Fruit",
+     "prep_note": "",
+     "quantity": 40.0,
+     "unit": "ml"
+    },
+    {
+     "order": 2,
+     "item_sku": "B45",
+     "item_name_snapshot": "Syrup Mojito Wild Mint",
+     "prep_note": "",
+     "quantity": 10.0,
+     "unit": "ml"
+    },
+    {
+     "order": 3,
+     "item_sku": "B1954",
+     "item_name_snapshot": "Fresh Lime Juice",
+     "prep_note": "",
+     "quantity": 40.0,
+     "unit": "ml"
+    },
+    {
+     "order": 4,
+     "item_sku": "B1978",
+     "item_name_snapshot": "Orange Juice",
+     "prep_note": "",
+     "quantity": 80.0,
+     "unit": "ml"
+    },
+    {
+     "order": 5,
+     "item_sku": "B167",
+     "item_name_snapshot": "Soft Drinks Sprite",
+     "prep_note": "(200 ml)",
+     "quantity": 1.0,
+     "unit": "EA"
+    },
+    {
+     "order": 6,
+     "item_sku": "B1985",
+     "item_name_snapshot": "Passion Fruit Pulp",
+     "prep_note": "",
+     "quantity": 1.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 7,
+     "item_sku": "B674",
+     "item_name_snapshot": "Mint Leaves",
+     "prep_note": "(1 Sprig)",
+     "quantity": 2.0,
+     "unit": "g"
+    },
+    {
+     "order": 8,
+     "item_sku": "B503",
+     "item_name_snapshot": "Lemon Green Small",
+     "prep_note": "Wheel (2 Pcs)",
+     "quantity": 10.0,
+     "unit": "g"
+    }
+   ],
+   "steps": [
+    {
+     "step_number": 1,
+     "instruction": "Add Passion Fruit Syrup, Mojito Wild Mint Syrup, In to Glass Jar."
+    },
+    {
+     "step_number": 2,
+     "instruction": "Add Fresh Lime Juice, Add Orange Juice Then Stir."
+    },
+    {
+     "step_number": 3,
+     "instruction": "Add Ice, Passion Fruit Pulp And Sprite Then Stir."
+    },
+    {
+     "step_number": 4,
+     "instruction": "Top With Two Sliced Of Lime Wheel."
+    },
+    {
+     "step_number": 5,
+     "instruction": "Top With Mint Sprig. Serving Piece: Cold Glass Jar"
+    }
+   ],
+   "sheet_items_cost": 0.4219833333333334
+  },
+  {
+   "key": "Molokhyia",
+   "name_en": "Molokhyia",
+   "name_ar": "مولوخية",
+   "pos_item_name": "Molokhyia/مولوخيـــة",
+   "selling_price": 3.2,
+   "category": "Home Sweet Home",
+   "category_ar": "أطباق بيتنا",
+   "section": "Arabic",
+   "prep_time_minutes": 7,
+   "expected_waste_pct": 1.0,
+   "include_labor_cost": true,
+   "taste_profile": "",
+   "notes": "Imported from the Dine cook book (sheet of 2026-12-13). Sheet recipe code 2505.2; sheet items cost 1.34 KWD.",
+   "ingredients": [
+    {
+     "order": 1,
+     "item_sku": "B1959",
+     "item_name_snapshot": "Chicken Grilled",
+     "prep_note": "(Bresth & Thigh)",
+     "quantity": 110.0,
+     "unit": "g"
+    },
+    {
+     "order": 2,
+     "item_sku": "B1127",
+     "item_name_snapshot": "Quzi Marination",
+     "prep_note": "",
+     "quantity": 1.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 3,
+     "item_sku": "B1404",
+     "item_name_snapshot": "Molokhya Minced Fz",
+     "prep_note": "",
+     "quantity": 200.0,
+     "unit": "g"
+    },
+    {
+     "order": 4,
+     "item_sku": "B342",
+     "item_name_snapshot": "Onion Red",
+     "prep_note": "Minced",
+     "quantity": 2.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 5,
+     "item_sku": "B864",
+     "item_name_snapshot": "Pure Ghee",
+     "prep_note": "",
+     "quantity": 2.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 6,
+     "item_sku": "B1980",
+     "item_name_snapshot": "Garlic Minced",
+     "prep_note": "",
+     "quantity": 1.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 7,
+     "item_sku": "B2147",
+     "item_name_snapshot": "Water",
+     "prep_note": "",
+     "quantity": 500.0,
+     "unit": "ml"
+    },
+    {
+     "order": 8,
+     "item_sku": "B1096",
+     "item_name_snapshot": "Baking Soda",
+     "prep_note": "",
+     "quantity": 0.125,
+     "unit": "Ts"
+    },
+    {
+     "order": 9,
+     "item_sku": "B282",
+     "item_name_snapshot": "Maggi Chicken Stock",
+     "prep_note": "",
+     "quantity": 1.0,
+     "unit": "Pc"
+    },
+    {
+     "order": 10,
+     "item_sku": "B4",
+     "item_name_snapshot": "Salt",
+     "prep_note": "",
+     "quantity": 1.0,
+     "unit": "Pinch"
+    },
+    {
+     "order": 11,
+     "item_sku": "B864",
+     "item_name_snapshot": "Pure Ghee",
+     "prep_note": "(For Tasha)",
+     "quantity": 1.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 12,
+     "item_sku": "B1980",
+     "item_name_snapshot": "Garlic Minced",
+     "prep_note": "(For Tasha)",
+     "quantity": 1.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 13,
+     "item_sku": "B17",
+     "item_name_snapshot": "Coriander Powder",
+     "prep_note": "(For Tasha)",
+     "quantity": 0.5,
+     "unit": "Ts"
+    },
+    {
+     "order": 14,
+     "item_sku": "B342",
+     "item_name_snapshot": "Onion Red",
+     "prep_note": "(Fine Julienne)",
+     "quantity": 30.0,
+     "unit": "g"
+    },
+    {
+     "order": 15,
+     "item_sku": "B8",
+     "item_name_snapshot": "Vinegar White",
+     "prep_note": "",
+     "quantity": 0.125,
+     "unit": "Ts"
+    },
+    {
+     "order": 16,
+     "item_sku": "B578",
+     "item_name_snapshot": "Sumaq Powder",
+     "prep_note": "",
+     "quantity": 0.25,
+     "unit": "Ts"
+    },
+    {
+     "order": 17,
+     "item_sku": "B2018",
+     "item_name_snapshot": "Parsley Chopped",
+     "prep_note": "",
+     "quantity": 1.0,
+     "unit": "Ts"
+    },
+    {
+     "order": 18,
+     "item_sku": "B1197",
+     "item_name_snapshot": "Rice Sharyia",
+     "prep_note": "",
+     "quantity": 250.0,
+     "unit": "g"
+    }
+   ],
+   "steps": [
+    {
+     "step_number": 1,
+     "instruction": "Grill Chicken For 4–5 Minutes Until Internal Temperature Reaches 74°C (165°F)."
+    },
+    {
+     "step_number": 2,
+     "instruction": "Place A Pot Over Medium Heat."
+    },
+    {
+     "step_number": 3,
+     "instruction": "Add Pure Ghee (2 Tbsp) And Red Onion (2 Tbsp)."
+    },
+    {
+     "step_number": 4,
+     "instruction": "Sauté Until Golden Brown."
+    },
+    {
+     "step_number": 5,
+     "instruction": "Add Minced Garlic (1 Tbsp) And Sauté Briefly."
+    },
+    {
+     "step_number": 6,
+     "instruction": "Add Hot Water (500 ml) And Bring To A Boil."
+    },
+    {
+     "step_number": 7,
+     "instruction": "Add Cooked Molokhia (200 g) And Stir Well."
+    },
+    {
+     "step_number": 8,
+     "instruction": "Add Maggi Cubes (10g), Baking Soda (⅛ Tsp)."
+    },
+    {
+     "step_number": 9,
+     "instruction": "And A Pinch Of Salt.Stir Until Well Combined. (For Tempering Spices Or Tasha)"
+    },
+    {
+     "step_number": 10,
+     "instruction": "In A Separate Pan, Heat Ghee (1 Tbsp) And Sauté Minced Garlic (1 Tsp)."
+    },
+    {
+     "step_number": 11,
+     "instruction": "Add Ground Coriander (½ Tsp) And Stir Briefly. (About 30-45 Sec.)"
+    },
+    {
+     "step_number": 12,
+     "instruction": "Pour The Hot Tempering Into The Molokhia, Stir Well, And Turn Off The Heat."
+    },
+    {
+     "step_number": 13,
+     "instruction": "Pour The Molokhia Into The Serving Dish."
+    },
+    {
+     "step_number": 14,
+     "instruction": "Cut The Grilled Chicken Into Pieces And Place Over The Molokhia."
+    },
+    {
+     "step_number": 15,
+     "instruction": "Prepare Onion With Sumac And Parsley."
+    },
+    {
+     "step_number": 16,
+     "instruction": "And Serve In A Separate Ramekin Alongside."
+    },
+    {
+     "step_number": 17,
+     "instruction": "Serve With Rice On The Side."
+    }
+   ],
+   "sheet_items_cost": 1.3404110368949773
+  },
+  {
+   "key": "Eggplant & Egg",
+   "name_en": "Eggplant & Egg",
+   "name_ar": "باذنجان بالبيض",
+   "pos_item_name": "Eggplant & Egg/باذنجـــان بالبيــــــض",
+   "selling_price": 2.15,
+   "category": "Fried With Friends",
+   "category_ar": "مقالي مع الأصدقاء",
+   "section": "Appetizer",
+   "prep_time_minutes": 3,
+   "expected_waste_pct": 1.0,
+   "include_labor_cost": true,
+   "taste_profile": "",
+   "notes": "Imported from the Dine cook book (sheet of 2026-12-13). Sheet recipe code 1515.275; sheet items cost 0.318 KWD.",
+   "ingredients": [
+    {
+     "order": 1,
+     "item_sku": "B627",
+     "item_name_snapshot": "Eggs Medium Brown",
+     "prep_note": "Egg Brown (1 pc)",
+     "quantity": 1.0,
+     "unit": "Pc"
+    },
+    {
+     "order": 2,
+     "item_sku": "B685",
+     "item_name_snapshot": "Eggplant Round Big",
+     "prep_note": "Eggplant Round (90-100 g)",
+     "quantity": 95.0,
+     "unit": "g"
+    },
+    {
+     "order": 3,
+     "item_sku": "B342",
+     "item_name_snapshot": "Onion Red",
+     "prep_note": "Red Onion Chopped (2 Tbs)",
+     "quantity": 2.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 4,
+     "item_sku": "B4",
+     "item_name_snapshot": "Salt",
+     "prep_note": "Salt (1/4 Ts)",
+     "quantity": 0.25,
+     "unit": "Ts"
+    },
+    {
+     "order": 5,
+     "item_sku": "B131",
+     "item_name_snapshot": "Black Pepper Whole",
+     "prep_note": "Black Pepper (1/8 Ts)",
+     "quantity": 0.125,
+     "unit": "Ts"
+    },
+    {
+     "order": 6,
+     "item_sku": "B694",
+     "item_name_snapshot": "Paprika Chilli Powder",
+     "prep_note": "Paprika Powder (1/8 Ts)",
+     "quantity": 0.125,
+     "unit": "Ts"
+    },
+    {
+     "order": 7,
+     "item_sku": "B28",
+     "item_name_snapshot": "Curry Madras",
+     "prep_note": "Curry Powder (1/4 Ts)",
+     "quantity": 0.25,
+     "unit": "Ts"
+    },
+    {
+     "order": 8,
+     "item_sku": "B78",
+     "item_name_snapshot": "Turmeric Powder",
+     "prep_note": "Turmeric Powder (1/8 Ts)",
+     "quantity": 0.125,
+     "unit": "Ts"
+    },
+    {
+     "order": 9,
+     "item_sku": "B379",
+     "item_name_snapshot": "Cumin Powder",
+     "prep_note": "Cumin Powder (1/4 Ts)",
+     "quantity": 0.25,
+     "unit": "Ts"
+    },
+    {
+     "order": 10,
+     "item_sku": "B548",
+     "item_name_snapshot": "Coriander Leaves",
+     "prep_note": "Fresh Coriander (1 Tbs)",
+     "quantity": 1.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 11,
+     "item_sku": "B141",
+     "item_name_snapshot": "Butter",
+     "prep_note": "Butter Lurpak (3 Tbs)",
+     "quantity": 3.0,
+     "unit": "Tbs"
+    }
+   ],
+   "steps": [
+    {
+     "step_number": 1,
+     "instruction": "Take a round eggplant and cut 3 pieces into rings. Run a knife through the inside of the ring and pull it out. Fry the eggplant ring and keep aside."
+    },
+    {
+     "step_number": 2,
+     "instruction": "Chopped the inside part of the eggplant and put it in a mixing bowl. Add chopped onions, salt, black pepper, paprika powder, turmeric powder, cumin powder, curry powder, fresh coriander and add 2 Tbs butter to the pan and fry on low flame for 2 minutes."
+    },
+    {
+     "step_number": 3,
+     "instruction": "Transfer to a mixing bowl, add 1 piece of brown egg and beat well."
+    },
+    {
+     "step_number": 4,
+     "instruction": "Place the pan on low heat, add 1 tablespoon of butter. When the butter is hot, place the fried eggplant rings in the pan. Add the eggplant mixture to the ring and fry on low flame for 2 minutes on both sides."
+    },
+    {
+     "step_number": 5,
+     "instruction": "When the color turns light brown, remove from heat and transfer to a round serving bowl."
+    },
+    {
+     "step_number": 6,
+     "instruction": "Garnish: chopped fresh coriander on top."
+    }
+   ],
+   "sheet_items_cost": 0.3178416988422036
+  },
+  {
+   "key": "Cheese Plater 1",
+   "name_en": "Cheese Plater 1",
+   "name_ar": "1 تشيز بلاتر",
+   "pos_item_name": "Cheese Plater 1/1 تشيـــز بلاتـــر",
+   "selling_price": 15.2,
+   "category": "Cheeeeese",
+   "category_ar": "صواني الأجبان",
+   "section": "Appetizer",
+   "prep_time_minutes": 10,
+   "expected_waste_pct": 1.0,
+   "include_labor_cost": true,
+   "taste_profile": "",
+   "notes": "Imported from the Dine cook book (sheet of 2026-12-13). Sheet recipe code 1604.7; sheet items cost 5.009 KWD.",
+   "ingredients": [
+    {
+     "order": 1,
+     "item_sku": "B798",
+     "item_name_snapshot": "Grape Red",
+     "prep_note": "Black Grapes (90-100 g)",
+     "quantity": 95.0,
+     "unit": "g"
+    },
+    {
+     "order": 2,
+     "item_sku": "B638",
+     "item_name_snapshot": "Currant Red",
+     "prep_note": "Redcurrant (30 g)",
+     "quantity": 30.0,
+     "unit": "g"
+    },
+    {
+     "order": 3,
+     "item_sku": "B383",
+     "item_name_snapshot": "Rasberry Fresh",
+     "prep_note": "Raspberry (2 pc = 12 g)",
+     "quantity": 12.0,
+     "unit": "g"
+    },
+    {
+     "order": 4,
+     "item_sku": "B396",
+     "item_name_snapshot": "Blackberry Fresh",
+     "prep_note": "Blackberries (2 pc = 15 g)",
+     "quantity": 15.0,
+     "unit": "g"
+    },
+    {
+     "order": 5,
+     "item_sku": "B1063",
+     "item_name_snapshot": "Physalis Fz",
+     "prep_note": "Physalis (2 pc = 10 g)",
+     "quantity": 10.0,
+     "unit": "g"
+    },
+    {
+     "order": 6,
+     "item_sku": "B574",
+     "item_name_snapshot": "Walnuts Whole",
+     "prep_note": "Walnuts (5 pc = 20 g)",
+     "quantity": 20.0,
+     "unit": "g"
+    },
+    {
+     "order": 7,
+     "item_sku": "B1046",
+     "item_name_snapshot": "Apricote Dry",
+     "prep_note": "Dry Apricot (2 pc = 35-40 g)",
+     "quantity": 37.5,
+     "unit": "g"
+    },
+    {
+     "order": 8,
+     "item_sku": "B528",
+     "item_name_snapshot": "Rosemary Leaves",
+     "prep_note": "Rosemary (1 sprig)",
+     "quantity": 1.0,
+     "unit": "Pc"
+    },
+    {
+     "order": 9,
+     "item_sku": "B1226",
+     "item_name_snapshot": "Cheese Green Pesto",
+     "prep_note": "Green Pesto Cheese Triangle Slice (2 pc = 40 g)",
+     "quantity": 40.0,
+     "unit": "g"
+    },
+    {
+     "order": 10,
+     "item_sku": "B1224",
+     "item_name_snapshot": "Cheese Red Pesto",
+     "prep_note": "Red Pesto Cheese Triangle Slice (2 pc = 40-50 g)",
+     "quantity": 45.0,
+     "unit": "g"
+    },
+    {
+     "order": 11,
+     "item_sku": "B1239",
+     "item_name_snapshot": "Cheese Petit Camembert",
+     "prep_note": "Camembert Cheese Half Cut (1 pc = 65 g)",
+     "quantity": 65.0,
+     "unit": "g"
+    },
+    {
+     "order": 12,
+     "item_sku": "B1225",
+     "item_name_snapshot": "Cheese Gouda",
+     "prep_note": "Gouda Cheese Triangle Slice (2 pc = 40-50 g)",
+     "quantity": 45.0,
+     "unit": "g"
+    },
+    {
+     "order": 13,
+     "item_sku": "B1049",
+     "item_name_snapshot": "Cheese Black Bonber Cheddar",
+     "prep_note": "Black Bomber Triangle Slice (2 pc = 40-50 g)",
+     "quantity": 45.0,
+     "unit": "g"
+    },
+    {
+     "order": 14,
+     "item_sku": "B1269",
+     "item_name_snapshot": "Cheese Ginger Spice Cheddar",
+     "prep_note": "Ginger Spicy Cheddar Cheese Cube Cut (8 pc = 45-50 g)",
+     "quantity": 47.5,
+     "unit": "g"
+    },
+    {
+     "order": 15,
+     "item_sku": "B1050",
+     "item_name_snapshot": "Cheese Cheddar Natural Smoked",
+     "prep_note": "Natural Cheddar Cheese Cubes (8 pc = 45-50 g)",
+     "quantity": 47.5,
+     "unit": "g"
+    }
+   ],
+   "steps": [
+    {
+     "step_number": 1,
+     "instruction": "Put all the ingredients mentioned above in a wooden tray and arrange them as shown in the picture."
+    }
+   ],
+   "sheet_items_cost": 5.008788922318927
+  },
+  {
+   "key": "Blalet For 2 Order",
+   "name_en": "Blalet For 2 Order",
+   "name_ar": "بلايه لطلبين",
+   "pos_item_name": "",
+   "selling_price": null,
+   "category": "",
+   "category_ar": "",
+   "section": null,
+   "prep_time_minutes": null,
+   "expected_waste_pct": 0,
+   "include_labor_cost": false,
+   "taste_profile": "",
+   "notes": "Imported from the Dine cook book (sheet of 2026-12-13). Sheet recipe code 844; sheet items cost 0.062 KWD.",
+   "ingredients": [
+    {
+     "order": 1,
+     "item_sku": "B579",
+     "item_name_snapshot": "Vermicelli No3",
+     "prep_note": "Blalet / Vermicelli (3 pc = 80 g, 300 g after boil)",
+     "quantity": 80.0,
+     "unit": "g"
+    },
+    {
+     "order": 2,
+     "item_sku": "B2147",
+     "item_name_snapshot": "Water",
+     "prep_note": "Water (1 litre)",
+     "quantity": 1.0,
+     "unit": "Ltr"
+    },
+    {
+     "order": 3,
+     "item_sku": "B288",
+     "item_name_snapshot": "Saffron Yellow Nass",
+     "prep_note": "Saffron Color Powder (1 Ts)",
+     "quantity": 1.0,
+     "unit": "Ts"
+    },
+    {
+     "order": 4,
+     "item_sku": "B1184",
+     "item_name_snapshot": "Oil Corn",
+     "prep_note": "Corn Oil (1 Tbs)",
+     "quantity": 1.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 5,
+     "item_sku": "B429",
+     "item_name_snapshot": "Sugar Bag",
+     "prep_note": "Sugar (5 Tbs)",
+     "quantity": 5.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 6,
+     "item_sku": "B145",
+     "item_name_snapshot": "Cardamon Whole",
+     "prep_note": "Cardamom (3 pc)",
+     "quantity": 3.0,
+     "unit": "Pc"
+    }
+   ],
+   "steps": [
+    {
+     "step_number": 1,
+     "instruction": "Take 3 pieces of vermicelli, put one piece in deep fryer and fry for 1 minute."
+    },
+    {
+     "step_number": 2,
+     "instruction": "When the color turns dark brown set aside. Take a saucepan, add 1 liter of water and put it on flame."
+    },
+    {
+     "step_number": 3,
+     "instruction": "When the water is hot, add saffron powder, whole cardamom, fried and normal vermicelli. Boil it on medium heat for 10 minutes."
+    },
+    {
+     "step_number": 4,
+     "instruction": "Transfer the boiled vermicelli to a drainer, and drain all the water. Add corn oil and sugar and mix well. When cool, transfer to a con…"
+    }
+   ],
+   "sheet_items_cost": 0.0617756
+  },
+  {
+   "key": "Potato Hamsa",
+   "name_en": "Potato Hamsa",
+   "name_ar": "حمسة البطاطا",
+   "pos_item_name": "Potato Hamsa/حمســـة البطاطـــا",
+   "selling_price": 1.85,
+   "category": "Dip & Hamsa",
+   "category_ar": "حمسات و تغميسات",
+   "section": "Appetizer",
+   "prep_time_minutes": 3,
+   "expected_waste_pct": 1.0,
+   "include_labor_cost": true,
+   "taste_profile": "",
+   "notes": "Imported from the Dine cook book (sheet of 2026-12-13). Sheet recipe code 1689.725; sheet items cost 0.236 KWD.",
+   "ingredients": [
+    {
+     "order": 1,
+     "item_sku": "B2009",
+     "item_name_snapshot": "Potato Cubes",
+     "prep_note": "Potato Harra Cubes (150 g)",
+     "quantity": 150.0,
+     "unit": "g"
+    },
+    {
+     "order": 2,
+     "item_sku": "B78",
+     "item_name_snapshot": "Turmeric Powder",
+     "prep_note": "Turmeric (1/8 Ts)",
+     "quantity": 0.125,
+     "unit": "Ts"
+    },
+    {
+     "order": 3,
+     "item_sku": "B341",
+     "item_name_snapshot": "Olive Oil Spanish",
+     "prep_note": "Olive Oil (1 Tbs)",
+     "quantity": 1.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 4,
+     "item_sku": "B342",
+     "item_name_snapshot": "Onion Red",
+     "prep_note": "Onion Chopped (1 Tbs)",
+     "quantity": 1.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 5,
+     "item_sku": "B250",
+     "item_name_snapshot": "Cumin Seed",
+     "prep_note": "Cumin Seeds (1/8 Ts)",
+     "quantity": 0.125,
+     "unit": "Ts"
+    },
+    {
+     "order": 6,
+     "item_sku": "B234",
+     "item_name_snapshot": "Garlic Whole",
+     "prep_note": "Garlic (1/2 Ts)",
+     "quantity": 0.5,
+     "unit": "Ts"
+    },
+    {
+     "order": 7,
+     "item_sku": "B887",
+     "item_name_snapshot": "Pepper Paste Red Hot",
+     "prep_note": "Chilli Paste Sera (2 Ts)",
+     "quantity": 2.0,
+     "unit": "Ts"
+    },
+    {
+     "order": 8,
+     "item_sku": "B694",
+     "item_name_snapshot": "Paprika Chilli Powder",
+     "prep_note": "Paprika (1/4 Ts)",
+     "quantity": 0.25,
+     "unit": "Ts"
+    },
+    {
+     "order": 9,
+     "item_sku": "B4",
+     "item_name_snapshot": "Salt",
+     "prep_note": "Salt (1/8 Ts)",
+     "quantity": 0.125,
+     "unit": "Ts"
+    },
+    {
+     "order": 10,
+     "item_sku": "B379",
+     "item_name_snapshot": "Cumin Powder",
+     "prep_note": "Cumin Powder (1/4 Ts)",
+     "quantity": 0.25,
+     "unit": "Ts"
+    },
+    {
+     "order": 11,
+     "item_sku": "B271",
+     "item_name_snapshot": "Lemon Yellow",
+     "prep_note": "Lemon Juice (1/2 Ts)",
+     "quantity": 0.5,
+     "unit": "Ts"
+    },
+    {
+     "order": 12,
+     "item_sku": "B1878",
+     "item_name_snapshot": "Caramelized Onion",
+     "prep_note": "Caramelized Onion (1 Tbs)",
+     "quantity": 1.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 13,
+     "item_sku": "B2147",
+     "item_name_snapshot": "Water",
+     "prep_note": "Water (3 Tbs)",
+     "quantity": 3.0,
+     "unit": "Tbs"
+    }
+   ],
+   "steps": [
+    {
+     "step_number": 1,
+     "instruction": "Take potato cubes (potato harra) 150 g and deep fry for 1 minute."
+    },
+    {
+     "step_number": 2,
+     "instruction": "First, take a pot, put 1 Tbs olive oil. When the oil gets a little hot, add 1/8 Ts cumin seeds and saute for 5 seconds, until the aroma of the cumin seeds starts."
+    },
+    {
+     "step_number": 3,
+     "instruction": "Then add 1 Tbs chopped onion and cook for a few seconds. Add 1/2 Ts chopped garlic and cook for 30 more seconds, until the onion and garlic become soft and light brown."
+    },
+    {
+     "step_number": 4,
+     "instruction": "Now add 1 Tbs Sera chilli paste and cook for 20 more seconds."
+    },
+    {
+     "step_number": 5,
+     "instruction": "Put all the spices together: 1/8 Ts turmeric powder, 1/8 Ts salt, 1/4 Ts cumin powder, 1/4 Ts paprika powder and 1/2 Ts lemon juice."
+    },
+    {
+     "step_number": 6,
+     "instruction": "Now the color of the mixture turns red and the oil comes to the top."
+    },
+    {
+     "step_number": 7,
+     "instruction": "At this stage put in the fried potato cubes (150 g) and mix together with the mixture. Add 3 Tbs of water, cook for 2 to 3 minutes and the dish is ready for plating."
+    },
+    {
+     "step_number": 8,
+     "instruction": "Garnish: 1 Tbs caramelized onion on the top."
+    }
+   ],
+   "sheet_items_cost": 0.2359540331578947
+  },
+  {
+   "key": "Shakshuka",
+   "name_en": "Shakshuka",
+   "name_ar": "شكشوكه",
+   "pos_item_name": "Shakshuka/شكشوكـــه",
+   "selling_price": 2.45,
+   "category": "Egg Of The Day",
+   "category_ar": "بيض إشراقة الصباح",
+   "section": "Appetizer",
+   "prep_time_minutes": 3,
+   "expected_waste_pct": 1.0,
+   "include_labor_cost": true,
+   "taste_profile": "",
+   "notes": "Imported from the Dine cook book (sheet of 2026-12-13). Sheet recipe code 1561.45; sheet items cost 0.363 KWD.",
+   "ingredients": [
+    {
+     "order": 1,
+     "item_sku": "B143",
+     "item_name_snapshot": "Capsicum Green",
+     "prep_note": "Green Capsicum Chopped (2 Tsp = 6 g)",
+     "quantity": 6.0,
+     "unit": "g"
+    },
+    {
+     "order": 2,
+     "item_sku": "B43",
+     "item_name_snapshot": "Capsicum Red",
+     "prep_note": "Red Capsicum Chopped (2 Tsp = 6 g)",
+     "quantity": 6.0,
+     "unit": "g"
+    },
+    {
+     "order": 3,
+     "item_sku": "B144",
+     "item_name_snapshot": "Capsicum Yellow",
+     "prep_note": "Yellow Capsicum Chopped (2 Tsp = 6 g)",
+     "quantity": 6.0,
+     "unit": "g"
+    },
+    {
+     "order": 4,
+     "item_sku": "B342",
+     "item_name_snapshot": "Onion Red",
+     "prep_note": "Red Onion Chopped (1 Tbs = 10 g)",
+     "quantity": 10.0,
+     "unit": "g"
+    },
+    {
+     "order": 5,
+     "item_sku": "B72",
+     "item_name_snapshot": "Tomato Fresh",
+     "prep_note": "Fresh Tomato Chopped (1 Tbs = 10 g)",
+     "quantity": 10.0,
+     "unit": "g"
+    },
+    {
+     "order": 6,
+     "item_sku": "B75",
+     "item_name_snapshot": "Tomato Paste",
+     "prep_note": "Tomato Paste KDD (1 Tbs = 15 g)",
+     "quantity": 15.0,
+     "unit": "g"
+    },
+    {
+     "order": 7,
+     "item_sku": "B141",
+     "item_name_snapshot": "Butter",
+     "prep_note": "Butter Lurpak (2 Tbs = 30 ml)",
+     "quantity": 2.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 8,
+     "item_sku": "B4",
+     "item_name_snapshot": "Salt",
+     "prep_note": "Salt (1 pinch)",
+     "quantity": 1.0,
+     "unit": "Pinch"
+    },
+    {
+     "order": 9,
+     "item_sku": "B131",
+     "item_name_snapshot": "Black Pepper Whole",
+     "prep_note": "Black Pepper (1 pinch)",
+     "quantity": 1.0,
+     "unit": "Pinch"
+    },
+    {
+     "order": 10,
+     "item_sku": "B627",
+     "item_name_snapshot": "Eggs Medium Brown",
+     "prep_note": "Egg Brown (3 pc)",
+     "quantity": 3.0,
+     "unit": "Pc"
+    },
+    {
+     "order": 11,
+     "item_sku": "B547",
+     "item_name_snapshot": "Dill Leaves",
+     "prep_note": "Coriander (4 pc)",
+     "quantity": 4.0,
+     "unit": "Pc"
+    }
+   ],
+   "steps": [
+    {
+     "step_number": 1,
+     "instruction": "Break three eggs in a bowl, add a pinch of salt and a pinch of black pepper and keep aside. Finely chop all the vegetables and keep them in separate bowls."
+    },
+    {
+     "step_number": 2,
+     "instruction": "First, take a frying pan and add butter (2 Tbs). When the butter is hot, put in green capsicum chopped (2 Ts), red capsicum chopped (2 Ts), yellow capsicum chopped (2 Ts), chopped onion (1 Tbs), fresh tomato chopped (1 Tbs) and tomato paste (1 Tbs). Now fry them all on low heat for 30 seconds."
+    },
+    {
+     "step_number": 3,
+     "instruction": "Gently stir with the spatula. When all the vegetables become soft and red in color, add the three beaten eggs and cook for another minute, stirring constantly with a plastic spoon. Eggs and vegetables should mix together. It will look like scrambled eggs."
+    },
+    {
+     "step_number": 4,
+     "instruction": "Take a sizzler plate (the plate should always be hot). Place the round mold inside the plate. Transfer the shakshoka egg into it, gently remove the mold, garnish with a dill leaf and serve immediately."
+    }
+   ],
+   "sheet_items_cost": 0.3628677474212716
+  },
+  {
+   "key": "Moshakal Tahina",
+   "name_en": "Moshakal Tahina",
+   "name_ar": "مقالي مشكله بالطحينه",
+   "pos_item_name": "Moshakal Tahina/مقالـــي مشكلـــه بالطحينـــه",
+   "selling_price": 2.05,
+   "category": "Dip & Hamsa",
+   "category_ar": "حمسات و تغميسات",
+   "section": "Appetizer",
+   "prep_time_minutes": 3,
+   "expected_waste_pct": 1.0,
+   "include_labor_cost": true,
+   "taste_profile": "",
+   "notes": "Imported from the Dine cook book (sheet of 2026-12-13). Sheet recipe code 1766.925; sheet items cost 0.148 KWD.",
+   "ingredients": [
+    {
+     "order": 1,
+     "item_sku": "B378",
+     "item_name_snapshot": "Potato Fresh",
+     "prep_note": "Potato Cubes Harra (50 g)",
+     "quantity": 50.0,
+     "unit": "g"
+    },
+    {
+     "order": 2,
+     "item_sku": "B148",
+     "item_name_snapshot": "Cauliflower",
+     "prep_note": "Cauliflower Small Cut (50 g)",
+     "quantity": 50.0,
+     "unit": "g"
+    },
+    {
+     "order": 3,
+     "item_sku": "B685",
+     "item_name_snapshot": "Eggplant Round Big",
+     "prep_note": "Eggplant Cubes Cut (30 g)",
+     "quantity": 30.0,
+     "unit": "g"
+    },
+    {
+     "order": 4,
+     "item_sku": "B341",
+     "item_name_snapshot": "Olive Oil Spanish",
+     "prep_note": "Olive Oil (1 Ts)",
+     "quantity": 1.0,
+     "unit": "Ts"
+    },
+    {
+     "order": 5,
+     "item_sku": "B234",
+     "item_name_snapshot": "Garlic Whole",
+     "prep_note": "Garlic Minced (1/2 Ts)",
+     "quantity": 0.5,
+     "unit": "Ts"
+    },
+    {
+     "order": 6,
+     "item_sku": "B271",
+     "item_name_snapshot": "Lemon Yellow",
+     "prep_note": "Lemon Juice (1/2 Ts)",
+     "quantity": 0.5,
+     "unit": "Ts"
+    },
+    {
+     "order": 7,
+     "item_sku": "B110",
+     "item_name_snapshot": "Basil Leaves Fz",
+     "prep_note": "Basil Chopped (1/4 Ts)",
+     "quantity": 0.25,
+     "unit": "Ts"
+    },
+    {
+     "order": 8,
+     "item_sku": "B4",
+     "item_name_snapshot": "Salt",
+     "prep_note": "Salt (1/8 Ts)",
+     "quantity": 0.125,
+     "unit": "Ts"
+    },
+    {
+     "order": 9,
+     "item_sku": "B131",
+     "item_name_snapshot": "Black Pepper Whole",
+     "prep_note": "Black Pepper (1/8 Ts)",
+     "quantity": 0.125,
+     "unit": "Ts"
+    },
+    {
+     "order": 10,
+     "item_sku": "B379",
+     "item_name_snapshot": "Cumin Powder",
+     "prep_note": "Cumin Powder (1/4 Ts)",
+     "quantity": 0.25,
+     "unit": "Ts"
+    },
+    {
+     "order": 11,
+     "item_sku": "B821",
+     "item_name_snapshot": "Tahena Sauce Spicy",
+     "prep_note": "Garnish: Spicy Tahina Sauce (2 Tbs = 30 ml)",
+     "quantity": 2.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 12,
+     "item_sku": "B110",
+     "item_name_snapshot": "Basil Leaves Fz",
+     "prep_note": "Garnish: Basil Chopped (1/8 Ts)",
+     "quantity": 0.125,
+     "unit": "Ts"
+    }
+   ],
+   "steps": [
+    {
+     "step_number": 1,
+     "instruction": "Potato cut into cubes (50 g), cauliflower cut into small size (50 g), eggplant cut into cubes (30 g). Total vegetables weight (130 g). Fry all the vegetables separately in the deep fryer."
+    },
+    {
+     "step_number": 2,
+     "instruction": "First, fry the potatoes for 3 minutes, then fry the cauliflower and eggplant cubes separately for 2 minutes. When all the vegetables are fried, take them in a bowl. After frying the weight will reduce to approximately 100 g."
+    },
+    {
+     "step_number": 3,
+     "instruction": "Take a fry pan, add (1 Ts) olive oil to it. When the olive oil gets a little hot, add (1/2 Ts) minced garlic. Now cook the garlic on a low flame. When the garlic turns light brown, turn off the fire and put (1/8 Ts) chopped basil leaves. Add salt (1/8 Ts), black pepper powder (1/8 Ts), cumin powder (1/4 Ts) and add lemon juice (1/2 Ts)."
+    },
+    {
+     "step_number": 4,
+     "instruction": "Put all the fried vegetables in it and stir with a cooking spoon every second. Now transfer all these cooked vegetables to the serving bowl. Garnish with 2 Tbs tahina sauce and chopped basil leaves on top."
+    }
+   ],
+   "sheet_items_cost": 0.1477456809356725
+  },
+  {
+   "key": "Sunny Side Up",
+   "name_en": "Sunny Side Up",
+   "name_ar": "بيض صني سايد اب",
+   "pos_item_name": "Sunny Side Up/بيـــض صنـــي سايـــد اب",
+   "selling_price": 2.45,
+   "category": "Egg Of The Day",
+   "category_ar": "بيض إشراقة الصباح",
+   "section": "Appetizer",
+   "prep_time_minutes": 3,
+   "expected_waste_pct": 1.0,
+   "include_labor_cost": true,
+   "taste_profile": "",
+   "notes": "Imported from the Dine cook book (sheet of 2026-12-13). Sheet recipe code 769.45; sheet items cost 0.243 KWD.",
+   "ingredients": [
+    {
+     "order": 1,
+     "item_sku": "B627",
+     "item_name_snapshot": "Eggs Medium Brown",
+     "prep_note": "Brown Egg (3 pc)",
+     "quantity": 3.0,
+     "unit": "Pc"
+    },
+    {
+     "order": 2,
+     "item_sku": "B141",
+     "item_name_snapshot": "Butter",
+     "prep_note": "Butter (1 Ts)",
+     "quantity": 1.0,
+     "unit": "Ts"
+    },
+    {
+     "order": 3,
+     "item_sku": "B138",
+     "item_name_snapshot": "Lebna",
+     "prep_note": "Lebna (1 Tbs)",
+     "quantity": 1.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 4,
+     "item_sku": "B4",
+     "item_name_snapshot": "Salt",
+     "prep_note": "Salt (1 pinch)",
+     "quantity": 1.0,
+     "unit": "Pinch"
+    },
+    {
+     "order": 5,
+     "item_sku": "B131",
+     "item_name_snapshot": "Black Pepper Whole",
+     "prep_note": "Black Pepper (1 pinch)",
+     "quantity": 1.0,
+     "unit": "Pinch"
+    },
+    {
+     "order": 6,
+     "item_sku": "B61",
+     "item_name_snapshot": "Togarashi Powder",
+     "prep_note": "Togarashi Powder (1 pinch)",
+     "quantity": 1.0,
+     "unit": "Pinch"
+    },
+    {
+     "order": 7,
+     "item_sku": "B206",
+     "item_name_snapshot": "Garlic Chives",
+     "prep_note": "Chives (1 pinch)",
+     "quantity": 1.0,
+     "unit": "Pinch"
+    }
+   ],
+   "steps": [
+    {
+     "step_number": 1,
+     "instruction": "Take a sizzler plate, put butter (1 Ts) in it, break three eggs inside the sizzler plate."
+    },
+    {
+     "step_number": 2,
+     "instruction": "Put the sizzler plate inside the oven (180 C). The sunny side up egg will be ready within 3 to 4 minutes approximately."
+    },
+    {
+     "step_number": 3,
+     "instruction": "Take a piping bag and put labneh in it. With the help of the piping bag make designs on the sides of the egg."
+    },
+    {
+     "step_number": 4,
+     "instruction": "Garnish: togarashi, salt, black pepper and chives, each 1 pinch, sprinkled on top."
+    }
+   ],
+   "sheet_items_cost": 0.24305441509803924
+  },
+  {
+   "key": "Omelet",
+   "name_en": "Omelet",
+   "name_ar": "أومليت",
+   "pos_item_name": "Omelet/أومليـــت",
+   "selling_price": 2.45,
+   "category": "Egg Of The Day",
+   "category_ar": "بيض إشراقة الصباح",
+   "section": "Breakfast",
+   "prep_time_minutes": 3,
+   "expected_waste_pct": 1.0,
+   "include_labor_cost": true,
+   "taste_profile": "",
+   "notes": "Imported from the Dine cook book (sheet of 2026-12-13). Sheet recipe code 1464.45; sheet items cost 0.312 KWD.",
+   "ingredients": [
+    {
+     "order": 1,
+     "item_sku": "B627",
+     "item_name_snapshot": "Eggs Medium Brown",
+     "prep_note": "Eggs Brown (3 pieces)",
+     "quantity": 3.0,
+     "unit": "Pc"
+    },
+    {
+     "order": 2,
+     "item_sku": "B43",
+     "item_name_snapshot": "Capsicum Red",
+     "prep_note": "Red Capsicum Chopped (3 Ts)",
+     "quantity": 3.0,
+     "unit": "Ts"
+    },
+    {
+     "order": 3,
+     "item_sku": "B144",
+     "item_name_snapshot": "Capsicum Yellow",
+     "prep_note": "Yellow Capsicum Chopped (3 Ts)",
+     "quantity": 3.0,
+     "unit": "Ts"
+    },
+    {
+     "order": 4,
+     "item_sku": "B143",
+     "item_name_snapshot": "Capsicum Green",
+     "prep_note": "Green Capsicum Chopped (3 Ts)",
+     "quantity": 3.0,
+     "unit": "Ts"
+    },
+    {
+     "order": 5,
+     "item_sku": "B342",
+     "item_name_snapshot": "Onion Red",
+     "prep_note": "Red Onion Chopped (1 Tbs)",
+     "quantity": 1.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 6,
+     "item_sku": "B141",
+     "item_name_snapshot": "Butter",
+     "prep_note": "Butter (3 Ts)",
+     "quantity": 3.0,
+     "unit": "Ts"
+    },
+    {
+     "order": 7,
+     "item_sku": "B4",
+     "item_name_snapshot": "Salt",
+     "prep_note": "Salt (1 pinch)",
+     "quantity": 1.0,
+     "unit": "Pinch"
+    },
+    {
+     "order": 8,
+     "item_sku": "B131",
+     "item_name_snapshot": "Black Pepper Whole",
+     "prep_note": "Black Pepper (1 pinch)",
+     "quantity": 1.0,
+     "unit": "Pinch"
+    },
+    {
+     "order": 9,
+     "item_sku": "B206",
+     "item_name_snapshot": "Garlic Chives",
+     "prep_note": "Chives (1 pinch)",
+     "quantity": 1.0,
+     "unit": "Pinch"
+    }
+   ],
+   "steps": [
+    {
+     "step_number": 1,
+     "instruction": "Cut three types of capsicums and red onion finely chopped and keep them aside. Add half a teaspoon of butter to a flat grill, and saute all the mixed vegetables for 1 minute, set aside."
+    },
+    {
+     "step_number": 2,
+     "instruction": "Break 3 eggs into 2 bowls: 2 egg whites in one bowl, 2 egg yolks and 1 whole egg in another bowl. Add a pinch of salt and black pepper and beat well."
+    },
+    {
+     "step_number": 3,
+     "instruction": "Place the pan on low heat and add the butter. When the butter is hot, add the egg whites to the pan and make an omelette. Cook it for 10 to 15 seconds on both sides and keep it on a cutting board. Do not overcook, the texture should be soft and juicy."
+    },
+    {
+     "step_number": 4,
+     "instruction": "Add butter back to the pan and make an egg yolk omelette. Place the cooked white omelette on top of the yellow omelette and add the saute mixed vegetables in the middle of the omelette."
+    },
+    {
+     "step_number": 5,
+     "instruction": "Make an omelette roll and cut it into 2 parts and place it in a cross shape in a sizzler plate."
+    },
+    {
+     "step_number": 6,
+     "instruction": "Sprinkle the saute vegetables and chopped chives over the top of the omelette and serve immediately."
+    }
+   ],
+   "sheet_items_cost": 0.31215663631016044
+  },
+  {
+   "key": "Halloumi Cheese Hamsa",
+   "name_en": "Halloumi Cheese Hamsa",
+   "name_ar": "حمسة الحلوم",
+   "pos_item_name": "Halloumi Cheese Hamsa/حمســـة الحلـــوم",
+   "selling_price": 2.95,
+   "category": "Dip & Hamsa",
+   "category_ar": "حمسات و تغميسات",
+   "section": "Appetizer",
+   "prep_time_minutes": 3,
+   "expected_waste_pct": 1.0,
+   "include_labor_cost": true,
+   "taste_profile": "",
+   "notes": "Imported from the Dine cook book (sheet of 2026-12-13). Sheet recipe code 1370.45; sheet items cost 0.318 KWD.",
+   "ingredients": [
+    {
+     "order": 1,
+     "item_sku": "B797",
+     "item_name_snapshot": "Cheese Hallomi Zorro",
+     "prep_note": "Halloum Cheese Cubes (20 pcs = 100 g)",
+     "quantity": 100.0,
+     "unit": "g"
+    },
+    {
+     "order": 2,
+     "item_sku": "B143",
+     "item_name_snapshot": "Capsicum Green",
+     "prep_note": "Green Capsicum Cubes (6 pcs = 15 g)",
+     "quantity": 15.0,
+     "unit": "g"
+    },
+    {
+     "order": 3,
+     "item_sku": "B43",
+     "item_name_snapshot": "Capsicum Red",
+     "prep_note": "Red Capsicum Cubes (6 pcs = 15 g)",
+     "quantity": 15.0,
+     "unit": "g"
+    },
+    {
+     "order": 4,
+     "item_sku": "B144",
+     "item_name_snapshot": "Capsicum Yellow",
+     "prep_note": "Yellow Capsicum Cubes (6 pcs = 15 g)",
+     "quantity": 15.0,
+     "unit": "g"
+    },
+    {
+     "order": 5,
+     "item_sku": "B540",
+     "item_name_snapshot": "Pomegranate Molasses",
+     "prep_note": "Roman Sauce (1/4 Ts)",
+     "quantity": 0.25,
+     "unit": "Ts"
+    },
+    {
+     "order": 6,
+     "item_sku": "B341",
+     "item_name_snapshot": "Olive Oil Spanish",
+     "prep_note": "Olive Oil (1 Tbs)",
+     "quantity": 1.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 7,
+     "item_sku": "B540",
+     "item_name_snapshot": "Pomegranate Molasses",
+     "prep_note": "Garnish: Roman Sauce (1/4 Ts)",
+     "quantity": 0.25,
+     "unit": "Ts"
+    },
+    {
+     "order": 8,
+     "item_sku": "B674",
+     "item_name_snapshot": "Mint Leaves",
+     "prep_note": "Garnish: Fresh Mint Leaves (1 head)",
+     "quantity": 1.0,
+     "unit": "Pc"
+    }
+   ],
+   "steps": [
+    {
+     "step_number": 1,
+     "instruction": "Halloumi cheese is very salty and needs to be soaked in water to remove the salt."
+    },
+    {
+     "step_number": 2,
+     "instruction": "Take a bowl full of water. Open the packet and soak the halloumi cheese in water for two hours. Change the water twice between these two hours."
+    },
+    {
+     "step_number": 3,
+     "instruction": "Cut the halloumi cheese into cubes."
+    },
+    {
+     "step_number": 4,
+     "instruction": "Cut three types of capsicum into cubes."
+    },
+    {
+     "step_number": 5,
+     "instruction": "Now heat olive oil in a frying pan. When the oil is hot, add the halloumi cheese cubes."
+    },
+    {
+     "step_number": 6,
+     "instruction": "Stir with a spoon for a minute. Then add the capsicum cubes and cook for another minute. Now the cheese and vegetables are soft and grill marks are visible on the cheese, then add Roman sauce and cook for a few seconds. Finally, place in a serving plate."
+    },
+    {
+     "step_number": 7,
+     "instruction": "Garnish with Roman sauce lines and mint leaves."
+    }
+   ],
+   "sheet_items_cost": 0.31841713636363633
+  },
+  {
+   "key": "Scramble Egg",
+   "name_en": "Scramble Egg",
+   "name_ar": "بيض سكرامبل",
+   "pos_item_name": "Scramble Egg/بيـــض سكرامبـــل",
+   "selling_price": 2.45,
+   "category": "Egg Of The Day",
+   "category_ar": "بيض إشراقة الصباح",
+   "section": "Appetizer",
+   "prep_time_minutes": 3,
+   "expected_waste_pct": 1.0,
+   "include_labor_cost": true,
+   "taste_profile": "",
+   "notes": "Imported from the Dine cook book (sheet of 2026-12-13). Sheet recipe code 928.95; sheet items cost 0.419 KWD.",
+   "ingredients": [
+    {
+     "order": 1,
+     "item_sku": "B627",
+     "item_name_snapshot": "Eggs Medium Brown",
+     "prep_note": "Egg Brown (5 pc)",
+     "quantity": 5.0,
+     "unit": "Pc"
+    },
+    {
+     "order": 2,
+     "item_sku": "B141",
+     "item_name_snapshot": "Butter",
+     "prep_note": "Butter (1 Tbs & 1/2 Ts)",
+     "quantity": 3.5,
+     "unit": "Ts"
+    },
+    {
+     "order": 3,
+     "item_sku": "B131",
+     "item_name_snapshot": "Black Pepper Whole",
+     "prep_note": "Black Pepper (1 pinch)",
+     "quantity": 1.0,
+     "unit": "Pinch"
+    },
+    {
+     "order": 4,
+     "item_sku": "B4",
+     "item_name_snapshot": "Salt",
+     "prep_note": "Salt (1 pinch)",
+     "quantity": 1.0,
+     "unit": "Pinch"
+    },
+    {
+     "order": 5,
+     "item_sku": "B547",
+     "item_name_snapshot": "Dill Leaves",
+     "prep_note": "Dill Sprig (1 pc)",
+     "quantity": 1.0,
+     "unit": "Pc"
+    }
+   ],
+   "steps": [
+    {
+     "step_number": 1,
+     "instruction": "Break 5 eggs into 2 separate bowls: 2 egg whites in one bowl, 2 egg yolks in another bowl and 3 whole eggs."
+    },
+    {
+     "step_number": 2,
+     "instruction": "Take a sizzler plate and add 1/2 Ts butter in it. Transfer the egg whites to the sizzler plate and put it in the oven (180) for 2 minutes."
+    },
+    {
+     "step_number": 3,
+     "instruction": "While cooking the egg whites, add 1 tablespoon of butter to a pan and put it on low heat. When the butter is hot, add the remaining egg and cook on low heat for 1 minute. Keep stirring with a plastic spatula. Scrambled egg will be ready in a minute."
+    },
+    {
+     "step_number": 4,
+     "instruction": "Remove the sizzler plate from the oven and place the mold in it, and transfer the scrambled egg to it. Garnish with 1 dill leaf and serve immediately."
+    }
+   ],
+   "sheet_items_cost": 0.4192480118300654
+  },
+  {
+   "key": "Mosabaha",
+   "name_en": "Mosabaha",
+   "name_ar": "مسبحه",
+   "pos_item_name": "Mosabaha/مسبـــحـــه",
+   "selling_price": 1.85,
+   "category": "Dip & Hamsa",
+   "category_ar": "حمسات و تغميسات",
+   "section": "Appetizer",
+   "prep_time_minutes": 3,
+   "expected_waste_pct": 1.0,
+   "include_labor_cost": true,
+   "taste_profile": "",
+   "notes": "Imported from the Dine cook book (sheet of 2026-12-13). Sheet recipe code 1078.725; sheet items cost 0.145 KWD.",
+   "ingredients": [
+    {
+     "order": 1,
+     "item_sku": "B447",
+     "item_name_snapshot": "Chick Peas",
+     "prep_note": "Chick Peas Boiled (1/3 cup = 65 g)",
+     "quantity": 65.0,
+     "unit": "g"
+    },
+    {
+     "order": 2,
+     "item_sku": "B829",
+     "item_name_snapshot": "Hummos Puree",
+     "prep_note": "Hummus Puree (8 Tbs = 120-130 g)",
+     "quantity": 125.0,
+     "unit": "g"
+    },
+    {
+     "order": 3,
+     "item_sku": "B4",
+     "item_name_snapshot": "Salt",
+     "prep_note": "Salt (1/4 Ts)",
+     "quantity": 0.25,
+     "unit": "Ts"
+    },
+    {
+     "order": 4,
+     "item_sku": "B379",
+     "item_name_snapshot": "Cumin Powder",
+     "prep_note": "Cumin Powder (1/8 Ts & pinch)",
+     "quantity": 0.125,
+     "unit": "Ts"
+    },
+    {
+     "order": 5,
+     "item_sku": "B234",
+     "item_name_snapshot": "Garlic Whole",
+     "prep_note": "Garlic Mince (1/4 Ts)",
+     "quantity": 0.25,
+     "unit": "Ts"
+    },
+    {
+     "order": 6,
+     "item_sku": "B271",
+     "item_name_snapshot": "Lemon Yellow",
+     "prep_note": "Lemon Juice (1/4 Ts)",
+     "quantity": 0.25,
+     "unit": "Ts"
+    },
+    {
+     "order": 7,
+     "item_sku": "B72",
+     "item_name_snapshot": "Tomato Fresh",
+     "prep_note": "Chopped Tomato (1 Ts)",
+     "quantity": 1.0,
+     "unit": "Ts"
+    }
+   ],
+   "steps": [
+    {
+     "step_number": 1,
+     "instruction": "Take the boiled chick peas from the freezer. Take a pan with water, put on medium flame, add boiled chick peas and heat again for 3 to 4 minutes."
+    },
+    {
+     "step_number": 2,
+     "instruction": "When chickpeas are warm and soft, remove from heat and keep aside."
+    },
+    {
+     "step_number": 3,
+     "instruction": "In a mixing bowl, mash half of the boiled chickpeas, salt, cumin powder, hummus, garlic paste, lemon juice and mix well."
+    },
+    {
+     "step_number": 4,
+     "instruction": "Take a serving bowl. Transfer the mixture to a serving bowl. Put 4 pieces of boiled peas, add olive oil, cumin powder, garnish with a pinch of chopped fresh tomato on top."
+    }
+   ],
+   "sheet_items_cost": 0.14483112778584392
+  },
+  {
+   "key": "Labna Sour",
+   "name_en": "Labna Sour",
+   "name_ar": "لبنه بالحامض و دبس الرمان",
+   "pos_item_name": "Labna Sour/لبنـــه بالحامـــض و دبـــس الرمـــان",
+   "selling_price": 1.7,
+   "category": "Dip & Hamsa",
+   "category_ar": "حمسات و تغميسات",
+   "section": "Appetizer",
+   "prep_time_minutes": 3,
+   "expected_waste_pct": 1.0,
+   "include_labor_cost": true,
+   "taste_profile": "",
+   "notes": "Imported from the Dine cook book (sheet of 2026-12-13). Sheet recipe code 816.95; sheet items cost 0.116 KWD.",
+   "ingredients": [
+    {
+     "order": 1,
+     "item_sku": "B138",
+     "item_name_snapshot": "Lebna",
+     "prep_note": "Labneh President (10 Tbs = 170 g)",
+     "quantity": 170.0,
+     "unit": "g"
+    },
+    {
+     "order": 2,
+     "item_sku": "B540",
+     "item_name_snapshot": "Pomegranate Molasses",
+     "prep_note": "Roman Syrup (2 Ts = 12 g)",
+     "quantity": 12.0,
+     "unit": "g"
+    },
+    {
+     "order": 3,
+     "item_sku": "B597",
+     "item_name_snapshot": "Mint Leaves Dry",
+     "prep_note": "Dry Mint (1/4 Ts)",
+     "quantity": 0.25,
+     "unit": "Ts"
+    },
+    {
+     "order": 4,
+     "item_sku": "B341",
+     "item_name_snapshot": "Olive Oil Spanish",
+     "prep_note": "Olive Oil (1 Ts)",
+     "quantity": 1.0,
+     "unit": "Ts"
+    },
+    {
+     "order": 5,
+     "item_sku": "B501",
+     "item_name_snapshot": "Pomegranate Fruit",
+     "prep_note": "Pomegranate Seeds (1 Ts = 10 pc)",
+     "quantity": 1.0,
+     "unit": "Ts"
+    },
+    {
+     "order": 6,
+     "item_sku": "B674",
+     "item_name_snapshot": "Mint Leaves",
+     "prep_note": "Mint Sprig (1 pc)",
+     "quantity": 1.0,
+     "unit": "Pc"
+    }
+   ],
+   "steps": [
+    {
+     "step_number": 1,
+     "instruction": "Take a mixing bowl, add 10 tablespoons of labneh, add dry mint, add Roman syrup and mix all the ingredients well."
+    },
+    {
+     "step_number": 2,
+     "instruction": "Take a round serving bowl and transfer the mixed labneh into the mold."
+    },
+    {
+     "step_number": 3,
+     "instruction": "Garnish with 10 pomegranate slices, top with olive oil and a sprig of mint."
+    }
+   ],
+   "sheet_items_cost": 0.11567075146198831
+  },
+  {
+   "key": "Avocado Hummos",
+   "name_en": "Avocado Hummos",
+   "name_ar": "حمص بالأفوكادو",
+   "pos_item_name": "Avocado Hummos/حمـــص بالأفوكـــادو",
+   "selling_price": 2.15,
+   "category": "Dip & Hamsa",
+   "category_ar": "حمسات و تغميسات",
+   "section": "Appetizer",
+   "prep_time_minutes": 3,
+   "expected_waste_pct": 1.0,
+   "include_labor_cost": true,
+   "taste_profile": "",
+   "notes": "Imported from the Dine cook book (sheet of 2026-12-13). Sheet recipe code 791.15; sheet items cost 0.36 KWD.",
+   "ingredients": [
+    {
+     "order": 1,
+     "item_sku": "B829",
+     "item_name_snapshot": "Hummos Puree",
+     "prep_note": "Hammus Plain (8 Tbs = 125 g)",
+     "quantity": 125.0,
+     "unit": "g"
+    },
+    {
+     "order": 2,
+     "item_sku": "B107",
+     "item_name_snapshot": "Avocado",
+     "prep_note": "Avocado Puree (4 Tbs = 65 g)",
+     "quantity": 65.0,
+     "unit": "g"
+    },
+    {
+     "order": 3,
+     "item_sku": "B107",
+     "item_name_snapshot": "Avocado",
+     "prep_note": "Fresh Avocado Dice (1 Tbs)",
+     "quantity": 1.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 4,
+     "item_sku": "B341",
+     "item_name_snapshot": "Olive Oil Spanish",
+     "prep_note": "Olive Oil (1 Ts)",
+     "quantity": 1.0,
+     "unit": "Ts"
+    },
+    {
+     "order": 5,
+     "item_sku": "B674",
+     "item_name_snapshot": "Mint Leaves",
+     "prep_note": "Mint Sprig (1 pc)",
+     "quantity": 1.0,
+     "unit": "Pc"
+    }
+   ],
+   "steps": [
+    {
+     "step_number": 1,
+     "instruction": "Take a mixing bowl, add hammus 8 Tbs and avocado puree 4 Tbs and mix well."
+    },
+    {
+     "step_number": 2,
+     "instruction": "Take a round serving ramekin, put a steel mold in it, transfer the avocado hammus to the mold."
+    },
+    {
+     "step_number": 3,
+     "instruction": "Place a fresh avocado dice between the hummus."
+    },
+    {
+     "step_number": 4,
+     "instruction": "Garnish with an olive and a sprig of mint. Slowly remove the mold and serve immediately."
+    }
+   ],
+   "sheet_items_cost": 0.35955355146198825
+  },
+  {
+   "key": "Motabal Avocado",
+   "name_en": "Motabal Avocado",
+   "name_ar": "متبل بالأفوكادو",
+   "pos_item_name": "Motabal Avocado/متبـــل بالأفوكـــادو",
+   "selling_price": 2.45,
+   "category": "Dip & Hamsa",
+   "category_ar": "حمسات و تغميسات",
+   "section": "Breakfast",
+   "prep_time_minutes": 3,
+   "expected_waste_pct": 1.0,
+   "include_labor_cost": true,
+   "taste_profile": "",
+   "notes": "Imported from the Dine cook book (sheet of 2026-12-13). Sheet recipe code 907.95; sheet items cost 0.341 KWD.",
+   "ingredients": [
+    {
+     "order": 1,
+     "item_sku": "B830",
+     "item_name_snapshot": "Motabal Puree",
+     "prep_note": "Motabal (9 Tbs = 160-165 g)",
+     "quantity": 162.5,
+     "unit": "g"
+    },
+    {
+     "order": 2,
+     "item_sku": "B107",
+     "item_name_snapshot": "Avocado",
+     "prep_note": "Avocado Puree (2 Tbs = 30 g)",
+     "quantity": 30.0,
+     "unit": "g"
+    },
+    {
+     "order": 3,
+     "item_sku": "B107",
+     "item_name_snapshot": "Avocado",
+     "prep_note": "Avocado Dice (1 Tbs = 10 g)",
+     "quantity": 10.0,
+     "unit": "g"
+    },
+    {
+     "order": 4,
+     "item_sku": "B341",
+     "item_name_snapshot": "Olive Oil Spanish",
+     "prep_note": "Olive Oil (1 Ts)",
+     "quantity": 1.0,
+     "unit": "Ts"
+    },
+    {
+     "order": 5,
+     "item_sku": "B674",
+     "item_name_snapshot": "Mint Leaves",
+     "prep_note": "Mint Sprig (1 pc)",
+     "quantity": 1.0,
+     "unit": "Pc"
+    }
+   ],
+   "steps": [
+    {
+     "step_number": 1,
+     "instruction": "Take a mixing bowl, add 9 tablespoons of Motabal, 2 tablespoons of avocado puree and mix the ingredients well."
+    },
+    {
+     "step_number": 2,
+     "instruction": "Take a steel mold, apply olive oil to the inside of the mold and place it in a serving bowl. Transfer the Motabal mixture into the mold."
+    },
+    {
+     "step_number": 3,
+     "instruction": "Garnish: add fresh avocado dice 1 Tbs (10 g) on top of the Motabal."
+    },
+    {
+     "step_number": 4,
+     "instruction": "Add olive oil 1 Ts and a mint sprig in the middle, slowly remove the mold and serve immediately."
+    }
+   ],
+   "sheet_items_cost": 0.34084311988304083
+  },
+  {
+   "key": "Beetroot Hummos",
+   "name_en": "Beetroot Hummos",
+   "name_ar": "حمص الشمندر",
+   "pos_item_name": "Beetroot Hummos/حمـــص الشمنـــدر",
+   "selling_price": 1.95,
+   "category": "Dip & Hamsa",
+   "category_ar": "حمسات و تغميسات",
+   "section": "Breakfast",
+   "prep_time_minutes": 3,
+   "expected_waste_pct": 1.0,
+   "include_labor_cost": true,
+   "taste_profile": "",
+   "notes": "Imported from the Dine cook book (sheet of 2026-12-13). Sheet recipe code 1047.45; sheet items cost 0.192 KWD.",
+   "ingredients": [
+    {
+     "order": 1,
+     "item_sku": "B829",
+     "item_name_snapshot": "Hummos Puree",
+     "prep_note": "Hammus (10 Tbs = 160-170 g)",
+     "quantity": 165.0,
+     "unit": "g"
+    },
+    {
+     "order": 2,
+     "item_sku": "B533",
+     "item_name_snapshot": "Beetroot",
+     "prep_note": "Beetroot Juice (1 Tbs = 15 ml)",
+     "quantity": 1.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 3,
+     "item_sku": "B533",
+     "item_name_snapshot": "Beetroot",
+     "prep_note": "Boiled Beetroots Dice (2 Tbs = 24 g)",
+     "quantity": 24.0,
+     "unit": "g"
+    },
+    {
+     "order": 4,
+     "item_sku": "B2019",
+     "item_name_snapshot": "Croutons",
+     "prep_note": "Crispy Bread (1 Ts = 5 g)",
+     "quantity": 5.0,
+     "unit": "g"
+    },
+    {
+     "order": 5,
+     "item_sku": "B501",
+     "item_name_snapshot": "Pomegranate Fruit",
+     "prep_note": "Pomegranate Seeds (1/2 Ts = 8-10 pc)",
+     "quantity": 0.5,
+     "unit": "Ts"
+    },
+    {
+     "order": 6,
+     "item_sku": "B341",
+     "item_name_snapshot": "Olive Oil Spanish",
+     "prep_note": "Olive Oil (1 Ts)",
+     "quantity": 1.0,
+     "unit": "Ts"
+    },
+    {
+     "order": 7,
+     "item_sku": "B540",
+     "item_name_snapshot": "Pomegranate Molasses",
+     "prep_note": "Roman Sauce (1 Ts)",
+     "quantity": 1.0,
+     "unit": "Ts"
+    },
+    {
+     "order": 8,
+     "item_sku": "B674",
+     "item_name_snapshot": "Mint Leaves",
+     "prep_note": "Mint Sprig (1 pc)",
+     "quantity": 1.0,
+     "unit": "Pc"
+    }
+   ],
+   "steps": [
+    {
+     "step_number": 1,
+     "instruction": "Take a mixing bowl, add hammus (10 Tbs) and 1 Tbs of beetroot juice, then mix well."
+    },
+    {
+     "step_number": 2,
+     "instruction": "Take a serving bowl, add 1 and 1/2 tablespoons of chopped boiled beetroots to the bowl, then transfer the hummus mixture over the beetroots."
+    },
+    {
+     "step_number": 3,
+     "instruction": "Garnish: place half a tablespoon of diced beetroot on top."
+    },
+    {
+     "step_number": 4,
+     "instruction": "Add 8 pomegranate seeds, 1 Ts crispy bread, a drizzle of olive oil and a drizzle of Roman syrup on top."
+    }
+   ],
+   "sheet_items_cost": 0.19167934795321637
+  },
+  {
+   "key": "Keema Meat Hamsa",
+   "name_en": "Keema Meat Hamsa",
+   "name_ar": "حمسة قيما اللحم",
+   "pos_item_name": "Keema Meat Hamsa/حمســـة قيمـــا اللحـــم",
+   "selling_price": 2.95,
+   "category": "Dip & Hamsa",
+   "category_ar": "حمسات و تغميسات",
+   "section": "Appetizer",
+   "prep_time_minutes": 3,
+   "expected_waste_pct": 1.0,
+   "include_labor_cost": true,
+   "taste_profile": "",
+   "notes": "Imported from the Dine cook book (sheet of 2026-12-13). Sheet recipe code 1832.575; sheet items cost 0.558 KWD.",
+   "ingredients": [
+    {
+     "order": 1,
+     "item_sku": "B885",
+     "item_name_snapshot": "Beef Mince",
+     "prep_note": "Mince Meat Raw (100 g)",
+     "quantity": 100.0,
+     "unit": "g"
+    },
+    {
+     "order": 2,
+     "item_sku": "B342",
+     "item_name_snapshot": "Onion Red",
+     "prep_note": "Chopped Red Onion (2 Tbs)",
+     "quantity": 2.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 3,
+     "item_sku": "B485",
+     "item_name_snapshot": "Ginger Garlic Paste",
+     "prep_note": "Ginger Garlic Paste (1 Ts)",
+     "quantity": 1.0,
+     "unit": "Ts"
+    },
+    {
+     "order": 4,
+     "item_sku": "B72",
+     "item_name_snapshot": "Tomato Fresh",
+     "prep_note": "Tomato Chopped (4 Tbs)",
+     "quantity": 4.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 5,
+     "item_sku": "B146",
+     "item_name_snapshot": "Carrot",
+     "prep_note": "Carrot Dice (1 Tbs)",
+     "quantity": 1.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 6,
+     "item_sku": "B4",
+     "item_name_snapshot": "Salt",
+     "prep_note": "Salt (1/8 Ts & 1 pinch)",
+     "quantity": 0.125,
+     "unit": "Ts"
+    },
+    {
+     "order": 7,
+     "item_sku": "B131",
+     "item_name_snapshot": "Black Pepper Whole",
+     "prep_note": "Black Pepper (1/4 Ts)",
+     "quantity": 0.25,
+     "unit": "Ts"
+    },
+    {
+     "order": 8,
+     "item_sku": "B694",
+     "item_name_snapshot": "Paprika Chilli Powder",
+     "prep_note": "Paprika Powder (1/4 Ts)",
+     "quantity": 0.25,
+     "unit": "Ts"
+    },
+    {
+     "order": 9,
+     "item_sku": "B379",
+     "item_name_snapshot": "Cumin Powder",
+     "prep_note": "Cumin Powder (1/4 Ts)",
+     "quantity": 0.25,
+     "unit": "Ts"
+    },
+    {
+     "order": 10,
+     "item_sku": "B584",
+     "item_name_snapshot": "Cinnamon Stick",
+     "prep_note": "Cinnamon Sticks (1 pc)",
+     "quantity": 1.0,
+     "unit": "Pc"
+    },
+    {
+     "order": 11,
+     "item_sku": "B145",
+     "item_name_snapshot": "Cardamon Whole",
+     "prep_note": "Cardamom (1 pc)",
+     "quantity": 1.0,
+     "unit": "Pc"
+    },
+    {
+     "order": 12,
+     "item_sku": "B28",
+     "item_name_snapshot": "Curry Madras",
+     "prep_note": "Curry Powder (1/4 Ts)",
+     "quantity": 0.25,
+     "unit": "Ts"
+    },
+    {
+     "order": 13,
+     "item_sku": "B17",
+     "item_name_snapshot": "Coriander Powder",
+     "prep_note": "Coriander Powder (1/4 Ts)",
+     "quantity": 0.25,
+     "unit": "Ts"
+    },
+    {
+     "order": 14,
+     "item_sku": "B78",
+     "item_name_snapshot": "Turmeric Powder",
+     "prep_note": "Turmeric Powder (1/8 Ts)",
+     "quantity": 0.125,
+     "unit": "Ts"
+    },
+    {
+     "order": 15,
+     "item_sku": "B298",
+     "item_name_snapshot": "Methi Kasuri Leaves",
+     "prep_note": "Methi (1/8 Ts)",
+     "quantity": 0.125,
+     "unit": "Ts"
+    },
+    {
+     "order": 16,
+     "item_sku": "B75",
+     "item_name_snapshot": "Tomato Paste",
+     "prep_note": "Tomato Paste (2 Tbs)",
+     "quantity": 2.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 17,
+     "item_sku": "B141",
+     "item_name_snapshot": "Butter",
+     "prep_note": "Butter Lurpak (3 Tbs)",
+     "quantity": 3.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 18,
+     "item_sku": "B2147",
+     "item_name_snapshot": "Water",
+     "prep_note": "Water (10 Tbs = 150 ml)",
+     "quantity": 150.0,
+     "unit": "ml"
+    },
+    {
+     "order": 19,
+     "item_sku": "B548",
+     "item_name_snapshot": "Coriander Leaves",
+     "prep_note": "Coriander Fresh (1 Tbs)",
+     "quantity": 1.0,
+     "unit": "Tbs"
+    }
+   ],
+   "steps": [
+    {
+     "step_number": 1,
+     "instruction": "Take a pan, put 100 g of minced meat in it, add chopped onion, ginger garlic paste, chopped tomato, salt, black pepper, paprika, cumin powder, curry powder, coriander powder, tomato paste and add a spoonful of water. Cover the pan and cook on medium heat for 4 to 5 minutes."
+    },
+    {
+     "step_number": 2,
+     "instruction": "When the water dries up and the minced meat becomes soft, add 3 Tbs butter and fry for another 1 minute."
+    },
+    {
+     "step_number": 3,
+     "instruction": "Keep stirring with a spoon, add mix masala and fenugreek powder, a pinch of fresh coriander, fry for 1 more minute, transfer to the serving bowl."
+    },
+    {
+     "step_number": 4,
+     "instruction": "Garnish: chopped fresh coriander leaves on top and serve immediately."
+    }
+   ],
+   "sheet_items_cost": 0.5584081859228135
+  },
+  {
+   "key": "Feta Cheese Set",
+   "name_en": "Feta Cheese Set",
+   "name_ar": "جبن فتا سيت",
+   "pos_item_name": "etta Cheese Set/جبن فتا سيت",
+   "selling_price": 0.7,
+   "category": "Cheeeeese",
+   "category_ar": "صواني الأجبان",
+   "section": "Appetizer",
+   "prep_time_minutes": 5,
+   "expected_waste_pct": 1.0,
+   "include_labor_cost": true,
+   "taste_profile": "",
+   "notes": "Imported from the Dine cook book (sheet of 2026-12-13). Sheet recipe code 602.7; sheet items cost 0.716 KWD.",
+   "ingredients": [
+    {
+     "order": 1,
+     "item_sku": "B545",
+     "item_name_snapshot": "Cheese Sheep Fetta",
+     "prep_note": "Feta Cheese Cut Small Block (4 blocks = 100 g)",
+     "quantity": 100.0,
+     "unit": "g"
+    },
+    {
+     "order": 2,
+     "item_sku": "B574",
+     "item_name_snapshot": "Walnuts Whole",
+     "prep_note": "Whole Walnuts (5 pc = 20-25 g)",
+     "quantity": 22.5,
+     "unit": "g"
+    },
+    {
+     "order": 3,
+     "item_sku": "B1046",
+     "item_name_snapshot": "Apricote Dry",
+     "prep_note": "Dry Apricot (2 pc = 25-30 g)",
+     "quantity": 27.5,
+     "unit": "g"
+    },
+    {
+     "order": 4,
+     "item_sku": "B674",
+     "item_name_snapshot": "Mint Leaves",
+     "prep_note": "Whole Mint Sprig (6 pc)",
+     "quantity": 6.0,
+     "unit": "Pc"
+    }
+   ],
+   "steps": [
+    {
+     "step_number": 1,
+     "instruction": "Cut 100 g of feta cheese into 4 blocks, then place in hot water for 30 seconds."
+    },
+    {
+     "step_number": 2,
+     "instruction": "Place all the ingredients properly on a small wooden tray. Decorate it as shown in the picture."
+    }
+   ],
+   "sheet_items_cost": 0.716051
+  },
+  {
+   "key": "Burak",
+   "name_en": "Burak",
+   "name_ar": "بوراك الجبن",
+   "pos_item_name": "Burak/بـــوراك الجبـــن",
+   "selling_price": 1.6,
+   "category": "Fried With Friends",
+   "category_ar": "مقالي مع الأصدقاء",
+   "section": "Appetizer",
+   "prep_time_minutes": 3,
+   "expected_waste_pct": 1.0,
+   "include_labor_cost": true,
+   "taste_profile": "",
+   "notes": "Imported from the Dine cook book (sheet of 2026-12-13). Sheet recipe code 1395.35; sheet items cost 0.462 KWD.",
+   "ingredients": [
+    {
+     "order": 1,
+     "item_sku": "B700",
+     "item_name_snapshot": "Pastry Leaves",
+     "prep_note": "Pastry Leaves (90-100 g)",
+     "quantity": 95.0,
+     "unit": "g"
+    },
+    {
+     "order": 2,
+     "item_sku": "B524",
+     "item_name_snapshot": "Cheese Mozzarella Block Fz",
+     "prep_note": "Mozzarella Cheese Grated (60-65 g)",
+     "quantity": 62.5,
+     "unit": "g"
+    },
+    {
+     "order": 3,
+     "item_sku": "B710",
+     "item_name_snapshot": "Cheese Chedder Mild",
+     "prep_note": "Cheddar Cheese Grated (30 g)",
+     "quantity": 30.0,
+     "unit": "g"
+    },
+    {
+     "order": 4,
+     "item_sku": "B141",
+     "item_name_snapshot": "Butter",
+     "prep_note": "Butter Lurpak (2 Tbs = 30 ml)",
+     "quantity": 2.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 5,
+     "item_sku": "B540",
+     "item_name_snapshot": "Pomegranate Molasses",
+     "prep_note": "Roman Syrup (1 Ts)",
+     "quantity": 1.0,
+     "unit": "Ts"
+    },
+    {
+     "order": 6,
+     "item_sku": "B206",
+     "item_name_snapshot": "Garlic Chives",
+     "prep_note": "Chopped Chives (1/4 Ts)",
+     "quantity": 0.25,
+     "unit": "Ts"
+    }
+   ],
+   "steps": [
+    {
+     "step_number": 1,
+     "instruction": "Take 60 grams of mozzarella cheese and 30 grams of cheddar cheese and mix them in a bowl."
+    },
+    {
+     "step_number": 2,
+     "instruction": "Cut the pastry sheets into squares equal to the mold and keep aside."
+    },
+    {
+     "step_number": 3,
+     "instruction": "Take a baking tray, place a square mold in it. Place the pastry sheets on the bottom and 4 sides of the mold."
+    },
+    {
+     "step_number": 4,
+     "instruction": "Fill the pastry sheets with mixed cheese, make 3 layers of cheese and sheets, each layer should be 30 grams of cheese. Then cover the top side with pastry sheets."
+    },
+    {
+     "step_number": 5,
+     "instruction": "Pour 2 Tbs melted butter on top and cover with aluminum foil, bake it in the oven (170 C) for 3 minutes. After 3 minutes remove the mold and bake it for another 3 minutes."
+    },
+    {
+     "step_number": 6,
+     "instruction": "When the color turns golden brown and the texture is crispy, put mixed rocca leaves in a sizzler plate and place the cheese burak over the leaves."
+    },
+    {
+     "step_number": 7,
+     "instruction": "Garnish: drizzle Roman syrup on top and sprinkle chopped chives."
+    }
+   ],
+   "sheet_items_cost": 0.4622983333333333
+  },
+  {
+   "key": "Cheese Flat Bread",
+   "name_en": "Cheese Flat Bread",
+   "name_ar": "مشروحة الجبن",
+   "pos_item_name": "Cheese Flat Bread/مشروحة الجبن",
+   "selling_price": 3.7,
+   "category": "Magic Carpet Flatbread",
+   "category_ar": "مشروحات بساط الريح",
+   "section": "Appetizer",
+   "prep_time_minutes": 3,
+   "expected_waste_pct": 1.0,
+   "include_labor_cost": true,
+   "taste_profile": "",
+   "notes": "Imported from the Dine cook book (sheet of 2026-12-13). Sheet recipe code 1177.7; sheet items cost 0.514 KWD.",
+   "ingredients": [
+    {
+     "order": 1,
+     "item_sku": "B1250",
+     "item_name_snapshot": "Dough Fatayer White",
+     "prep_note": "Pizza Dough (200 g)",
+     "quantity": 200.0,
+     "unit": "g"
+    },
+    {
+     "order": 2,
+     "item_sku": "B1730",
+     "item_name_snapshot": "Mixed Cheese",
+     "prep_note": "Mix Cheese (2 Tbs = 20 g)",
+     "quantity": 20.0,
+     "unit": "g"
+    },
+    {
+     "order": 3,
+     "item_sku": "B710",
+     "item_name_snapshot": "Cheese Chedder Mild",
+     "prep_note": "Cheddar Cheese (2 Tbs = 20 g)",
+     "quantity": 20.0,
+     "unit": "g"
+    },
+    {
+     "order": 4,
+     "item_sku": "B524",
+     "item_name_snapshot": "Cheese Mozzarella Block Fz",
+     "prep_note": "Mozzarella Shredded (2 Tbs = 20 g)",
+     "quantity": 20.0,
+     "unit": "g"
+    },
+    {
+     "order": 5,
+     "item_sku": "B34",
+     "item_name_snapshot": "Cheese Baffalo Mozarella Fz",
+     "prep_note": "Buffalo Cheese (2 Tbs = 20 g)",
+     "quantity": 20.0,
+     "unit": "g"
+    },
+    {
+     "order": 6,
+     "item_sku": "B174",
+     "item_name_snapshot": "Cheese Smoke",
+     "prep_note": "Smoke Cheese (2 Tbs = 20 g)",
+     "quantity": 20.0,
+     "unit": "g"
+    },
+    {
+     "order": 7,
+     "item_sku": "B612",
+     "item_name_snapshot": "Cheese Kashkaval",
+     "prep_note": "Kashkawan Cheese (2 Tbs = 20 g)",
+     "quantity": 20.0,
+     "unit": "g"
+    },
+    {
+     "order": 8,
+     "item_sku": "B26",
+     "item_name_snapshot": "Oregano Leave",
+     "prep_note": "Dry Oregano (1 pinch)",
+     "quantity": 1.0,
+     "unit": "Pinch"
+    },
+    {
+     "order": 9,
+     "item_sku": "B341",
+     "item_name_snapshot": "Olive Oil Spanish",
+     "prep_note": "Olive Oil (1 Ts)",
+     "quantity": 1.0,
+     "unit": "Ts"
+    }
+   ],
+   "steps": [
+    {
+     "step_number": 1,
+     "instruction": "Take 250 grams of pizza dough, roll it into a long shape."
+    },
+    {
+     "step_number": 2,
+     "instruction": "Take aluminum foil, place the flat bread on the aluminum foil."
+    },
+    {
+     "step_number": 3,
+     "instruction": "Put 7 types of cheese on it and bake in the oven (180 C) for 3 minutes."
+    },
+    {
+     "step_number": 4,
+     "instruction": "Apply olive oil on the edge of the bread, cut into 7 pieces and place on a wooden tray and serve immediately."
+    }
+   ],
+   "sheet_items_cost": 0.5142553148835292
+  },
+  {
+   "key": "Zatar Flat Bread",
+   "name_en": "Zatar Flat Bread",
+   "name_ar": "مشروحة الزعتر",
+   "pos_item_name": "Zatar Flat Bread/مشروحة الزعتر",
+   "selling_price": 2.45,
+   "category": "Magic Carpet Flatbread",
+   "category_ar": "مشروحات بساط الريح",
+   "section": "Breakfast",
+   "prep_time_minutes": 3,
+   "expected_waste_pct": 1.0,
+   "include_labor_cost": true,
+   "taste_profile": "",
+   "notes": "Imported from the Dine cook book (sheet of 2026-12-13). Sheet recipe code 884.45; sheet items cost 0.249 KWD.",
+   "ingredients": [
+    {
+     "order": 1,
+     "item_sku": "B1250",
+     "item_name_snapshot": "Dough Fatayer White",
+     "prep_note": "Pizza Dough (200 g)",
+     "quantity": 200.0,
+     "unit": "g"
+    },
+    {
+     "order": 2,
+     "item_sku": "B314",
+     "item_name_snapshot": "Zater Dry G1",
+     "prep_note": "Zaater Powder (5 Tbs)",
+     "quantity": 5.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 3,
+     "item_sku": "B341",
+     "item_name_snapshot": "Olive Oil Spanish",
+     "prep_note": "Olive Oil (4 Tbs & 1 Ts = 45 ml)",
+     "quantity": 45.0,
+     "unit": "ml"
+    }
+   ],
+   "steps": [
+    {
+     "step_number": 1,
+     "instruction": "Mix 4 tablespoons (24 grams) of za'atar powder and 3 tablespoons (45 mL) of olive oil and set aside."
+    },
+    {
+     "step_number": 2,
+     "instruction": "Take 250 grams of pizza dough, roll it into a long shape."
+    },
+    {
+     "step_number": 3,
+     "instruction": "Take aluminum foil, place the flat bread on aluminum foil. Put zaater over the flat bread and bake in the oven (180 C) for 3 minutes."
+    },
+    {
+     "step_number": 4,
+     "instruction": "Apply olive oil on the edge of the bread, cut into 7 pieces and place on a wooden tray and serve immediately."
+    }
+   ],
+   "sheet_items_cost": 0.2485175
+  },
+  {
+   "key": "Onion Cheese Flat Bread",
+   "name_en": "Onion Cheese Flat Bread",
+   "name_ar": "مشروحة البصل والجبن",
+   "pos_item_name": "Onion Cheese Flat Bread/مشروحة البصل والجبن",
+   "selling_price": 2.95,
+   "category": "Magic Carpet Flatbread",
+   "category_ar": "مشروحات بساط الريح",
+   "section": "Appetizer",
+   "prep_time_minutes": 3,
+   "expected_waste_pct": 1.0,
+   "include_labor_cost": true,
+   "taste_profile": "",
+   "notes": "Imported from the Dine cook book (sheet of 2026-12-13). Sheet recipe code 1498.45; sheet items cost 0.669 KWD.",
+   "ingredients": [
+    {
+     "order": 1,
+     "item_sku": "B1250",
+     "item_name_snapshot": "Dough Fatayer White",
+     "prep_note": "Pizza Dough (200 g)",
+     "quantity": 200.0,
+     "unit": "g"
+    },
+    {
+     "order": 2,
+     "item_sku": "B366",
+     "item_name_snapshot": "White Sauce",
+     "prep_note": "White Sauce (1 Tbs = 35-40 g)",
+     "quantity": 37.5,
+     "unit": "g"
+    },
+    {
+     "order": 3,
+     "item_sku": "B524",
+     "item_name_snapshot": "Cheese Mozzarella Block Fz",
+     "prep_note": "Mozzarella Cheese (8 Tbs = 80 g)",
+     "quantity": 80.0,
+     "unit": "g"
+    },
+    {
+     "order": 4,
+     "item_sku": "B1878",
+     "item_name_snapshot": "Caramelized Onion",
+     "prep_note": "Caramelized Onion (40 g)",
+     "quantity": 40.0,
+     "unit": "g"
+    },
+    {
+     "order": 5,
+     "item_sku": "B804",
+     "item_name_snapshot": "Cheese Parmesan Powder",
+     "prep_note": "Parmesan Cheese Powder (1 Tbs = 10 g)",
+     "quantity": 10.0,
+     "unit": "g"
+    },
+    {
+     "order": 6,
+     "item_sku": "B34",
+     "item_name_snapshot": "Cheese Baffalo Mozarella Fz",
+     "prep_note": "Buffalo Mozzarella Cheese (20 g)",
+     "quantity": 20.0,
+     "unit": "g"
+    },
+    {
+     "order": 7,
+     "item_sku": "B151",
+     "item_name_snapshot": "Tomato Cherry",
+     "prep_note": "Cherry Tomato Half Cut (3 pieces)",
+     "quantity": 3.0,
+     "unit": "Pc"
+    },
+    {
+     "order": 8,
+     "item_sku": "B110",
+     "item_name_snapshot": "Basil Leaves Fz",
+     "prep_note": "Basil Leaves (3 pieces)",
+     "quantity": 3.0,
+     "unit": "Pc"
+    },
+    {
+     "order": 9,
+     "item_sku": "B341",
+     "item_name_snapshot": "Olive Oil Spanish",
+     "prep_note": "Olive Oil (1 Ts)",
+     "quantity": 1.0,
+     "unit": "Ts"
+    }
+   ],
+   "steps": [
+    {
+     "step_number": 1,
+     "instruction": "Take 250 grams of pizza dough, roll it into a long shape."
+    },
+    {
+     "step_number": 2,
+     "instruction": "Take aluminum foil, place the flat bread on aluminum foil. Spread the white sauce on the bread, add the mozzarella cheese (80 g), add the caramelized onions (40 g), add the Parmesan cheese powder (10 g), add the buffalo mozzarella cheese (20 g) and bake in the oven (180 C) for 3 minutes."
+    },
+    {
+     "step_number": 3,
+     "instruction": "Apply olive oil on the edge of the flatbread, cut into 7 pieces and place on a wooden tray."
+    },
+    {
+     "step_number": 4,
+     "instruction": "Garnish: top with half cut grilled cherry tomatoes (3 pieces) and basil leaves."
+    }
+   ],
+   "sheet_items_cost": 0.6688807859569142
+  },
+  {
+   "key": "Falafel Tahena",
+   "name_en": "Falafel Tahena",
+   "name_ar": "فلافل بالطحينه",
+   "pos_item_name": "Falafel Tahena/فلافـــل بالطحينـــه",
+   "selling_price": 0.7,
+   "category": "Fried With Friends",
+   "category_ar": "مقالي مع الأصدقاء",
+   "section": "Breakfast",
+   "prep_time_minutes": 3,
+   "expected_waste_pct": 1.0,
+   "include_labor_cost": true,
+   "taste_profile": "",
+   "notes": "Imported from the Dine cook book (sheet of 2026-12-13). Sheet recipe code 205.7; sheet items cost 0.118 KWD.",
+   "ingredients": [
+    {
+     "order": 1,
+     "item_sku": "B2216",
+     "item_name_snapshot": "Falafel Ajin Mix",
+     "prep_note": "(5 Pcs)",
+     "quantity": 80.0,
+     "unit": "g"
+    },
+    {
+     "order": 2,
+     "item_sku": "B818",
+     "item_name_snapshot": "Tahena Sauce",
+     "prep_note": "",
+     "quantity": 2.0,
+     "unit": "Tbs"
+    }
+   ],
+   "steps": [],
+   "sheet_items_cost": 0.1177
+  },
+  {
+   "key": "Hamsa Laham",
+   "name_en": "Hamsa Laham",
+   "name_ar": "حمسا لحم",
+   "pos_item_name": "Hamsa Laham/حمسا لحم",
+   "selling_price": 4.1,
+   "category": "Dip & Hamsa",
+   "category_ar": "حمسات و تغميسات",
+   "section": "Appetizer",
+   "prep_time_minutes": 5,
+   "expected_waste_pct": 1.0,
+   "include_labor_cost": true,
+   "taste_profile": "",
+   "notes": "Imported from the Dine cook book (sheet of 2026-12-13). Sheet recipe code 359.6; sheet items cost 1.76 KWD.",
+   "ingredients": [
+    {
+     "order": 1,
+     "item_sku": "B1962",
+     "item_name_snapshot": "Beef Angus Tenderloin Fz",
+     "prep_note": "",
+     "quantity": 150.0,
+     "unit": "g"
+    },
+    {
+     "order": 2,
+     "item_sku": "B141",
+     "item_name_snapshot": "Butter",
+     "prep_note": "",
+     "quantity": 1.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 3,
+     "item_sku": "B2208",
+     "item_name_snapshot": "Tomato Hamsa LB",
+     "prep_note": "",
+     "quantity": 6.0,
+     "unit": "Tbs"
+    },
+    {
+     "order": 4,
+     "item_sku": "B4",
+     "item_name_snapshot": "Salt",
+     "prep_note": "",
+     "quantity": 0.25,
+     "unit": "Ts"
+    },
+    {
+     "order": 5,
+     "item_sku": "B13",
+     "item_name_snapshot": "Pepper Black Powder",
+     "prep_note": "",
+     "quantity": 0.125,
+     "unit": "Ts"
+    },
+    {
+     "order": 6,
+     "item_sku": "B157",
+     "item_name_snapshot": "Chilli Powder Red",
+     "prep_note": "",
+     "quantity": 0.125,
+     "unit": "Ts"
+    }
+   ],
+   "steps": [],
+   "sheet_items_cost": 1.7596812782352942
+  }
+ ],
+ "groups": [],
+ "attach": []
+}
