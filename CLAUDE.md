@@ -216,6 +216,9 @@ before calling anything done — not just "the happy path returns 200."
     category (Django admin flag, migration `0037`) are left out, and the `type`
     choices of one dish count as one dish at their average. Menu averages, the
     dashboard KPI and the digest still look at every recipe.
+    That grouping lives in `sellable.py`, shared with the menu's **Build from branch
+    dishes** (`menu_dishes`, 2026-12-14): no modifier portions, and a dish sold by
+    choice goes on as its priced choices, not its unpriced base.
     Rendered as `BranchFoodCostStrip` above the Dish Recipes list (a tile doubles as
     the branch filter). `test_branch_food_cost_api.py`.
   - **Gotcha**: point `INVENTORY_API_BASE_URL` at `127.0.0.1`, never

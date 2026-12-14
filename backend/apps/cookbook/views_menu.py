@@ -20,7 +20,7 @@ from apps.accounts.access import ALL, access_for
 from apps.accounts.permissions import capability_required
 
 from .models import (
-    ActivityActionType, ActivityArea, Branch, DishRecipe, Menu, MenuEdition, MenuLine, MenuSnapshot, MenuSnapshotLine,
+    ActivityActionType, ActivityArea, Branch, Menu, MenuEdition, MenuLine, MenuSnapshot, MenuSnapshotLine,
 )
 from .audit import AuditedViewSetMixin, record
 from .menu_editions import publish_edition
@@ -28,6 +28,7 @@ from .serializers.menu import (
     MenuDetailSerializer, MenuEditionSerializer, MenuLineSerializer, MenuListSerializer,
     MenuSnapshotSerializer, MenuWriteSerializer,
 )
+from .sellable import menu_dishes
 from .specials import resolve_menu
 
 PUBLIC_MENU_CACHE_KEY = 'public-menu:{slug}'
@@ -93,11 +94,8 @@ class MenuViewSet(AuditedViewSetMixin, viewsets.ModelViewSet):
         menu = self.get_object()
         branch = menu.branch
         existing = set(menu.lines.values_list('dish_id', flat=True))
-        candidates = (DishRecipe.objects
-                      .filter(is_current=True, branch_ref=branch)
-                      .select_related('category'))
         added = 0
-        for i, dish in enumerate(candidates):
+        for i, dish in enumerate(menu_dishes(branch)):
             if dish.id in existing:
                 continue
             MenuLine.objects.create(

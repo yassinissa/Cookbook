@@ -7,7 +7,10 @@ from decimal import Decimal
 from django.contrib.auth import get_user_model
 from rest_framework.test import APIClient, APITestCase
 
-from apps.cookbook.models import Branch, DishRecipe, Menu, MenuCategory, Section
+from apps.cookbook.models import (
+    Branch, DishModifierGroup, DishRecipe, Menu, MenuCategory, ModifierGroup, ModifierOption,
+    ModifierOptionKind, ModifierRole, Section,
+)
 from .support import TABBOULEH_LINES, fake_inventory_items, make_tabbouleh_items, make_units
 
 
@@ -61,6 +64,29 @@ class MenuApiTests(APITestCase):
         again = self.client.post(f'/api/cookbook/menus/{self.menu.id}/build/')
         self.assertEqual(again.data['_added'], 0)
         self.assertEqual(len(again.data['lines']), 2)
+
+    def test_build_leaves_out_modifier_portions_and_unpriced_bases(self):
+        portions = MenuCategory.objects.create(name='Sauces', sort_order=9, is_modifier=True)
+
+        def dish(name, price, category=self.category):
+            return DishRecipe.objects.create(
+                name_en=name, branch_ref=self.branch, category=category, section=self.section,
+                selling_price=price)
+        dish('BBQ Sauce', Decimal('0.600'), portions)
+        for base_name, role in (('Lomo', ModifierRole.FORCED), ('Potato', ModifierRole.OPTIONAL)):
+            base = dish(base_name, None)
+            group = ModifierGroup.objects.create(name_en=f'{base_name} choice')
+            ModifierOption.objects.create(
+                group=group, name_en='Large', kind=ModifierOptionKind.TYPE,
+                variant_recipe=dish(f'{base_name} - Large', Decimal('9.300')))
+            DishModifierGroup.objects.create(dish=base, group=group, default_role=role)
+        dish('No price yet', None)
+
+        resp = self.client.post(f'/api/cookbook/menus/{self.menu.id}/build/')
+        self.assertEqual(
+            {l['dish_name'] for l in resp.data['lines']},
+            # a dish of its own without a price still shows, so the gap is seen
+            {'Tabbouleh', 'Fattoush', 'Lomo - Large', 'Potato - Large', 'No price yet'})
 
     def test_menu_price_override_changes_food_cost_pct(self):
         self.client.post(f'/api/cookbook/menus/{self.menu.id}/build/')
