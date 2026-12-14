@@ -18,7 +18,8 @@ import { useI18n, type TFunc } from '@/i18n'
 import type { MessageKey } from '@/i18n/messages'
 import type { ActivityEntry, ActivityKind } from '@/types/api'
 import { ChangeDetail, hasChangeDetail } from '@/features/changes/ChangeDetail'
-import { FeedPager, FeedSkeleton, FilterField, groupByDay, useSearchParamInput } from './feedParts'
+import { FeedPager, FeedSkeleton, FilterField, groupByDay } from './feedParts'
+import { useSearchParamInput } from '@/lib/useSearchParamInput'
 
 const ACTION_ICON: Record<string, IconName> = {
   created: 'plus',

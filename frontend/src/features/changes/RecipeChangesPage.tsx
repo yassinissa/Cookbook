@@ -1,3 +1,4 @@
+import { useSearchParamInput } from '@/lib/useSearchParamInput'
 import { useMemo, useState } from 'react'
 import { useSearchParams } from 'react-router-dom'
 
@@ -11,7 +12,6 @@ import {
   FeedSkeleton,
   FilterField,
   groupByDay,
-  useSearchParamInput,
 } from '@/features/activity/feedParts'
 import { useAuth } from '@/auth/AuthProvider'
 import { useRecipeChanges } from '@/lib/queries'

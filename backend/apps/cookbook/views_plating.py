@@ -34,7 +34,7 @@ class PlatingGuideViewSet(
         .select_related('category', 'section', 'branch_ref', 'plating',
                         'plating__updated_by', 'plating__approved_by')
         .prefetch_related('plating__images')
-        .order_by('name_en')
+        .order_by('name_en', 'id')
     )
 
     def get_serializer_class(self):

@@ -675,10 +675,8 @@ export async function fetchDishStandards(): Promise<DishStandardListItem[]> {
     await delay()
     return filterStandardList(seed.seedStandardList())
   }
-  const { data } = await http.get<
-    Paginated<DishStandardListItem> | DishStandardListItem[]
-  >('/cookbook/dish-standards/')
-  return listData(data)
+  // one row per dish — every one of them, or the coverage figures are wrong
+  return fetchAllPages<DishStandardListItem>('/cookbook/dish-standards/')
 }
 
 export async function fetchDishStandard(dishId: string): Promise<DishStandardDetail> {
@@ -736,10 +734,8 @@ export async function fetchPlatingGuides(): Promise<PlatingGuideListItem[]> {
       has_plating: false, image_count: 0, pin_count: 0, plate_spec: '', pickup_window_seconds: null,
     }))
   }
-  const { data } = await http.get<
-    Paginated<PlatingGuideListItem> | PlatingGuideListItem[]
-  >('/cookbook/plating-guides/')
-  return listData<PlatingGuideListItem>(data)
+  // one row per dish — every one of them, or the coverage figures are wrong
+  return fetchAllPages<PlatingGuideListItem>('/cookbook/plating-guides/')
 }
 
 export async function fetchPlatingGuide(dishId: string): Promise<PlatingGuideDetail> {

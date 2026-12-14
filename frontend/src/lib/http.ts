@@ -12,6 +12,8 @@
  */
 import axios from 'axios'
 
+import { clearStickyParams } from './useStickyParams'
+
 const TOKEN_KEY = 'cookbook_access_token'
 const REFRESH_TOKEN_KEY = 'cookbook_refresh_token'
 
@@ -46,6 +48,7 @@ function setToken(access: string, refresh?: string) {
   emitTokenChange()
 }
 export function clearToken() {
+  clearStickyParams()
   localStorage.removeItem(TOKEN_KEY)
   localStorage.removeItem(REFRESH_TOKEN_KEY)
   emitTokenChange()
@@ -179,19 +182,18 @@ async function mapWithConcurrency<In, Out>(
   return out
 }
 
+// Ask for the list in one response (the API caps page_size at 1000). At the
+// default 25 rows a page, 619 dishes took 25 calls.
+const FULL_LIST_PAGE_SIZE = 1000
+
 /**
- * Fetch every page of a DRF-paginated list and return the flat array.
- * Screens that filter/search client-side need the whole set, not just page 1
- * (PAGE_SIZE is 25). A bare-array response passes straight through.
- *
- * Page 1 is fetched first (to learn `count`), then every remaining page is
- * fetched in parallel (bounded — see PAGE_FETCH_CONCURRENCY) instead of
- * walking `next` one page at a time: for a dish/production list already
- * past a couple hundred rows, that turned page-load into several seconds of
- * serial round-trips (the global header search box pulls this list on every
- * screen), which read as the whole app being slow to become usable.
+ * Fetch a whole DRF-paginated list as a flat array, for screens that filter /
+ * search client-side. A bare-array response passes straight through. Normally
+ * that is one call; a list past FULL_LIST_PAGE_SIZE gets its remaining pages in
+ * parallel (bounded — see PAGE_FETCH_CONCURRENCY).
  */
-export async function fetchAllPages<T>(path: string): Promise<T[]> {
+export async function fetchAllPages<T>(basePath: string): Promise<T[]> {
+  const path = `${basePath}${basePath.includes('?') ? '&' : '?'}page_size=${FULL_LIST_PAGE_SIZE}`
   const { data: first }: { data: T[] | PagedResponse<T> } = await http.get(path)
   if (Array.isArray(first)) return first
   if (!first.next || first.count == null) {
@@ -208,10 +210,9 @@ export async function fetchAllPages<T>(path: string): Promise<T[]> {
 
   const pageSize = first.results.length
   const totalPages = Math.min(Math.ceil(first.count / pageSize), 200) // guard: pagination bugs can't spin forever
-  const sep = path.includes('?') ? '&' : '?'
   const restPages = Array.from({ length: totalPages - 1 }, (_, i) => i + 2)
   const rest = await mapWithConcurrency(restPages, PAGE_FETCH_CONCURRENCY, async (page) => {
-    const { data } = await http.get<PagedResponse<T>>(`${path}${sep}page=${page}`)
+    const { data } = await http.get<PagedResponse<T>>(`${path}&page=${page}`)
     return data.results
   })
   return [...first.results, ...rest.flat()]

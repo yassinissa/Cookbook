@@ -50,7 +50,7 @@ class ProductionRecipeListSerializer(HidesCostingFields, serializers.ModelSerial
     prep_kitchen_name = serializers.CharField(source='prep_kitchen_ref.name_en', read_only=True, default=None)
     branch_name = serializers.CharField(source='branch_ref.name_en', read_only=True, default=None)
     output_unit_code = serializers.CharField(source='output_unit.code', read_only=True, default=None)
-    ingredient_count = serializers.IntegerField(source='ingredients.count', read_only=True)
+    ingredient_count = serializers.SerializerMethodField()
     is_published = serializers.SerializerMethodField()
 
     class Meta:
@@ -61,6 +61,11 @@ class ProductionRecipeListSerializer(HidesCostingFields, serializers.ModelSerial
             'output_item_sku', 'output_qty', 'output_unit', 'output_unit_code',
             'cost', 'version', 'is_current', 'is_published', 'ingredient_count', 'created_at',
         ]
+
+    def get_ingredient_count(self, obj):
+        # annotated by the list view; counted for a single instance
+        annotated = getattr(obj, '_ingredient_count', None)
+        return obj.ingredients.count() if annotated is None else annotated
 
     def get_is_published(self, obj):
         return bool(obj.inventory_recipe_id)

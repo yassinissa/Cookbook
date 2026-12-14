@@ -3,11 +3,14 @@ import { useSearchParams } from 'react-router-dom'
 
 import { Button } from '@/components/Button'
 import { Card } from '@/components/Card'
+import { SearchInput } from '@/components/ListToolbar'
 import { Page, PageHeader } from '@/components/Page'
 import { EmptyState, ErrorState, Skeleton } from '@/components/States'
 import { Pill } from '@/components/Pill'
 import { useModifierGroups, useDishModifiers } from '@/lib/queries'
 import { cn } from '@/lib/cn'
+import { matchesText } from '@/lib/recipeFilters'
+import { useProgressive } from '@/lib/useProgressive'
 import { useI18n } from '@/i18n'
 import type { ModifierGroup } from '@/types/api'
 import { ModifierGroupEditor } from './ModifierGroupEditor'
@@ -44,7 +47,7 @@ export function ModifiersPage() {
     <Page stagger>
       <PageHeader title={t('mods.title')} subtitle={t('mods.subtitle')} />
 
-      <div role="tablist" className="mb-6 flex gap-1 border-b border-hairline">
+      <div role="tablist" className="scroll-x mb-6 flex gap-1 border-b border-hairline">
         {TABS.map((key) => (
           <button
             key={key}
@@ -52,7 +55,7 @@ export function ModifiersPage() {
             aria-selected={tab === key}
             onClick={() => setTab(key)}
             className={cn(
-              '-mb-px flex items-center gap-1.5 border-b-2 px-3 py-2 text-sm font-medium transition-colors',
+              'flex flex-none items-center gap-1.5 whitespace-nowrap border-b-2 px-3 py-2 text-sm font-medium transition-colors',
               'focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--focus)]',
               tab === key ? 'border-accent text-ink' : 'border-transparent text-ink-subtle hover:text-ink',
             )}
@@ -79,6 +82,8 @@ function GroupsTab() {
   const [picked, setEditing] = useState<ModifierGroup | null>(null)
   const [creating, setCreating] = useState(false)
   const [linked, setLinked] = useParam('group')
+  const [q, setQ] = useState('')
+  const matching = (data ?? []).filter((g) => matchesText(g, q))
 
   if (isLoading) return <Skeleton className="h-72" />
   if (isError) return <ErrorState title={t('mods.title')} onRetry={() => refetch()} />
@@ -88,8 +93,14 @@ function GroupsTab() {
 
   return (
     <div className="space-y-4">
-      <div className="flex justify-end">
-        <Button variant="primary" size="sm" icon="plus" onClick={() => setCreating(true)}>
+      <div className="flex items-center justify-between gap-3">
+        <SearchInput
+          value={q}
+          onChange={setQ}
+          placeholder={t('mods.search')}
+          className="min-w-0 flex-1 sm:max-w-xs"
+        />
+        <Button variant="primary" icon="plus" onClick={() => setCreating(true)}>
           {t('mods.new')}
         </Button>
       </div>
@@ -101,10 +112,12 @@ function GroupsTab() {
           body={t('mods.empty.hint')}
           action={{ label: t('mods.new'), icon: 'plus', onClick: () => setCreating(true) }}
         />
+      ) : matching.length === 0 ? (
+        <EmptyState icon="search" title={t('mods.noMatch')} />
       ) : (
         <Card elevated className="overflow-hidden">
           <div className="scroll-x">
-            <table className="w-full min-w-[560px] text-sm">
+            <table className="w-full text-sm">
               <thead>
                 <tr className="text-2xs uppercase tracking-wide text-ink-subtle">
                   <th className="px-4 py-2 text-start font-medium">{t('mods.col.group')}</th>
@@ -113,7 +126,7 @@ function GroupsTab() {
                 </tr>
               </thead>
               <tbody className="divide-y divide-hairline">
-                {groups.map((g) => (
+                {matching.map((g) => (
                   <tr
                     key={g.id}
                     onClick={() => setEditing(g)}
@@ -152,15 +165,23 @@ function DishesTab() {
   const { t } = useI18n()
   const { data, isLoading, isError, refetch } = useDishModifiers()
   const [dishId, setDishId] = useParam('dish')
+  const [q, setQ] = useState('')
+  const matching = (data ?? []).filter((d) => matchesText(d, q))
+  const { visible, sentinel, hasMore } = useProgressive(matching, `mods-dishes:${q}`)
 
   if (isLoading) return <Skeleton className="h-72" />
   if (isError) return <ErrorState title={t('mods.title')} onRetry={() => refetch()} />
 
-  const rows = data ?? []
-
   return (
     <div>
-      <Card elevated className="overflow-hidden">
+      <SearchInput
+        value={q}
+        onChange={setQ}
+        placeholder={t('dishes.search')}
+        className="mb-4 sm:max-w-xs"
+      />
+      {matching.length === 0 && <EmptyState icon="search" title={t('mods.noMatch')} />}
+      <Card elevated className={matching.length ? 'overflow-hidden' : 'hidden'}>
         <div className="scroll-x">
           <table className="w-full min-w-[560px] text-sm">
             <thead>
@@ -171,7 +192,7 @@ function DishesTab() {
               </tr>
             </thead>
             <tbody className="divide-y divide-hairline">
-              {rows.map((d) => (
+              {visible.map((d) => (
                 <tr
                   key={d.id}
                   onClick={() => setDishId(d.id)}
@@ -202,6 +223,7 @@ function DishesTab() {
           </table>
         </div>
       </Card>
+      {hasMore && <div ref={sentinel} className="h-16" aria-hidden />}
       {dishId && <DishModifierDrawer dishId={dishId} onClose={() => setDishId(null)} />}
     </div>
   )

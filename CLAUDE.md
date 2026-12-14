@@ -516,6 +516,22 @@ before calling anything done — not just "the happy path returns 200."
   **Gotcha**: Vite's StatReloader misses `.tsx`/`.py` changes on Windows —
   restart the dev server (and run Django with `--noreload`) rather than
   trusting HMR when a route or endpoint 404s after an edit.
+- **List screens** (2026-12-14) — Dishes, Production, Standards, Kitchen share:
+  `lib/useStickyParams` (filters in the URL, remembered per session: opening the
+  list without a filter restores the last ones, clicking its nav link while on it
+  clears them, sign-out forgets them), `components/ListToolbar` (`ListToolbar`,
+  `SearchInput`, `FilterSelect`, `FilterButtons`, `ChipRow`),
+  `lib/useProgressive` (rows added as you scroll — 619 dishes were 27k DOM
+  nodes) and `lib/recipeFilters`. Use these for any new list. **Categories are
+  only offered once a branch is picked** (or when the user sees just one).
+  `AppShell`'s `ScrollRestoration` keeps these four lists at their scroll
+  position; every other page opens at its top.
+  **API lists**: `AppPagination` takes `?page_size=` (max 1000; default 25) and
+  `fetchAllPages` asks for 1000. A list screen that filters in the browser must
+  use `fetchAllPages`, never `listData` on a paged endpoint — Standards showed 25
+  of 619 dishes that way. The recipe list query loads no lines / steps / logs
+  (`RecipeViewSetBase.get_queryset`, `list_related`); it took ~18s when it did.
+  `test_recipe_list_paging.py`, `DishListPage.test.tsx`.
 - **Per-brand category / section lists** (2026-10-15, migrations `0033`/`0034`):
   `MenuCategory.branches` + `Section.branches` (M2M). A brand with any assigned
   uses only its own list; a brand without one uses the unassigned items

@@ -1,17 +1,21 @@
-import { useMemo, useState } from 'react'
+import { useMemo } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 
 import { Button } from '@/components/Button'
 import { Card } from '@/components/Card'
-import { Icon } from '@/components/Icon'
-import { Input } from '@/components/Input'
-import { Page, PageHeader, SegmentedButtons, FilterTrigger, FilterSheet, BiName } from '@/components/Page'
+import { FilterSelect, ListToolbar } from '@/components/ListToolbar'
+import { Page, PageHeader, BiName } from '@/components/Page'
 import { EmptyState, ErrorState, Skeleton } from '@/components/States'
 import { useProductionRecipes } from '@/lib/queries'
 import { useAuth } from '@/auth/AuthProvider'
 import { kwd } from '@/lib/format'
+import { matchesText } from '@/lib/recipeFilters'
+import { useProgressive } from '@/lib/useProgressive'
+import { useStickyParams } from '@/lib/useStickyParams'
 import { useI18n } from '@/i18n'
 import type { ProductionRecipeListItem } from '@/types/api'
+
+const DEFAULTS = { q: '', kitchen: 'all', section: 'all' }
 
 function perUnit(r: ProductionRecipeListItem): string | null {
   const qty = Number(r.output_qty)
@@ -26,15 +30,7 @@ export function ProductionListPage() {
   const { data: recipes, isLoading, isError, refetch } = useProductionRecipes()
   const canEdit = can('production.edit')
 
-  const [q, setQ] = useState('')
-  const [kitchen, setKitchen] = useState('all')
-  const [section, setSection] = useState('all')
-  const [filtersOpen, setFiltersOpen] = useState(false)
-  const activeFilterCount = [kitchen !== 'all', section !== 'all'].filter(Boolean).length
-  const clearFilters = () => {
-    setKitchen('all')
-    setSection('all')
-  }
+  const { values: f, set, reset, activeCount } = useStickyParams('production', DEFAULTS)
 
   const kitchens = useMemo(
     () =>
@@ -51,47 +47,22 @@ export function ProductionListPage() {
     [recipes],
   )
 
-  const visible = useMemo(() => {
-    let list = recipes ?? []
-    const query = q.trim().toLowerCase()
-    if (query)
-      list = list.filter(
+  const matching = useMemo(
+    () =>
+      (recipes ?? []).filter(
         (r) =>
-          r.name_en.toLowerCase().includes(query) ||
-          r.name_ar.includes(q) ||
-          r.recipe_code.toLowerCase().includes(query),
-      )
-    if (kitchen !== 'all') list = list.filter((r) => r.prep_kitchen_name === kitchen)
-    if (section !== 'all') list = list.filter((r) => r.section_name === section)
-    return list
-  }, [recipes, q, kitchen, section])
-
-  const filterFields = (
-    <>
-      {kitchens.length > 1 && (
-        <FilterGroup
-          label={t('production.filter.kitchen')}
-          value={kitchen}
-          onChange={setKitchen}
-          options={[
-            { value: 'all', label: t('production.filter.all') },
-            ...kitchens.map((k) => ({ value: k, label: k })),
-          ]}
-        />
-      )}
-      {sections.length > 1 && (
-        <FilterGroup
-          label={t('production.filter.section')}
-          value={section}
-          onChange={setSection}
-          options={[
-            { value: 'all', label: t('production.filter.all') },
-            ...sections.map((s) => ({ value: s, label: s })),
-          ]}
-        />
-      )}
-    </>
+          matchesText(r, f.q) &&
+          (f.kitchen === 'all' || r.prep_kitchen_name === f.kitchen) &&
+          (f.section === 'all' || r.section_name === f.section),
+      ),
+    [recipes, f.q, f.kitchen, f.section],
   )
+  const { visible, sentinel, hasMore } = useProgressive(matching, `production:${JSON.stringify(f)}`)
+  const narrowed = activeCount() > 0
+  const withAll = (names: string[]) => [
+    { value: 'all', label: t('production.filter.all') },
+    ...names.map((n) => ({ value: n, label: n })),
+  ]
 
   return (
     <Page stagger>
@@ -115,42 +86,43 @@ export function ProductionListPage() {
       {isError && <ErrorState body={t('state.retryHint')} onRetry={() => refetch()} />}
 
       {(recipes || isLoading) && (
-        <div className="mb-4 flex flex-col gap-3 lg:flex-row lg:items-start lg:justify-between">
-          <div className="flex items-center gap-2">
-            <div className="relative max-w-xs flex-1 lg:flex-none">
-              <span className="pointer-events-none absolute start-2.5 top-1/2 -translate-y-1/2 text-ink-subtle">
-                <Icon name="search" size={15} />
-              </span>
-              <Input
-                className="ps-8"
-                placeholder={t('production.search')}
-                value={q}
-                onChange={(e) => setQ(e.target.value)}
-              />
-            </div>
-            <FilterTrigger onClick={() => setFiltersOpen(true)} activeCount={activeFilterCount} />
-          </div>
-          <div className="hidden flex-wrap items-center gap-x-4 gap-y-2 lg:flex">{filterFields}</div>
-        </div>
+        <ListToolbar
+          search={f.q}
+          onSearch={(q) => set({ q })}
+          placeholder={t('production.search')}
+          activeCount={activeCount(['q'])}
+          onClear={() => set({ kitchen: 'all', section: 'all' })}
+        >
+          {kitchens.length > 0 && (
+            <FilterSelect
+              label={t('production.filter.kitchen')}
+              value={f.kitchen}
+              onChange={(kitchen) => set({ kitchen })}
+              options={withAll(kitchens)}
+            />
+          )}
+          {sections.length > 0 && (
+            <FilterSelect
+              label={t('production.filter.section')}
+              value={f.section}
+              onChange={(section) => set({ section })}
+              options={withAll(sections)}
+            />
+          )}
+        </ListToolbar>
       )}
-
-      <FilterSheet
-        open={filtersOpen}
-        onClose={() => setFiltersOpen(false)}
-        onClear={clearFilters}
-        activeCount={activeFilterCount}
-      >
-        {filterFields}
-      </FilterSheet>
 
       {isLoading && <ListSkeleton />}
 
-      {recipes && visible.length === 0 && (
+      {recipes && matching.length === 0 && (
         <EmptyState
           icon="production"
           title={recipes.length === 0 ? t('production.emptyAll') : t('production.empty')}
+          body={narrowed ? t('list.noMatch.hint') : undefined}
           action={
-            canEdit
+            narrowed
+              ? { label: t('action.clearFilters'), onClick: reset }
+              : canEdit
               ? {
                   label: t('action.newProduction'),
                   icon: 'plus',
@@ -197,7 +169,13 @@ export function ProductionListPage() {
                       className="cursor-pointer transition-colors hover:bg-surface-sunken"
                     >
                       <td className="px-4 py-2.5">
-                        <BiName en={r.name_en} ar={r.name_ar} className="font-medium" />
+                        <Link
+                          to={`/recipes/production/${r.id}`}
+                          onClick={(e) => e.stopPropagation()}
+                          className="hover:underline"
+                        >
+                          <BiName en={r.name_en} ar={r.name_ar} className="font-medium" />
+                        </Link>
                         {r.version > 1 && (
                           <span className="ms-2 text-2xs text-ink-subtle">v{r.version}</span>
                         )}
@@ -236,7 +214,7 @@ export function ProductionListPage() {
                   </div>
                   <div className="mt-2 flex items-center justify-between text-[13px]">
                     <span className="text-ink-subtle">
-                      {r.prep_kitchen_name || '—'} · #{r.recipe_code}
+                      {[r.prep_kitchen_name, r.recipe_code && `#${r.recipe_code}`].filter(Boolean).join(' · ') || '—'}
                     </span>
                     <span className="tnum text-ink-subtle">
                       {r.output_qty} {r.output_unit_code ?? ''}
@@ -246,28 +224,10 @@ export function ProductionListPage() {
               </li>
             ))}
           </ul>
+          {hasMore && <div ref={sentinel} className="h-16" aria-hidden />}
         </>
       )}
     </Page>
-  )
-}
-
-function FilterGroup({
-  label,
-  value,
-  onChange,
-  options,
-}: {
-  label: string
-  value: string
-  onChange: (v: string) => void
-  options: { value: string; label: string }[]
-}) {
-  return (
-    <div className="flex flex-col gap-1.5 lg:flex-row lg:items-center lg:gap-2">
-      <span className="text-2xs font-semibold uppercase tracking-wide text-ink-subtle">{label}</span>
-      <SegmentedButtons options={options} value={value} onChange={onChange} label={label} />
-    </div>
   )
 }
 

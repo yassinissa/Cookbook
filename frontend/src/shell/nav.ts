@@ -59,7 +59,7 @@ export const NAV: NavSection[] = [
 export const BOTTOM_NAV: NavItem[] = [
   { to: '/', labelKey: 'nav.dashboard', icon: 'dashboard', ready: true, capability: 'dashboard.view' },
   { to: '/kitchen', labelKey: 'nav.kitchen', icon: 'store', ready: true },
-  { to: '/recipes/dishes', labelKey: 'nav.dishes', icon: 'dish', ready: true, capability: 'dish.view' },
-  { to: '/recipes/production', labelKey: 'nav.production', icon: 'production', ready: true, capability: 'production.view' },
+  { to: '/recipes/dishes', labelKey: 'kitchen.tab.dishes', icon: 'dish', ready: true, capability: 'dish.view' },
+  { to: '/recipes/production', labelKey: 'kitchen.tab.production', icon: 'production', ready: true, capability: 'production.view' },
   { to: '/more', labelKey: 'nav.more', icon: 'more', ready: true },
 ]

@@ -1,21 +1,24 @@
-import { useMemo, useState } from 'react'
+import { useMemo } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 
 import { Card } from '@/components/Card'
 import { Icon } from '@/components/Icon'
-import { Input } from '@/components/Input'
-import { Page, PageHeader, SegmentedButtons, FilterTrigger, FilterSheet, BiName } from '@/components/Page'
+import { FilterButtons, FilterSelect, ListToolbar } from '@/components/ListToolbar'
+import { Page, PageHeader, BiName } from '@/components/Page'
 import { Pill } from '@/components/Pill'
 import { Stat } from '@/components/Stat'
 import { EmptyState, ErrorState, Skeleton } from '@/components/States'
 import { useDishStandards } from '@/lib/queries'
 import { shortDate } from '@/lib/format'
+import { matchesText } from '@/lib/recipeFilters'
+import { useProgressive } from '@/lib/useProgressive'
+import { useStickyParams } from '@/lib/useStickyParams'
 import { useI18n } from '@/i18n'
 import type { DishStandardListItem } from '@/types/api'
 
-type StatusKey = 'all' | 'approved' | 'review' | 'missing'
+const DEFAULTS = { q: '', branch: 'all', status: 'all' }
 
-function statusOf(r: DishStandardListItem): Exclude<StatusKey, 'all'> {
+function statusOf(r: DishStandardListItem): 'approved' | 'review' | 'missing' {
   if (!r.has_standard) return 'missing'
   if (r.needs_review) return 'review'
   return 'approved'
@@ -43,77 +46,32 @@ export function StandardsListPage() {
   const navigate = useNavigate()
   const { data: rows, isLoading, isError, refetch } = useDishStandards()
 
-  const [q, setQ] = useState('')
-  const [branch, setBranch] = useState('all')
-  const [status, setStatus] = useState<StatusKey>('all')
-  const [filtersOpen, setFiltersOpen] = useState(false)
-  const activeFilterCount = [branch !== 'all', status !== 'all'].filter(Boolean).length
-  const clearFilters = () => {
-    setBranch('all')
-    setStatus('all')
-  }
+  const { values: f, set, reset, activeCount } = useStickyParams('standards', DEFAULTS)
 
   const branches = useMemo(
     () => Array.from(new Set((rows ?? []).map((r) => r.branch_name).filter(Boolean))).sort(),
     [rows],
   )
 
-  const summary = useMemo(() => {
-    const list = rows ?? []
-    const withStd = list.filter((r) => r.has_standard).length
-    const review = list.filter((r) => r.has_standard && r.needs_review).length
-    const missing = list.length - withStd
-    return { total: list.length, withStd, review, missing }
-  }, [rows])
-
-  const missingDishes = useMemo(
-    () => (rows ?? []).filter((r) => !r.has_standard),
-    [rows],
+  // the figures follow the branch picked, so a brand can read its own coverage
+  const scoped = useMemo(
+    () => (rows ?? []).filter((r) => f.branch === 'all' || r.branch_name === f.branch),
+    [rows, f.branch],
   )
+  const summary = useMemo(() => {
+    const withStd = scoped.filter((r) => r.has_standard).length
+    const review = scoped.filter((r) => r.has_standard && r.needs_review).length
+    return { total: scoped.length, withStd, review, missing: scoped.length - withStd }
+  }, [scoped])
+  const missingDishes = useMemo(() => scoped.filter((r) => !r.has_standard), [scoped])
 
-  const visible = useMemo(() => {
-    let list = rows ?? []
-    const query = q.trim().toLowerCase()
-    if (query)
-      list = list.filter(
-        (r) =>
-          r.name_en.toLowerCase().includes(query) ||
-          r.name_ar.includes(q) ||
-          r.recipe_code.toLowerCase().includes(query),
-      )
-    if (branch !== 'all') list = list.filter((r) => r.branch_name === branch)
-    if (status !== 'all') list = list.filter((r) => statusOf(r) === status)
-    return list
-  }, [rows, q, branch, status])
+  const matching = useMemo(
+    () => scoped.filter((r) => matchesText(r, f.q) && (f.status === 'all' || statusOf(r) === f.status)),
+    [scoped, f.q, f.status],
+  )
+  const { visible, sentinel, hasMore } = useProgressive(matching, `standards:${JSON.stringify(f)}`)
 
   const coveragePct = summary.total ? Math.round((summary.withStd / summary.total) * 100) : 0
-
-  const filterFields = (
-    <>
-      {branches.length > 1 && (
-        <FilterGroup
-          label={t('standards.filter.branch')}
-          value={branch}
-          onChange={setBranch}
-          options={[
-            { value: 'all', label: t('standards.filter.all') },
-            ...branches.map((b) => ({ value: b, label: b })),
-          ]}
-        />
-      )}
-      <FilterGroup
-        label={t('standards.filter.status')}
-        value={status}
-        onChange={(v) => setStatus(v as StatusKey)}
-        options={[
-          { value: 'all', label: t('standards.filter.all') },
-          { value: 'approved', label: t('standards.filter.approved') },
-          { value: 'review', label: t('standards.filter.review') },
-          { value: 'missing', label: t('standards.filter.missing') },
-        ]}
-      />
-    </>
-  )
 
   return (
     <Page stagger>
@@ -130,6 +88,7 @@ export function StandardsListPage() {
         <>
           <div className="mb-5 grid grid-cols-2 gap-3 sm:grid-cols-3">
             <Stat
+              className="col-span-2 sm:col-span-1"
               label={t('standards.kpi.coverage')}
               value={summary.withStd}
               suffix={`/${summary.total}`}
@@ -165,7 +124,7 @@ export function StandardsListPage() {
                     <Link
                       key={d.id}
                       to={`/standards/${d.id}`}
-                      className="rounded-full border border-hairline-strong px-2.5 py-1 text-xs font-medium text-ink-muted transition-colors hover:bg-surface-sunken"
+                      className="rounded-full border border-hairline-strong px-3 py-2 text-xs font-medium text-ink-muted transition-colors hover:bg-surface-sunken lg:px-2.5 lg:py-1"
                     >
                       {d.name_en}
                     </Link>
@@ -180,37 +139,43 @@ export function StandardsListPage() {
             </Card>
           )}
 
-          <div className="mb-4 flex flex-col gap-3 lg:flex-row lg:items-start lg:justify-between">
-            <div className="flex items-center gap-2">
-              <div className="relative max-w-xs flex-1 lg:flex-none">
-                <span className="pointer-events-none absolute start-2.5 top-1/2 -translate-y-1/2 text-ink-subtle">
-                  <Icon name="search" size={15} />
-                </span>
-                <Input
-                  className="ps-8"
-                  placeholder={t('dishes.search')}
-                  value={q}
-                  onChange={(e) => setQ(e.target.value)}
-                />
-              </div>
-              <FilterTrigger onClick={() => setFiltersOpen(true)} activeCount={activeFilterCount} />
-            </div>
-            <div className="hidden flex-wrap items-center gap-x-4 gap-y-2 lg:flex">{filterFields}</div>
-          </div>
-
-          <FilterSheet
-            open={filtersOpen}
-            onClose={() => setFiltersOpen(false)}
-            onClear={clearFilters}
-            activeCount={activeFilterCount}
+          <ListToolbar
+            search={f.q}
+            onSearch={(q) => set({ q })}
+            placeholder={t('dishes.search')}
+            activeCount={activeCount(['q'])}
+            onClear={() => set({ branch: 'all', status: 'all' })}
           >
-            {filterFields}
-          </FilterSheet>
+            {branches.length > 1 && (
+              <FilterSelect
+                label={t('standards.filter.branch')}
+                value={f.branch}
+                onChange={(branch) => set({ branch })}
+                options={[
+                  { value: 'all', label: t('standards.filter.all') },
+                  ...branches.map((b) => ({ value: b, label: b })),
+                ]}
+              />
+            )}
+            <FilterButtons
+              label={t('standards.filter.status')}
+              value={f.status}
+              onChange={(status) => set({ status })}
+              options={[
+                { value: 'all', label: t('standards.filter.all') },
+                { value: 'approved', label: t('standards.filter.approved') },
+                { value: 'review', label: t('standards.filter.review') },
+                { value: 'missing', label: t('standards.filter.missing') },
+              ]}
+            />
+          </ListToolbar>
 
-          {visible.length === 0 ? (
+          {matching.length === 0 ? (
             <EmptyState
               icon="standards"
               title={rows.length === 0 ? t('standards.emptyAll') : t('standards.empty')}
+              body={rows.length ? t('list.noMatch.hint') : undefined}
+              action={rows.length ? { label: t('action.clearFilters'), onClick: reset } : undefined}
             />
           ) : (
             <>
@@ -251,7 +216,13 @@ export function StandardsListPage() {
                           className="cursor-pointer transition-colors hover:bg-surface-sunken"
                         >
                           <td className="px-4 py-2.5">
-                            <BiName en={r.name_en} ar={r.name_ar} className="font-medium" />
+                            <Link
+                              to={`/standards/${r.id}`}
+                              onClick={(e) => e.stopPropagation()}
+                              className="hover:underline"
+                            >
+                              <BiName en={r.name_en} ar={r.name_ar} className="font-medium" />
+                            </Link>
                             <span className="ms-2 font-mono text-2xs text-ink-subtle">
                               {r.recipe_code}
                             </span>
@@ -300,7 +271,7 @@ export function StandardsListPage() {
                       </div>
                       <div className="mt-2 flex items-center justify-between text-[13px]">
                         <span className="text-ink-subtle">
-                          {r.branch_name} · #{r.recipe_code}
+                          {[r.branch_name, r.recipe_code && `#${r.recipe_code}`].filter(Boolean).join(' · ')}
                         </span>
                         <CoverageBar
                           filled={r.spec_coverage.filled}
@@ -311,6 +282,7 @@ export function StandardsListPage() {
                   </li>
                 ))}
               </ul>
+              {hasMore && <div ref={sentinel} className="h-16" aria-hidden />}
             </>
           )}
         </>
@@ -336,25 +308,6 @@ function CoverageBar({ filled, total }: { filled: number; total: number }) {
         {filled}/{total}
       </span>
     </span>
-  )
-}
-
-function FilterGroup({
-  label,
-  value,
-  onChange,
-  options,
-}: {
-  label: string
-  value: string
-  onChange: (v: string) => void
-  options: { value: string; label: string }[]
-}) {
-  return (
-    <div className="flex flex-col gap-1.5 lg:flex-row lg:items-center lg:gap-2">
-      <span className="text-2xs font-semibold uppercase tracking-wide text-ink-subtle">{label}</span>
-      <SegmentedButtons options={options} value={value} onChange={onChange} label={label} />
-    </div>
   )
 }
 

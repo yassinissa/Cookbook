@@ -40,7 +40,7 @@ class DishStandardViewSet(
     queryset = (
         DishRecipe.objects.filter(is_current=True)
         .select_related('category', 'section', 'branch_ref', 'standard', 'standard__qa_approved_by')
-        .order_by('name_en')
+        .order_by('name_en', 'id')
     )
 
     def get_serializer_class(self):

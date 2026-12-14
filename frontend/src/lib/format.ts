@@ -46,6 +46,13 @@ export function percent(value: unknown, digits = 1, dash = DASH): string {
   return n === null ? dash : `${n.toFixed(digits)}%`
 }
 
+/** Cost as a % of selling price; null without a price. */
+export function foodCostPct(cost: unknown, price: unknown): number | null {
+  const c = toNumber(cost)
+  const p = toNumber(price)
+  return c === null || p === null || p <= 0 ? null : (c / p) * 100
+}
+
 export function number(value: unknown, digits = 0, dash = DASH): string {
   const n = toNumber(value)
   if (n === null) return dash

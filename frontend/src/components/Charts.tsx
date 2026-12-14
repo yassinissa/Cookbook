@@ -130,7 +130,7 @@ export function TrendChart({
 
   return (
     <div className="rounded-card border border-hairline bg-surface p-4">
-      <h3 className="mb-2 text-sm font-semibold text-ink">{title}</h3>
+      {title && <h3 className="mb-2 text-sm font-semibold text-ink">{title}</h3>}
       <div className="scroll-x">
         <svg
           viewBox={`0 0 ${W} ${H}`}

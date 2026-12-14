@@ -41,6 +41,11 @@ DATABASES = {
         'PASSWORD': config('DB_PASSWORD'),
         'HOST': config('DB_HOST', default='localhost'),
         'PORT': config('DB_PORT', default='5432'),
+        # Reuse each thread's connection instead of a new TCP + TLS + auth
+        # handshake on every request; health-checked so a Postgres restart
+        # costs a reconnect, not an error.
+        'CONN_MAX_AGE': config('DB_CONN_MAX_AGE', default=300, cast=int),
+        'CONN_HEALTH_CHECKS': True,
     }
 }
 

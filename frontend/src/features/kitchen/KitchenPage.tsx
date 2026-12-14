@@ -1,15 +1,27 @@
-import { useMemo, useState } from 'react'
+import { useMemo } from 'react'
 import { Link } from 'react-router-dom'
 
 import { Card } from '@/components/Card'
 import { DishImage } from '@/components/DishImage'
 import { Icon } from '@/components/Icon'
+import { ChipRow } from '@/components/ListToolbar'
 import { BiName, Page, PageHeader, SegmentedButtons } from '@/components/Page'
 import { EmptyState, ErrorState, Skeleton } from '@/components/States'
-import { useDishRecipes, useProductionRecipes } from '@/lib/queries'
+import { useDishRecipes, useProductionRecipes, useReference } from '@/lib/queries'
+import { categoryOptions, matchesText } from '@/lib/recipeFilters'
+import { useProgressive } from '@/lib/useProgressive'
+import { useSearchParamInput } from '@/lib/useSearchParamInput'
+import { useStickyParams } from '@/lib/useStickyParams'
 import { useAuth } from '@/auth/AuthProvider'
 import { useI18n } from '@/i18n'
-import type { DishRecipeListItem, ProductionRecipeListItem } from '@/types/api'
+import type { DishRecipeListItem } from '@/types/api'
+
+const DEFAULTS = { q: '', tab: '', branch: 'all', category: 'all', kitchen: 'all' }
+
+interface GridProps {
+  f: typeof DEFAULTS
+  set: (patch: Partial<typeof DEFAULTS>) => void
+}
 
 /*
  * The staff-facing "what do I cook and how" screen — a photo-forward,
@@ -20,14 +32,23 @@ import type { DishRecipeListItem, ProductionRecipeListItem } from '@/types/api'
  */
 export function KitchenPage() {
   const { t } = useI18n()
-  const { can } = useAuth()
+  const { can, loading } = useAuth()
   const showDishes = can('dish.view')
   const showProduction = can('production.view')
-  const [tab, setTab] = useState<'dishes' | 'production'>(showDishes ? 'dishes' : 'production')
-  const [q, setQ] = useState('')
+  const { values: f, set } = useStickyParams('kitchen', DEFAULTS)
+  const [text, setText] = useSearchParamInput(f.q, (q) => set({ q }), 150)
 
-  const activeTab = showDishes && showProduction ? tab : showDishes ? 'dishes' : 'production'
+  // Worked out on every render, not once on mount: the page opens before the
+  // account has loaded, when no capability is granted yet.
+  const activeTab = showDishes && (f.tab !== 'production' || !showProduction) ? 'dishes' : 'production'
 
+  if (loading) {
+    return (
+      <Page>
+        <CardGridSkeleton />
+      </Page>
+    )
+  }
   if (!showDishes && !showProduction) {
     return (
       <Page stagger>
@@ -52,8 +73,8 @@ export function KitchenPage() {
         <div className="flex items-center gap-3 px-4 py-3.5 sm:px-5">
           <Icon name="search" size={20} className="flex-none text-ink-subtle" />
           <input
-            value={q}
-            onChange={(e) => setQ(e.target.value)}
+            value={text}
+            onChange={(e) => setText(e.target.value)}
             placeholder={t('kitchen.searchLarge')}
             aria-label={t('kitchen.searchLarge')}
             className="w-full border-0 bg-transparent font-display text-lg text-ink placeholder:text-ink-subtle focus:outline-none"
@@ -69,113 +90,104 @@ export function KitchenPage() {
               { value: 'production', label: t('kitchen.tab.production') },
             ]}
             value={activeTab}
-            onChange={(v) => setTab(v as 'dishes' | 'production')}
+            onChange={(tab) => set({ tab })}
             label={t('kitchen.tab.label')}
           />
         </div>
       )}
 
-      {activeTab === 'dishes' ? <DishGrid q={q} /> : <ProductionGrid q={q} />}
+      {activeTab === 'dishes' ? <DishGrid f={f} set={set} /> : <ProductionGrid f={f} set={set} />}
     </Page>
   )
 }
 
-function CategoryChips({
-  options,
-  value,
-  onChange,
-}: {
-  options: string[]
-  value: string
-  onChange: (v: string) => void
-}) {
-  const { t } = useI18n()
-  if (options.length < 2) return null
-  return (
-    <div className="mb-5 flex flex-wrap gap-1.5">
-      <CategoryChip active={value === 'all'} onClick={() => onChange('all')}>
-        {t('kitchen.allCategories')}
-      </CategoryChip>
-      {options.map((o) => (
-        <CategoryChip key={o} active={value === o} onClick={() => onChange(o)}>
-          {o}
-        </CategoryChip>
-      ))}
-    </div>
-  )
-}
-
-function CategoryChip({
-  active,
-  onClick,
-  children,
-}: {
-  active: boolean
-  onClick: () => void
-  children: React.ReactNode
-}) {
-  return (
-    <button
-      type="button"
-      onClick={onClick}
-      className={
-        'rounded-full border px-3 py-1.5 text-[13px] font-medium transition-colors ' +
-        (active
-          ? 'border-accent bg-accent text-accent-on'
-          : 'border-hairline-strong text-ink-muted hover:bg-surface-sunken')
-      }
-    >
-      {children}
-    </button>
-  )
-}
-
-function DishGrid({ q }: { q: string }) {
-  const { t } = useI18n()
+function DishGrid({ f, set }: GridProps) {
+  const { t, locale } = useI18n()
   const { data: recipes, isLoading, isError, refetch } = useDishRecipes()
-  const [category, setCategory] = useState('all')
+  const { data: ref } = useReference()
 
+  const branches = useMemo(() => {
+    const counts = new Map<string, number>()
+    for (const r of recipes ?? []) {
+      if (r.branch_name) counts.set(r.branch_name, (counts.get(r.branch_name) ?? 0) + 1)
+    }
+    const known = new Map((ref?.branches ?? []).map((b) => [b.name_en, b]))
+    return [...counts]
+      .map(([value, count]) => ({
+        value,
+        count,
+        label: (locale === 'ar' && known.get(value)?.name_ar) || value,
+        order: known.get(value)?.sort_order ?? 9999,
+      }))
+      .sort((a, b) => a.order - b.order)
+  }, [recipes, ref, locale])
+
+  // Categories belong to a brand's menu: offered once a brand is picked, or
+  // straight away for staff who only ever see one.
+  const branch = branches.length === 1 ? branches[0].value : f.branch
+  const branchDishes = useMemo(
+    () => (branch === 'all' ? null : (recipes ?? []).filter((r) => r.branch_name === branch)),
+    [recipes, branch],
+  )
   const categories = useMemo(
-    () => Array.from(new Set((recipes ?? []).map((r) => r.category_name).filter(Boolean))).sort() as string[],
-    [recipes],
+    () => (branchDishes ? categoryOptions(branchDishes, ref?.categories, locale) : []),
+    [branchDishes, ref, locale],
   )
 
-  const visible = useMemo(() => {
-    let list = recipes ?? []
-    const query = q.trim().toLowerCase()
-    if (query) {
-      list = list.filter(
-        (r: DishRecipeListItem) => r.name_en.toLowerCase().includes(query) || r.name_ar.includes(q),
-      )
-    }
-    if (category !== 'all') list = list.filter((r) => r.category_name === category)
-    return list
-  }, [recipes, q, category])
+  // Browsing reads like a menu board: one brand under its categories, or all
+  // dishes under their brand. A search is one flat list.
+  const searching = !!f.q.trim()
+  const ordered = useMemo(() => {
+    const list = (branchDishes ?? recipes ?? []).filter(
+      (r) =>
+        matchesText(r, f.q) && (!branchDishes || f.category === 'all' || r.category === f.category),
+    )
+    if (searching) return list
+    const rank = new Map((branchDishes ? categories : branches).map((o, i) => [o.value, i]))
+    const pos = (r: DishRecipeListItem) =>
+      rank.get((branchDishes ? r.category : r.branch_name) ?? '') ?? rank.size
+    return list.sort((a, b) => pos(a) - pos(b))
+  }, [recipes, branchDishes, branches, categories, f.q, f.category, searching])
 
-  // Grouped by category when browsing (menu-board feel); a search collapses
-  // to one flat, relevance-free result list instead.
+  const { visible, sentinel, hasMore } = useProgressive(ordered, `kitchen:${JSON.stringify(f)}`, 48)
+
   const groups = useMemo(() => {
-    if (q.trim()) return [{ label: null, items: visible }]
-    const byCategory = new Map<string, DishRecipeListItem[]>()
-    const uncategorized = t('kitchen.uncategorized')
+    if (searching) return [{ label: null, items: visible }]
+    const labels = new Map((branchDishes ? categories : branches).map((o) => [o.value, o.label]))
+    const out: { label: string | null; items: DishRecipeListItem[] }[] = []
     for (const r of visible) {
-      const key = r.category_name || uncategorized
-      if (!byCategory.has(key)) byCategory.set(key, [])
-      byCategory.get(key)!.push(r)
+      const label =
+        labels.get((branchDishes ? r.category : r.branch_name) ?? '') ?? t('kitchen.uncategorized')
+      if (out[out.length - 1]?.label !== label) out.push({ label, items: [] })
+      out[out.length - 1].items.push(r)
     }
-    // named categories first (alphabetically), the "more" bucket always last
-    return [...byCategory.entries()]
-      .sort(([a], [b]) => (a === uncategorized ? 1 : b === uncategorized ? -1 : a.localeCompare(b)))
-      .map(([label, items]) => ({ label, items }))
-  }, [visible, q, t])
+    return out
+  }, [visible, searching, branchDishes, categories, branches, t])
 
   if (isLoading) return <CardGridSkeleton />
   if (isError) return <ErrorState title={t('state.errorGeneric')} onRetry={() => refetch()} />
 
   return (
     <>
-      <CategoryChips options={categories} value={category} onChange={setCategory} />
-      {visible.length === 0 ? (
+      {branches.length > 1 && (
+        <ChipRow
+          className="mb-3"
+          label={t('dishes.filter.branch')}
+          value={branch}
+          onChange={(b) => set({ branch: b, category: 'all' })}
+          options={[{ value: 'all', label: t('kitchen.allCategories') }, ...branches]}
+        />
+      )}
+      {categories.length > 1 && (
+        <ChipRow
+          className="mb-5"
+          label={t('dishes.filter.category')}
+          value={f.category}
+          onChange={(category) => set({ category })}
+          options={[{ value: 'all', label: t('kitchen.allCategories') }, ...categories]}
+        />
+      )}
+      {ordered.length === 0 ? (
         <EmptyState
           icon="dish"
           title={recipes && recipes.length === 0 ? t('kitchen.dishes.emptyAll') : t('kitchen.empty')}
@@ -208,16 +220,16 @@ function DishGrid({ q }: { q: string }) {
               </div>
             </div>
           ))}
+          {hasMore && <div ref={sentinel} className="h-16" aria-hidden />}
         </div>
       )}
     </>
   )
 }
 
-function ProductionGrid({ q }: { q: string }) {
+function ProductionGrid({ f, set }: GridProps) {
   const { t } = useI18n()
   const { data: recipes, isLoading, isError, refetch } = useProductionRecipes()
-  const [kitchen, setKitchen] = useState('all')
 
   const kitchens = useMemo(
     () =>
@@ -225,24 +237,31 @@ function ProductionGrid({ q }: { q: string }) {
     [recipes],
   )
 
-  const visible = useMemo(() => {
-    let list = recipes ?? []
-    const query = q.trim().toLowerCase()
-    if (query) {
-      list = list.filter(
-        (r: ProductionRecipeListItem) => r.name_en.toLowerCase().includes(query) || r.name_ar.includes(q),
-      )
-    }
-    if (kitchen !== 'all') list = list.filter((r) => r.prep_kitchen_name === kitchen)
-    return list
-  }, [recipes, q, kitchen])
+  const visible = useMemo(
+    () =>
+      (recipes ?? []).filter(
+        (r) => matchesText(r, f.q) && (f.kitchen === 'all' || r.prep_kitchen_name === f.kitchen),
+      ),
+    [recipes, f.q, f.kitchen],
+  )
 
   if (isLoading) return <CardGridSkeleton />
   if (isError) return <ErrorState title={t('state.errorGeneric')} onRetry={() => refetch()} />
 
   return (
     <>
-      <CategoryChips options={kitchens} value={kitchen} onChange={setKitchen} />
+      {kitchens.length > 1 && (
+        <ChipRow
+          className="mb-5"
+          label={t('production.filter.kitchen')}
+          value={f.kitchen}
+          onChange={(kitchen) => set({ kitchen })}
+          options={[
+            { value: 'all', label: t('kitchen.allCategories') },
+            ...kitchens.map((k) => ({ value: k, label: k })),
+          ]}
+        />
+      )}
       {visible.length === 0 ? (
         <EmptyState
           icon="production"

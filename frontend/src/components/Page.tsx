@@ -77,10 +77,10 @@ export function SegmentedButtons<T extends string>({
           aria-pressed={value === o.value}
           onClick={() => onChange(o.value)}
           className={cn(
-            'h-8 rounded-md px-2.5 text-[13px] font-medium transition-colors duration-150',
+            'h-10 rounded-md px-3 text-[13px] lg:h-8 lg:px-2.5 font-medium transition-colors duration-150',
             'focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-[var(--focus)]',
             value === o.value
-              ? 'bg-accent text-white'
+              ? 'bg-accent text-accent-on'
               : 'border border-hairline-strong bg-surface text-ink-muted hover:bg-surface-sunken',
           )}
         >

@@ -1,9 +1,13 @@
-import { Outlet, useLocation } from 'react-router-dom'
+import { Outlet, ScrollRestoration, useLocation } from 'react-router-dom'
 
 import { BottomNav } from './BottomNav'
 import { Sidebar } from './Sidebar'
 import { TopBar } from './TopBar'
 import { useI18n } from '@/i18n'
+
+// Lists go back to where they were left however they are reopened (browser
+// back, the page's own Back button, the sidebar); any other page opens at its top.
+const REMEMBER_SCROLL = new Set(['/recipes/dishes', '/recipes/production', '/standards', '/kitchen'])
 
 export function AppShell() {
   const { t } = useI18n()
@@ -25,6 +29,7 @@ export function AppShell() {
         </main>
       </div>
       {!standMode && <BottomNav />}
+      <ScrollRestoration getKey={(l) => (REMEMBER_SCROLL.has(l.pathname) ? l.pathname : l.key)} />
     </div>
   )
 }

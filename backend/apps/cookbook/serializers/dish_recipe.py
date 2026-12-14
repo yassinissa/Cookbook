@@ -129,7 +129,8 @@ class DishRecipeActivityLogSerializer(serializers.ModelSerializer):
 class DishRecipeListSerializer(HidesCostingFields, serializers.ModelSerializer):
     category_name = serializers.CharField(source='category.name', read_only=True, default=None)
     section_name  = serializers.CharField(source='section.name', read_only=True, default=None)
-    ingredient_count = serializers.IntegerField(source='ingredients.count', read_only=True)
+    ingredient_count = serializers.SerializerMethodField()
+    has_uncosted_lines = serializers.SerializerMethodField()
     has_standard = serializers.SerializerMethodField()
     is_published = serializers.SerializerMethodField()
     image_url = serializers.SerializerMethodField()
@@ -141,11 +142,21 @@ class DishRecipeListSerializer(HidesCostingFields, serializers.ModelSerializer):
             'id', 'name_en', 'name_ar', 'recipe_code', 'branch_ref', 'branch_name',
             'category', 'category_name', 'section', 'section_name', 'pos_item_name',
             'selling_price', 'cost', 'image_url', 'rating', 'rating_status', 'has_standard',
-            'is_published', 'version', 'is_current', 'ingredient_count', 'created_at',
+            'is_published', 'version', 'is_current', 'ingredient_count', 'has_uncosted_lines',
+            'created_at',
         ]
 
     def get_branch_name(self, obj):
         return obj.branch_ref.name_en if obj.branch_ref_id else ''
+
+    def get_ingredient_count(self, obj):
+        # annotated by the list view; counted for a single instance
+        annotated = getattr(obj, '_ingredient_count', None)
+        return obj.ingredients.count() if annotated is None else annotated
+
+    def get_has_uncosted_lines(self, obj):
+        annotated = getattr(obj, '_has_uncosted_lines', None)
+        return bool((obj.cost_breakdown or {}).get('issues')) if annotated is None else annotated
 
     def get_has_standard(self, obj):
         return hasattr(obj, 'standard') and obj.standard is not None

@@ -286,6 +286,8 @@ export interface DishRecipeListItem {
   version: number
   is_current: boolean
   ingredient_count: number
+  /** some ingredient line could not be costed */
+  has_uncosted_lines?: boolean
   created_at: string
 }
 

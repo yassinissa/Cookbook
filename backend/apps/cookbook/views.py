@@ -1,3 +1,7 @@
+from django.db.models import (
+    BooleanField, Count, ExpressionWrapper, IntegerField, OuterRef, Q, Subquery, Value,
+)
+from django.db.models.functions import Coalesce
 from rest_framework import viewsets, mixins
 from rest_framework.exceptions import NotFound, ValidationError
 from rest_framework.permissions import IsAuthenticated
@@ -161,6 +165,7 @@ class RecipeViewSetBase(
     """
     permission_classes = [IsAuthenticated]
     detail_serializer_class = None  # set by subclass
+    list_related = ()               # FKs the list row reads; set by subclass
     # The list is paged (25) and the app fetches every page in parallel: with
     # no ORDER BY, Postgres may hand back overlapping pages, so some recipes
     # showed twice and others never (Luma's drinks, 2026-12-02). `id` breaks
@@ -171,8 +176,23 @@ class RecipeViewSetBase(
         """The list shows only current versions; archived revisions stay
         retrievable by id (?all_versions=1 also lists them)."""
         qs = super().get_queryset()
-        if self.action == 'list' and self.request.query_params.get('all_versions') != '1':
-            qs = qs.filter(is_current=True)
+        if self.action == 'list':
+            if self.request.query_params.get('all_versions') != '1':
+                qs = qs.filter(is_current=True)
+            line_model = qs.model._meta.get_field('ingredients').related_model
+            lines = (line_model.objects.filter(recipe=OuterRef('pk')).order_by()
+                     .values('recipe').annotate(n=Count('pk')).values('n'))
+            # A row needs none of the recipe's lines, steps or logs: loading
+            # them for every dish made this list take ~18s (2026-12-14).
+            # Clearing prefetches here keeps detail/edit untouched.
+            qs = (qs.prefetch_related(None)
+                  .select_related(None).select_related(*self.list_related)
+                  .defer('cost_breakdown', 'nutrition', 'notes')
+                  .annotate(
+                      _ingredient_count=Coalesce(Subquery(lines), Value(0), output_field=IntegerField()),
+                      _has_uncosted_lines=ExpressionWrapper(
+                          Q(cost_breakdown__issues__0__isnull=False), output_field=BooleanField()),
+                  ))
         return qs
 
     def _response_with_warnings(self, instance, status_code=200):
@@ -343,6 +363,7 @@ class DishRecipeViewSet(ScopedQuerySetMixin, RecipeViewSetBase):
         'category', 'section', 'service_style', 'approved_by', 'qa_approved_by', 'branch_ref',
     ).prefetch_related('ingredients__unit', 'steps', 'allergens', 'standard', 'price_history', 'activity_log')
     detail_serializer_class = DishRecipeDetailSerializer
+    list_related = ('category', 'section', 'branch_ref', 'standard')
     audit_area = ActivityArea.DISH
 
     def get_serializer_class(self):
@@ -385,6 +406,7 @@ class ProductionRecipeViewSet(ScopedQuerySetMixin, RecipeViewSetBase):
         'section', 'approved_by', 'qa_approved_by', 'output_unit', 'prep_kitchen_ref',
     ).prefetch_related('ingredients__unit', 'steps', 'cost_history', 'activity_log')
     detail_serializer_class = ProductionRecipeDetailSerializer
+    list_related = ('section', 'prep_kitchen_ref', 'branch_ref', 'output_unit')
     audit_area = ActivityArea.PRODUCTION
 
     def get_serializer_class(self):

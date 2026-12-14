@@ -53,9 +53,10 @@ export function DishImage({
   const [from, to] = PALETTES[h % PALETTES.length]
   const angle = 115 + (h % 40)
   const initials = name
-    .split(/\s+/)
+    .split(/[\s/-]+/)
+    .map((w) => w.match(/[\p{L}\p{N}]/u)?.[0] ?? '')
+    .filter(Boolean)
     .slice(0, 2)
-    .map((w) => w[0])
     .join('')
     .toUpperCase()
 
@@ -74,9 +75,25 @@ export function DishImage({
         </defs>
         <rect width="100%" height="100%" fill={`url(#grain-${h})`} />
       </svg>
-      <span className="absolute inset-0 flex items-center justify-center font-display text-[clamp(2rem,8vw,4rem)] font-medium text-white/85">
-        {initials}
-      </span>
+      {/* scales with its box, so it fits a 36px thumbnail and a full-width hero */}
+      <svg
+        viewBox="0 0 100 100"
+        aria-hidden="true"
+        className="absolute inset-0 m-auto h-full max-h-40 w-full font-display"
+      >
+        <text
+          x="50"
+          y="51"
+          textAnchor="middle"
+          dominantBaseline="central"
+          fontSize="40"
+          fontWeight="500"
+          fill="#fff"
+          fillOpacity="0.88"
+        >
+          {initials}
+        </text>
+      </svg>
     </div>
   )
 }

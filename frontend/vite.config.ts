@@ -31,7 +31,8 @@ export default defineConfig({
           {
             // Cookbook read endpoints. NetworkFirst so an online client always
             // gets fresh data; an offline one falls back to the last response
-            // it saw (a flaky link gives up after 4s and uses the cache).
+            // it saw (a flaky link gives up after 10s and uses the cache;
+            // at 4s a slow but healthy API was answered with old data).
             // Writes are POST/PATCH/DELETE — Workbox never caches those, so
             // they just fail offline and the form shows pwa.offline.saveBlocked.
             urlPattern: ({ url, request }) =>
@@ -39,7 +40,7 @@ export default defineConfig({
             handler: 'NetworkFirst',
             options: {
               cacheName: 'cookbook-api',
-              networkTimeoutSeconds: 4,
+              networkTimeoutSeconds: 10,
               expiration: { maxEntries: 250, maxAgeSeconds: 60 * 60 * 24 * 7 },
               cacheableResponse: { statuses: [0, 200] },
             },

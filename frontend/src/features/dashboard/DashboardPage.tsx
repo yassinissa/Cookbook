@@ -5,7 +5,6 @@ import { Sparkline, TrendChart } from '@/components/Charts'
 import { FoodCostValue, Meter } from '@/components/Meter'
 import { Icon, type IconName } from '@/components/Icon'
 import { Page, PageHeader, BiName } from '@/components/Page'
-import { Pill } from '@/components/Pill'
 import { Stat } from '@/components/Stat'
 import { EmptyState, ErrorState, Skeleton } from '@/components/States'
 import { useDashboard } from '@/lib/queries'
@@ -37,7 +36,7 @@ export function DashboardPage() {
             <OverTargetCard data={data} t={t} />
           </div>
           <BranchHealthCard data={data} t={t} locale={locale} />
-          <div className="grid gap-5 lg:grid-cols-[1.5fr_1fr]">
+          <div className="grid gap-5 lg:grid-cols-[1.5fr_1fr] [&>*]:min-w-0">
             <TrendCard data={data} t={t} />
             <ActivityCard data={data} t={t} locale={locale} />
           </div>
@@ -88,9 +87,12 @@ function AttentionCard({ data, t }: { data: Dashboard; t: T }) {
         title={t('dash.attention.title')}
         action={
           data.attention.count > 0 ? (
-            <Pill tone="warning" icon="warning">
-              {data.attention.count}
-            </Pill>
+            <Link
+              to="/recipes/dishes?show=attention"
+              className="text-[13px] font-medium text-accent-ink hover:underline"
+            >
+              {t('dash.viewAll', { n: data.attention.count })}
+            </Link>
           ) : undefined
         }
       />
@@ -117,8 +119,11 @@ function AttentionCard({ data, t }: { data: Dashboard; t: T }) {
                       ))}
                     </p>
                   </div>
-                  <span className="tnum flex-none font-mono text-xs text-ink-subtle">
-                    #{item.recipe_code}
+                  <span className="flex-none text-end text-xs text-ink-subtle">
+                    {item.branch}
+                    {item.recipe_code && (
+                      <span className="tnum block font-mono text-2xs">#{item.recipe_code}</span>
+                    )}
                   </span>
                   <Icon
                     name="chevronRight"
@@ -138,7 +143,19 @@ function AttentionCard({ data, t }: { data: Dashboard; t: T }) {
 function OverTargetCard({ data, t }: { data: Dashboard; t: T }) {
   return (
     <Card elevated rail={data.over_target.length > 0 ? 'alert' : 'idle'}>
-      <CardHeader title={t('dash.overTarget.title')} />
+      <CardHeader
+        title={t('dash.overTarget.title')}
+        action={
+          data.food_cost.over_target > 0 ? (
+            <Link
+              to="/recipes/dishes?show=over&sort=cost-desc"
+              className="text-[13px] font-medium text-accent-ink hover:underline"
+            >
+              {t('dash.viewAll', { n: data.food_cost.over_target })}
+            </Link>
+          ) : undefined
+        }
+      />
       <CardBody flush>
         {data.over_target.length === 0 ? (
           <div className="p-5">
@@ -147,19 +164,19 @@ function OverTargetCard({ data, t }: { data: Dashboard; t: T }) {
         ) : (
           <ul className="divide-y divide-hairline">
             {data.over_target.slice(0, 6).map((d) => (
-              <li key={d.id} className="flex items-center gap-4 px-4 py-3 sm:px-5">
-                <div className="min-w-0 flex-1">
-                  <Link
-                    to={`/recipes/dishes/${d.id}`}
-                    className="text-[13px] font-medium text-ink hover:text-accent-ink"
-                  >
-                    {d.name_en}
-                  </Link>
-                  <p className="text-xs text-ink-subtle">{d.branch}</p>
-                </div>
-                <div className="w-28 flex-none">
-                  <Meter value={Number(d.food_cost_pct)} size="sm" showTarget />
-                </div>
+              <li key={d.id}>
+                <Link
+                  to={`/recipes/dishes/${d.id}`}
+                  className="flex items-center gap-4 px-4 py-3 transition-colors hover:bg-surface-sunken sm:px-5"
+                >
+                  <div className="min-w-0 flex-1">
+                    <p className="text-[13px] font-medium text-ink">{d.name_en}</p>
+                    <p className="text-xs text-ink-subtle">{d.branch}</p>
+                  </div>
+                  <div className="w-28 flex-none">
+                    <Meter value={Number(d.food_cost_pct)} size="sm" showTarget />
+                  </div>
+                </Link>
               </li>
             ))}
           </ul>
