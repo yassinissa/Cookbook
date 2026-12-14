@@ -1,53 +1,55 @@
-import { lazy, Suspense, type ReactElement } from 'react'
+import { lazy, Suspense, type ComponentType, type ReactElement } from 'react'
 import { Navigate, createBrowserRouter } from 'react-router-dom'
 
 import { RequireAuth, RequireCapability } from '@/auth/guards'
 import type { CapabilityCode } from '@/types/access'
 import { AppShell } from '@/shell/AppShell'
 import { LoginPage } from '@/features/auth/LoginPage'
-import { DashboardPage } from '@/features/dashboard/DashboardPage'
-import { KitchenPage } from '@/features/kitchen/KitchenPage'
-import { KitchenDishPage } from '@/features/kitchen/KitchenDishPage'
-import { KitchenProductionPage } from '@/features/kitchen/KitchenProductionPage'
-import { DishListPage } from '@/features/dishes/DishListPage'
-import { DishEditorPage } from '@/features/dishes/DishEditorPage'
-import { DishDetailPage } from '@/features/dishes/DishDetailPage'
-import { PlatingEditorPage } from '@/features/dishes/PlatingEditorPage'
-import { ProductionListPage } from '@/features/production/ProductionListPage'
-import { ProductionEditorPage } from '@/features/production/ProductionEditorPage'
-import { ProductionDetailPage } from '@/features/production/ProductionDetailPage'
-import { StandardsListPage } from '@/features/standards/StandardsListPage'
-import { StandardDetailPage } from '@/features/standards/StandardDetailPage'
-import { StandardEditorPage } from '@/features/standards/StandardEditorPage'
-import { ActivityPage } from '@/features/activity/ActivityPage'
-import { RecipeChangesPage } from '@/features/changes/RecipeChangesPage'
-import { MenuListPage } from '@/features/menus/MenuListPage'
-import { MenuDetailPage } from '@/features/menus/MenuDetailPage'
-import { UsersPage } from '@/features/admin/UsersPage'
-import { RolesPage } from '@/features/admin/RolesPage'
-import { BranchesPage } from '@/features/admin/BranchesPage'
-import { PrepKitchensPage } from '@/features/admin/PrepKitchensPage'
-import { MorePage } from '@/features/more/MorePage'
-import { InventoryListPage } from '@/features/inventory/InventoryListPage'
-import { LabelSheetPage } from '@/features/labels/LabelSheetPage'
-import { SettingsPage } from '@/features/settings/SettingsPage'
-import { ModifiersPage } from '@/features/pos/ModifiersPage'
-import { DocumentsHubPage } from '@/features/documents/DocumentsHubPage'
-import { RecipeCardPage } from '@/features/documents/RecipeCardPage'
-import { StationPackPage } from '@/features/documents/StationPackPage'
-import { PrepBookPage } from '@/features/documents/PrepBookPage'
-import { ScoreSheetPage } from '@/features/documents/ScoreSheetPage'
 import { RouteError } from '@/app/RouteError'
 
 const cap = (c: CapabilityCode, element: ReactElement) => ({
   element: <RequireCapability cap={c}>{element}</RequireCapability>,
 })
 
-// The public QR / print menu — no auth, no app shell. Split out so a customer
-// never downloads the authoring bundle.
-const PublicMenuPage = lazy(() =>
-  import('@/features/menus/PublicMenuPage').then((m) => ({ default: m.PublicMenuPage })),
-)
+// Each screen downloads when it is first opened (the service worker then keeps
+// them all), so signing in doesn't wait for the editors and print tools — and a
+// customer on the public menu gets only that. AppShell shows the placeholder.
+function page<K extends string>(load: () => Promise<Record<K, ComponentType>>, name: K) {
+  return lazy(() => load().then((m) => ({ default: m[name] })))
+}
+const PublicMenuPage = page(() => import('@/features/menus/PublicMenuPage'), 'PublicMenuPage')
+const DashboardPage = page(() => import('@/features/dashboard/DashboardPage'), 'DashboardPage')
+const KitchenPage = page(() => import('@/features/kitchen/KitchenPage'), 'KitchenPage')
+const KitchenDishPage = page(() => import('@/features/kitchen/KitchenDishPage'), 'KitchenDishPage')
+const KitchenProductionPage = page(() => import('@/features/kitchen/KitchenProductionPage'), 'KitchenProductionPage')
+const DishListPage = page(() => import('@/features/dishes/DishListPage'), 'DishListPage')
+const DishEditorPage = page(() => import('@/features/dishes/DishEditorPage'), 'DishEditorPage')
+const DishDetailPage = page(() => import('@/features/dishes/DishDetailPage'), 'DishDetailPage')
+const PlatingEditorPage = page(() => import('@/features/dishes/PlatingEditorPage'), 'PlatingEditorPage')
+const ProductionListPage = page(() => import('@/features/production/ProductionListPage'), 'ProductionListPage')
+const ProductionEditorPage = page(() => import('@/features/production/ProductionEditorPage'), 'ProductionEditorPage')
+const ProductionDetailPage = page(() => import('@/features/production/ProductionDetailPage'), 'ProductionDetailPage')
+const StandardsListPage = page(() => import('@/features/standards/StandardsListPage'), 'StandardsListPage')
+const StandardDetailPage = page(() => import('@/features/standards/StandardDetailPage'), 'StandardDetailPage')
+const StandardEditorPage = page(() => import('@/features/standards/StandardEditorPage'), 'StandardEditorPage')
+const ActivityPage = page(() => import('@/features/activity/ActivityPage'), 'ActivityPage')
+const RecipeChangesPage = page(() => import('@/features/changes/RecipeChangesPage'), 'RecipeChangesPage')
+const MenuListPage = page(() => import('@/features/menus/MenuListPage'), 'MenuListPage')
+const MenuDetailPage = page(() => import('@/features/menus/MenuDetailPage'), 'MenuDetailPage')
+const UsersPage = page(() => import('@/features/admin/UsersPage'), 'UsersPage')
+const RolesPage = page(() => import('@/features/admin/RolesPage'), 'RolesPage')
+const BranchesPage = page(() => import('@/features/admin/BranchesPage'), 'BranchesPage')
+const PrepKitchensPage = page(() => import('@/features/admin/PrepKitchensPage'), 'PrepKitchensPage')
+const MorePage = page(() => import('@/features/more/MorePage'), 'MorePage')
+const InventoryListPage = page(() => import('@/features/inventory/InventoryListPage'), 'InventoryListPage')
+const LabelSheetPage = page(() => import('@/features/labels/LabelSheetPage'), 'LabelSheetPage')
+const SettingsPage = page(() => import('@/features/settings/SettingsPage'), 'SettingsPage')
+const ModifiersPage = page(() => import('@/features/pos/ModifiersPage'), 'ModifiersPage')
+const DocumentsHubPage = page(() => import('@/features/documents/DocumentsHubPage'), 'DocumentsHubPage')
+const RecipeCardPage = page(() => import('@/features/documents/RecipeCardPage'), 'RecipeCardPage')
+const StationPackPage = page(() => import('@/features/documents/StationPackPage'), 'StationPackPage')
+const PrepBookPage = page(() => import('@/features/documents/PrepBookPage'), 'PrepBookPage')
+const ScoreSheetPage = page(() => import('@/features/documents/ScoreSheetPage'), 'ScoreSheetPage')
 
 export const router = createBrowserRouter([
   { path: '/login', element: <LoginPage /> },

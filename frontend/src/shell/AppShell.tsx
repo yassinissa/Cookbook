@@ -1,8 +1,10 @@
+import { Suspense } from 'react'
 import { Outlet, ScrollRestoration, useLocation } from 'react-router-dom'
 
 import { BottomNav } from './BottomNav'
 import { Sidebar } from './Sidebar'
 import { TopBar } from './TopBar'
+import { LoadingRow } from '@/components/States'
 import { useI18n } from '@/i18n'
 
 // Lists go back to where they were left however they are reopened (browser
@@ -25,7 +27,9 @@ export function AppShell() {
       <div className="flex min-w-0 flex-1 flex-col">
         <TopBar />
         <main id="main-content" className={standMode ? 'flex-1' : 'flex-1 pb-16 lg:pb-0'}>
-          <Outlet />
+          <Suspense fallback={<LoadingRow />}>
+            <Outlet />
+          </Suspense>
         </main>
       </div>
       {!standMode && <BottomNav />}

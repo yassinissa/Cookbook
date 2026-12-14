@@ -39,6 +39,7 @@ from rest_framework.views import APIView
 from apps.accounts.access import ALL, access_for
 from apps.accounts.permissions import capability_required
 
+from .exports import xlsx_response
 from .models import (
     ActivityActionType, ActivityArea, DishRecipeActivityLog, ProductionRecipeActivityLog,
     SystemActivityLog,
@@ -425,39 +426,6 @@ def _export_rows(rows, can_cost):
     return activity, field_rows
 
 
-def _xlsx(activity, field_rows, title):
-    from openpyxl import Workbook
-    from openpyxl.styles import Alignment, Font, PatternFill
-
-    wb = Workbook()
-    head_font = Font(bold=True, color='FFFFFF')
-    head_fill = PatternFill('solid', fgColor='7A3A17')
-    wrap = Alignment(wrap_text=True, vertical='top')
-
-    def sheet(ws, columns, data):
-        ws.append([c for c, _ in columns])
-        for i, (_, width) in enumerate(columns, start=1):
-            cell = ws.cell(row=1, column=i)
-            cell.font, cell.fill = head_font, head_fill
-            ws.column_dimensions[cell.column_letter].width = width
-        for row in data:
-            ws.append(row)
-        for row in ws.iter_rows(min_row=2):
-            for cell in row:
-                cell.alignment = wrap
-        ws.freeze_panes = 'A2'
-        ws.auto_filter.ref = ws.dimensions
-
-    ws = wb.active
-    ws.title = 'Activity'
-    sheet(ws, ACTIVITY_COLUMNS, activity)
-    sheet(wb.create_sheet('Field changes'), CHANGE_COLUMNS, field_rows)
-    wb.properties.title = title
-    buf = io.BytesIO()
-    wb.save(buf)
-    return buf.getvalue()
-
-
 class ActivityExportView(APIView):
     """GET /api/cookbook/activity/export/?file=xlsx|csv + the feed's filters.
     Every matching row (no paging), in the caller's scope. The .xlsx has two
@@ -486,11 +454,9 @@ class ActivityExportView(APIView):
             resp['Content-Disposition'] = f'attachment; filename="cookbook-activity_{stamp}.csv"'
             return resp
 
-        body = _xlsx(activity, field_rows, f'Cookbook activity {stamp}')
-        resp = HttpResponse(
-            body, content_type='application/vnd.openxmlformats-officedocument.spreadsheetml.sheet')
-        resp['Content-Disposition'] = f'attachment; filename="cookbook-activity_{stamp}.xlsx"'
-        return resp
+        return xlsx_response(
+            [('Activity', ACTIVITY_COLUMNS, activity), ('Field changes', CHANGE_COLUMNS, field_rows)],
+            f'cookbook-activity_{stamp}.xlsx', f'Cookbook activity {stamp}')
 
 
 def _parse_day(value, *, end):

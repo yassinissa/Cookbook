@@ -122,7 +122,17 @@ export function InventoryListPage() {
                         {i.sku}
                       </td>
                       <td className="px-3 py-2.5">
-                        <BiName en={i.name_en} ar={i.name_ar} className="font-medium" />
+                        <button
+                          type="button"
+                          aria-haspopup="dialog"
+                          onClick={(e) => {
+                            e.stopPropagation()
+                            setOpenId(keyOf(i))
+                          }}
+                          className="text-start hover:underline"
+                        >
+                          <BiName en={i.name_en} ar={i.name_ar} className="font-medium" />
+                        </button>
                         {i.is_active === false && (
                           <Pill tone="neutral" className="ms-2">
                             {t('inv.inactive')}

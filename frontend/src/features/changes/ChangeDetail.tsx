@@ -87,7 +87,7 @@ function Mark({ kind }: { kind: Kind }) {
 function Section({ title, children }: { title: string; children: ReactNode }) {
   return (
     <section>
-      <h4 className="mb-1.5 text-2xs font-semibold uppercase tracking-wide text-ink-subtle">{title}</h4>
+      <h3 className="mb-1.5 text-2xs font-semibold uppercase tracking-wide text-ink-subtle">{title}</h3>
       <ul className="divide-y divide-hairline overflow-hidden rounded-lg border border-hairline bg-surface">
         {children}
       </ul>
@@ -230,9 +230,9 @@ export function ChangeDetail({ changes }: { changes: RecipeChangeSet }) {
 
       {changes.fields?.length > 0 && (
         <section>
-          <h4 className="mb-1.5 text-2xs font-semibold uppercase tracking-wide text-ink-subtle">
+          <h3 className="mb-1.5 text-2xs font-semibold uppercase tracking-wide text-ink-subtle">
             {t('change.details')}
-          </h4>
+          </h3>
           <dl className="divide-y divide-hairline overflow-hidden rounded-lg border border-hairline bg-surface">
             {changes.fields.map((f) => (
               <div key={f.field} className="flex flex-col gap-0.5 px-3 py-2 text-[13px] sm:flex-row sm:items-baseline sm:gap-3">

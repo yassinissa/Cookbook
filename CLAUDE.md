@@ -535,6 +535,18 @@ before calling anything done — not just "the happy path returns 200."
   of 619 dishes that way. The recipe list query loads no lines / steps / logs
   (`RecipeViewSetBase.get_queryset`, `list_related`); it took ~18s when it did.
   `test_recipe_list_paging.py`, `DishListPage.test.tsx`.
+- **Screens load on demand** (2026-12-14): `router.tsx` wraps every signed-in
+  screen in `page(() => import(…), 'XPage')` — add new ones the same way, never a
+  plain import. `AppShell` holds the `Suspense`; `main.tsx` reloads once when an
+  old tab asks for a chunk a release removed.
+- **Over-target sheet** (2026-12-14): `GET cookbook/over-target/export/?branch=`
+  (`views_food_cost.py`, `costing.view`, branch-scoped) — .xlsx of dishes above
+  `TARGET_PCT`, worst first, with the price / cost cut that reaches it and the top
+  3 ingredients; "Download cost list" on Dish Recipes when Show = over 30%. Every
+  Excel download goes through `exports.xlsx_response`.
+- **Accessibility**: `--ink-subtle` is set to pass 4.5:1 on every surface in both
+  themes — check the ratio before lightening it. A clickable table row needs a
+  real link / button inside it (keyboard).
 - **Per-brand category / section lists** (2026-10-15, migrations `0033`/`0034`):
   `MenuCategory.branches` + `Section.branches` (M2M). A brand with any assigned
   uses only its own list; a brand without one uses the unassigned items

@@ -11,6 +11,7 @@ from .views_activity import ActivityExportView, ActivityFeedView
 from .views_changes import RecipeChangeFeedView
 from .views_dashboard import BranchFoodCostView, DashboardView
 from .views_costing import CostPreviewView
+from .views_food_cost import OverTargetExportView
 
 router = DefaultRouter()
 router.register(r'reference/categories', views.MenuCategoryViewSet, basename='menu-category')
@@ -41,6 +42,7 @@ urlpatterns = [
     path('deduction-issues/', views_modifiers.DeductionIssuesView.as_view(), name='deduction-issues'),
     path('dashboard/', DashboardView.as_view(), name='dashboard'),
     path('branch-food-cost/', BranchFoodCostView.as_view(), name='branch-food-cost'),
+    path('over-target/export/', OverTargetExportView.as_view(), name='over-target-export'),
     path('cost-preview/', CostPreviewView.as_view(), name='cost-preview'),
     path('activity/', ActivityFeedView.as_view(), name='activity'),
     path('activity/export/', ActivityExportView.as_view(), name='activity-export'),

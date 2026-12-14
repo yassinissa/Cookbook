@@ -30,6 +30,7 @@ const DISHES = [
 ]
 
 vi.mock('@/auth/AuthProvider', () => ({ useAuth: () => ({ can: () => true }) }))
+vi.mock('@/components/Toast', () => ({ useToast: () => ({}) }))
 vi.mock('./BranchFoodCostStrip', () => ({ BranchFoodCostStrip: () => null }))
 vi.mock('@/lib/queries', () => ({
   useDishRecipes: () => ({ data: DISHES, isLoading: false, isError: false, refetch: vi.fn() }),

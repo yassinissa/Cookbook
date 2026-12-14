@@ -61,7 +61,17 @@ export function UsersPage() {
                     className="cursor-pointer transition-colors hover:bg-surface-sunken"
                   >
                     <td className="px-4 py-2.5">
-                      <span className="font-medium text-ink">{u.display_name || u.username}</span>
+                      <button
+                          type="button"
+                          aria-haspopup="dialog"
+                          onClick={(e) => {
+                            e.stopPropagation()
+                            setEditing(u)
+                          }}
+                          className="text-start hover:underline"
+                        >
+                          <span className="font-medium text-ink">{u.display_name || u.username}</span>
+                        </button>
                       <span className="ms-2 text-xs text-ink-subtle">@{u.username}</span>
                     </td>
                     <td className="px-3 py-2.5 text-ink-muted">

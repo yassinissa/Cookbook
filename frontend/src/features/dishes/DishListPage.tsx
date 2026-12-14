@@ -1,4 +1,4 @@
-import { useMemo } from 'react'
+import { useMemo, useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 
 import { Button } from '@/components/Button'
@@ -10,6 +10,9 @@ import { ChipRow, FilterSelect, ListToolbar } from '@/components/ListToolbar'
 import { Page, PageHeader, BiName } from '@/components/Page'
 import { RatingPill } from '@/components/Pill'
 import { EmptyState, ErrorState, Skeleton } from '@/components/States'
+import { useToast } from '@/components/Toast'
+import { downloadOverTarget } from '@/lib/api'
+import { parseApiError } from '@/lib/parseApiError'
 import { useDishRecipes, useReference } from '@/lib/queries'
 import { useAuth } from '@/auth/AuthProvider'
 import { cn } from '@/lib/cn'
@@ -41,6 +44,19 @@ export function DishListPage() {
   const canSeeCost = can('costing.view')
 
   const { values: f, set, reset, activeCount } = useStickyParams('dishes', DEFAULTS)
+  const toast = useToast()
+  const [exporting, setExporting] = useState(false)
+  const exportOver = async () => {
+    setExporting(true)
+    try {
+      await downloadOverTarget(f.branch === 'all' ? undefined : f.branch)
+      toast.success(t('dishes.over.done'))
+    } catch (e) {
+      toast.error(parseApiError(e).message)
+    } finally {
+      setExporting(false)
+    }
+  }
   const setBranch = (branch: string) => set({ branch, category: 'all' })
 
   // Every branch we operate, in menu order — not just the ones that happen to
@@ -99,11 +115,18 @@ export function DishListPage() {
         title={t('dishes.title')}
         subtitle={total && narrowed ? t('list.showing', { n: matching.length, total }) : total}
         actions={
-          canEdit && (
-            <Button variant="primary" icon="plus" onClick={() => navigate('/recipes/dishes/new')}>
-              {t('action.newRecipe')}
-            </Button>
-          )
+          <>
+            {canSeeCost && f.show === 'over' && (
+              <Button variant="secondary" icon="documents" loading={exporting} onClick={exportOver}>
+                {t('dishes.over.export')}
+              </Button>
+            )}
+            {canEdit && (
+              <Button variant="primary" icon="plus" onClick={() => navigate('/recipes/dishes/new')}>
+                {t('action.newRecipe')}
+              </Button>
+            )}
+          </>
         }
       />
 

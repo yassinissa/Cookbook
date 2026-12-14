@@ -30,7 +30,7 @@
   /* text */
   --ink: #1c1917;
   --ink-muted: #57534e;
-  --ink-subtle: #857e75;
+  --ink-subtle: #6f6860; /* 4.5:1 on every light surface */
   --ink-inverse: #fafaf9;
 
   /* accent — warm ochre, the spice-and-kitchen identity */
@@ -104,7 +104,7 @@
 
   --ink: #f5f1ea;
   --ink-muted: #b3a99d;
-  --ink-subtle: #8a7f72;
+  --ink-subtle: #a0958a; /* 4.5:1 on every dark surface */
   --ink-inverse: #1c1917;
 
   --accent: #dc9f45;

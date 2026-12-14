@@ -122,9 +122,9 @@ export function CostPanel({
 
         {bd.scenarios?.length > 0 && (
           <div>
-            <h4 className="mb-2 text-[11px] font-semibold uppercase tracking-[0.08em] text-ink-subtle">
+            <h3 className="mb-2 text-[11px] font-semibold uppercase tracking-[0.08em] text-ink-subtle">
               {t('cost.scenarios')}
-            </h4>
+            </h3>
             <table className="w-full text-sm">
               <thead>
                 <tr className="text-2xs uppercase tracking-wide text-ink-subtle">

@@ -388,6 +388,7 @@ export function StepEditor({
             <span className="tnum mt-2 w-5 flex-none text-sm text-ink-subtle">{s.step_number}</span>
             <textarea
               rows={1}
+              aria-label={t('editor.step.label', { n: s.step_number })}
               className="min-h-[38px] w-full rounded-lg border border-hairline bg-surface px-3 py-2 text-[13px] leading-relaxed text-ink focus:border-accent focus:outline-none focus:ring-2 focus:ring-[var(--focus)]"
               value={s.instruction}
               onChange={(e) => onChange(i, e.target.value)}

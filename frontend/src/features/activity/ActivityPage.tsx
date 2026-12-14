@@ -11,6 +11,7 @@ import { EmptyState, ErrorState } from '@/components/States'
 import { useToast } from '@/components/Toast'
 import { downloadActivityExport } from '@/lib/api'
 import { cn } from '@/lib/cn'
+import { describeClient } from '@/lib/describeClient'
 import { useActivity } from '@/lib/queries'
 import { dateTime, relativeTime } from '@/lib/format'
 import { parseApiError } from '@/lib/parseApiError'
@@ -336,7 +337,11 @@ function EntryRow({
             {!isRecipe && e.subject_type_display && <span>{e.subject_type_display}</span>}
             {e.scope_name && <span>{e.scope_name}</span>}
             {e.recipe_code && <span className="font-mono">#{e.recipe_code}</span>}
-            {e.description && <span className="text-ink-muted">· {e.description}</span>}
+            {e.description && (
+              <span className="text-ink-muted" title={e.description}>
+                · {describeClient(e.description)}
+              </span>
+            )}
           </div>
         </div>
         <div className="flex flex-none items-start gap-1">

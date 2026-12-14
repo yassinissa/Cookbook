@@ -72,6 +72,7 @@ export function TasteAxisInput({
         step="0.1"
         min="0"
         max="10"
+        aria-label={`${label} — target`}
         placeholder="target"
         className="h-9"
         value={target}
@@ -81,6 +82,7 @@ export function TasteAxisInput({
         type="number"
         step="0.1"
         min="0"
+        aria-label={`${label} — tolerance`}
         placeholder="± tol"
         className="h-9"
         value={tolerance}

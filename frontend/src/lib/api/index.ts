@@ -612,8 +612,6 @@ export async function downloadActivityExport(
   for (const [k, v] of Object.entries(params)) {
     if (k !== 'page' && v !== undefined && v !== '' && v !== null) clean[k] = v as string | number
   }
-  let blob: Blob
-  let name = `cookbook-activity.${file}`
   if (USE_SEED) {
     const feed = filterActivityFeed(seed.seedActivityFeed({ ...params, page: 1 }))
     const cell = (v: unknown) => `"${String(v ?? '').replace(/"/g, '""')}"`
@@ -624,27 +622,39 @@ export async function downloadActivityExport(
       ]),
     ]
     const csv = rows.map((r) => r.map(cell).join(',')).join('\n')
-    blob = new Blob(['﻿' + csv], { type: 'text/csv' })
-    name = 'cookbook-activity.csv'
-  } else {
-    const res = await http
-      .get<Blob>('/cookbook/activity/export/', { params: clean, responseType: 'blob', timeout: 120_000 })
-      .catch(async (err) => {
-        // an error body comes back as a Blob too — turn it back into JSON for parseApiError
-        const data = err?.response?.data
-        if (data instanceof Blob) {
-          try {
-            err.response.data = JSON.parse(await data.text())
-          } catch {
-            /* not JSON — leave it */
-          }
-        }
-        throw err
-      })
-    blob = res.data
-    const disposition = String(res.headers['content-disposition'] ?? '')
-    name = /filename="([^"]+)"/.exec(disposition)?.[1] ?? name
+    saveBlob(new Blob(['\ufeff' + csv], { type: 'text/csv' }), 'cookbook-activity.csv')
+    return
   }
+  await downloadFile('/cookbook/activity/export/', clean, `cookbook-activity.${file}`)
+}
+
+/** Every dish above the food-cost target, as an Excel sheet. */
+export async function downloadOverTarget(branch?: string): Promise<void> {
+  if (USE_SEED) throw new Error('Disabled in the demo build.')
+  await downloadFile('/cookbook/over-target/export/', branch ? { branch } : {}, 'cookbook-over-target.xlsx')
+}
+
+// fetched rather than linked, so the sign-in token goes along
+async function downloadFile(path: string, params: Record<string, string | number>, fallback: string) {
+  const res = await http
+    .get<Blob>(path, { params, responseType: 'blob', timeout: 120_000 })
+    .catch(async (err) => {
+      // an error body comes back as a Blob too — turn it back into JSON for parseApiError
+      const data = err?.response?.data
+      if (data instanceof Blob) {
+        try {
+          err.response.data = JSON.parse(await data.text())
+        } catch {
+          /* not JSON — leave it */
+        }
+      }
+      throw err
+    })
+  const disposition = String(res.headers['content-disposition'] ?? '')
+  saveBlob(res.data, /filename="([^"]+)"/.exec(disposition)?.[1] ?? fallback)
+}
+
+function saveBlob(blob: Blob, name: string) {
   const url = URL.createObjectURL(blob)
   const a = document.createElement('a')
   a.href = url
