@@ -3,7 +3,7 @@ import { Link, MemoryRouter, Route, Routes, useLocation } from 'react-router-dom
 import { beforeEach, describe, expect, it, vi } from 'vitest'
 
 import { I18nProvider } from '@/i18n'
-import { clearStickyParams } from '@/lib/useStickyParams'
+import { clearStickyParams } from '@/lib/stickyStorage'
 import { DishListPage } from './DishListPage'
 
 const dish = (id: string, branch: string, category: string, extra = {}) => ({

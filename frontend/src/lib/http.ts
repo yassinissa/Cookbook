@@ -12,7 +12,7 @@
  */
 import axios from 'axios'
 
-import { clearStickyParams } from './useStickyParams'
+import { clearStickyParams } from './stickyStorage'
 
 const TOKEN_KEY = 'cookbook_access_token'
 const REFRESH_TOKEN_KEY = 'cookbook_refresh_token'
